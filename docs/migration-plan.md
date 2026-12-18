@@ -26,6 +26,19 @@ Full plan with findings: https://claude.ai/artifact/XyemqekLqmShsRX6E3Ffuo
 
 Later: Node-capable hosting (the current Hostinger PHP hosting can't run Next.js/NestJS).
 
+## Progress
+
+- Step 1 (skeleton): merged in PR #1.
+- Step 2a (first screen: header, phone menu, hero, trust bar): matches the canvas at
+  1920, 1440, 1366, 820, 390 and 360 px wide (side-by-side screenshots).
+
+## How sections are ported
+
+- Each section is a component in `apps/web/components/home/` with a CSS Module holding
+  the exact values from the canvas (including phone/tablet rules).
+- Text and lists live in `apps/web/content/` (later: from the API).
+- Images are the exact canvas files, in `apps/web/public/images/`.
+
 ## Decisions
 
 - Repo: `saishree008/aspirationsolutionscoin`, changes via pull requests.
