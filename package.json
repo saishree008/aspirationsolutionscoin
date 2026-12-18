@@ -1,0 +1,15 @@
+{
+  "name": "aspiration-solutions",
+  "private": true,
+  "description": "Aspiration Solutions website, admin panel and API (monorepo)",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @aspiration/web dev",
+    "build": "pnpm --filter @aspiration/web build",
+    "start": "pnpm --filter @aspiration/web start",
+    "lint": "pnpm -r --if-present lint",
+    "typecheck": "pnpm -r --if-present typecheck"
+  }
+}

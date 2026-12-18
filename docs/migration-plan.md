@@ -1,0 +1,36 @@
+# Migration plan (approved 18 Dec 2026)
+
+Full plan with findings: https://claude.ai/artifact/XyemqekLqmShsRX6E3Ffuo
+
+## Starting point
+
+- This repo was empty. There was no earlier code project.
+- The approved homepage is a single static HTML + CSS file from the design canvas
+  (`docs/design/homepage-approved-canvas.html`). No React, Vite or Next.js.
+- The design must not change. Every section is ported with the same values and checked
+  with side-by-side screenshots at 390, 820 and 1440 px wide.
+
+## Steps
+
+1. **Project skeleton** — workspace, `apps/web` (Next.js App Router, TypeScript,
+   Tailwind CSS), fonts, design tokens, `packages/shared`, docs. *(this step)*
+2. **Homepage** — one section at a time, in page order, starting with header + hero +
+   trust bar. Text in `apps/web/content/` until the API exists.
+3. **API foundation** — NestJS + Swagger, PostgreSQL + Prisma, JWT + refresh tokens,
+   roles, enquiries. The homepage form starts saving enquiries.
+4. **Admin panel basics** — login, enquiries list, content/courses/testimonials APIs;
+   homepage reads from the API. Admins edit content, not layout or styling.
+5. **New pages, one at a time** — each designed on the canvas first, then built:
+   Courses (+ course detail), About Us, Services (one page for corporate training and
+   applications & services, for now), Testimonials, Blog, Contact Us.
+
+Later: Node-capable hosting (the current Hostinger PHP hosting can't run Next.js/NestJS).
+
+## Decisions
+
+- Repo: `saishree008/aspirationsolutionscoin`, changes via pull requests.
+- Package manager: pnpm workspaces, no Turborepo for now.
+- Services: one page for now.
+- Unconfirmed homepage text ("100% Practical", "Industry-Certified Mentors",
+  "Parking Available") is kept as-is for now and must be confirmed before launch.
+- Links to pages that don't exist yet stay as placeholders.
