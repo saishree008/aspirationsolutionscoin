@@ -1,10 +1,17 @@
+import { AreasOfInterest } from "@/components/home/AreasOfInterest";
+import { ContactSection } from "@/components/home/ContactSection";
 import { Hero } from "@/components/home/Hero";
 import heroStyles from "@/components/home/Hero.module.css";
+import { PopularCourses } from "@/components/home/PopularCourses";
+import { ReviewsBand } from "@/components/home/ReviewsBand";
+import { ShortCourses } from "@/components/home/ShortCourses";
 import { TrustBar } from "@/components/home/TrustBar";
 import { WhoShouldJoin } from "@/components/home/WhoShouldJoin";
+import { WhyChooseUs } from "@/components/home/WhyChooseUs";
 
-// Homepage, migrated section by section from the approved design
-// (docs/design/homepage-approved-canvas.html). Done so far: first screen, "Where do you fit in?".
+// Homepage, ported section by section from the approved design
+// (docs/design/homepage-approved-canvas.html). The footer comes from
+// the (site) layout.
 export default function HomePage() {
   return (
     <main>
@@ -14,6 +21,12 @@ export default function HomePage() {
         <TrustBar />
       </div>
       <WhoShouldJoin />
+      <PopularCourses />
+      <ShortCourses />
+      <AreasOfInterest />
+      <WhyChooseUs />
+      <ReviewsBand />
+      <ContactSection />
     </main>
   );
 }

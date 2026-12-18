@@ -1,0 +1,135 @@
+/* Site footer. Values copied from the approved design. */
+
+.footer {
+  background: #0a1020;
+  color: #fff;
+}
+
+.inner {
+  padding-top: 56px;
+  padding-bottom: 26px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr 1fr 1.1fr;
+  gap: 32px;
+}
+
+.logo {
+  height: 64px;
+  width: auto;
+  display: block;
+}
+
+.tagline {
+  margin: 16px 0 0;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: #aeb7c7;
+  max-width: 22em;
+}
+
+.colHeading {
+  margin: 0 0 14px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14.5px;
+}
+
+.links a {
+  color: #aeb7c7;
+  text-decoration: none;
+}
+
+.links a:hover {
+  color: #fff;
+}
+
+.social {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.socialLink {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #fff;
+}
+
+.socialIcon {
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.instagram {
+  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285aeb 90%);
+}
+
+.facebook {
+  background: #1877f2;
+}
+
+.socialText {
+  line-height: 1.35;
+}
+
+.socialName {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.socialHandle {
+  font-size: 13px;
+  color: #aeb7c7;
+}
+
+.bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 44px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 13px;
+  color: #8a96ab;
+}
+
+.legal {
+  display: flex;
+  gap: 22px;
+}
+
+.legal a {
+  color: #8a96ab;
+  text-decoration: none;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -107,3 +107,157 @@ export function TeamIcon({ size = 21, ...p }: IconProps) {
     </svg>
   );
 }
+
+export function ClockIcon({ size = 13, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 2)} {...p}>
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 7v5l3 2" />
+    </svg>
+  );
+}
+
+export function ArrowDownIcon({ size = 15, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 2.2)} {...p}>
+      <path d="M12 5v14M6 13l6 6 6-6" />
+    </svg>
+  );
+}
+
+// Icons for "Choose your area of interest" (drawn at 20px, 1.8 stroke).
+export function DiplomaIcon({ size = 20, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 1.8)} {...p}>
+      <path d="M22 10 12 5 2 10l10 5 10-5Z" />
+      <path d="M6 12v5c3 2 9 2 12 0v-5" />
+    </svg>
+  );
+}
+
+export function MonitorIcon({ size = 20, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 1.8)} {...p}>
+      <rect x="3" y="4" width="18" height="12" rx="2" />
+      <path d="M8 20h8M12 16v4" />
+    </svg>
+  );
+}
+
+export function CalculatorIcon({ size = 20, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 1.8)} {...p}>
+      <rect x="5" y="3" width="14" height="18" rx="2" />
+      <path d="M9 7h6M9 11h1M14 11h1M9 15h1M14 15h1" />
+    </svg>
+  );
+}
+
+export function UsersIcon({ size = 20, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 1.8)} {...p}>
+      <circle cx="9" cy="8" r="3" />
+      <path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6" />
+      <path d="M16 11a3 3 0 1 0 0-6M21 20c0-2.6-1.6-4.8-4-5.6" />
+    </svg>
+  );
+}
+
+export function CodeIcon({ size = 20, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 1.8)} {...p}>
+      <path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14" />
+    </svg>
+  );
+}
+
+export function ChatIcon({ size = 20, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 1.8)} {...p}>
+      <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z" />
+    </svg>
+  );
+}
+
+// Icons for "Why choose Aspiration Solutions" (24px, 1.7 stroke).
+export function MonitorCheckIcon({ size = 24, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 1.7)} {...p}>
+      <rect x="3" y="4" width="18" height="12" rx="2" />
+      <path d="M8 20h8M12 16v4M8.5 10l2.2 2.2L15.5 7.5" />
+    </svg>
+  );
+}
+
+export function MentorIcon({ size = 24, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 1.7)} {...p}>
+      <circle cx="10" cy="8" r="3.5" />
+      <path d="M3.5 20c0-3.6 2.9-6.5 6.5-6.5 1.4 0 2.7.4 3.7 1.2" />
+      <circle cx="17.5" cy="15.5" r="2.5" />
+      <path d="m16.3 17.8-.8 3.2 2-1 2 1-.8-3.2" />
+    </svg>
+  );
+}
+
+export function BriefcaseIcon({ size = 24, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 1.7)} {...p}>
+      <rect x="3" y="7" width="18" height="13" rx="2" />
+      <path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18" />
+    </svg>
+  );
+}
+
+// Contact icons (18px, 1.9 stroke).
+export function PhoneIcon({ size = 18, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 1.9)} {...p}>
+      <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" />
+    </svg>
+  );
+}
+
+export function MailIcon({ size = 18, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 1.9)} {...p}>
+      <rect x="3" y="5" width="18" height="14" rx="2" />
+      <path d="m3 7 9 6 9-6" />
+    </svg>
+  );
+}
+
+export function MapPinIcon({ size = 18, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 1.9)} {...p}>
+      <path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z" />
+      <circle cx="12" cy="9.5" r="2.5" />
+    </svg>
+  );
+}
+
+export function MapPinFilledIcon({ size = 14, ...p }: IconProps) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="#EA4335" aria-hidden="true" {...p}>
+      <path d="M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z" />
+    </svg>
+  );
+}
+
+export function InstagramIcon({ size = 19, ...p }: IconProps) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth={2} aria-hidden="true" {...p}>
+      <rect x="3" y="3" width="18" height="18" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <circle cx="17.5" cy="6.5" r="1" fill="#fff" stroke="none" />
+    </svg>
+  );
+}
+
+export function FacebookIcon({ size = 18, ...p }: IconProps) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="#fff" aria-hidden="true" {...p}>
+      <path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V8.9c0-.6.4-.9 1-.9z" />
+    </svg>
+  );
+}
