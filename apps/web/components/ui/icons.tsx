@@ -74,3 +74,36 @@ export function GoogleGIcon({ size = 30, ...p }: IconProps) {
     </svg>
   );
 }
+
+export function GraduationCapIcon({ size = 21, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 1.8)} {...p}>
+      <path d="M2 9l10-5 10 5-10 5-10-5z" />
+      <path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5" />
+    </svg>
+  );
+}
+
+export function BriefcaseGrowthIcon({ size = 21, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 1.8)} {...p}>
+      <rect x="3" y="7" width="18" height="13" rx="2" />
+      <path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2" />
+      <path d="M8 15l3-3 2 2 3-3" />
+      <path d="M14 11h2v2" />
+    </svg>
+  );
+}
+
+export function TeamIcon({ size = 21, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 1.8)} {...p}>
+      <circle cx="12" cy="7" r="3" />
+      <circle cx="5" cy="10" r="2.2" />
+      <circle cx="19" cy="10" r="2.2" />
+      <path d="M7 20v-1.5a5 5 0 0 1 10 0V20" />
+      <path d="M1.5 19.5v-.8a3.6 3.6 0 0 1 4.2-3.5" />
+      <path d="M22.5 19.5v-.8a3.6 3.6 0 0 0-4.2-3.5" />
+    </svg>
+  );
+}
