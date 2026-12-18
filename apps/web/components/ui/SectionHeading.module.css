@@ -1,0 +1,41 @@
+/* Section heading used across the site: small eyebrow + Newsreader
+   heading with one accent word. Values from the approved design. */
+
+.eyebrow {
+  margin: 0 0 10px;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+
+.heading {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(30px, 3vw, 44px);
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+}
+
+/* On dark bands */
+.dark .eyebrow,
+.dark .accent {
+  color: #5b9bff;
+}
+.dark .heading {
+  color: #fff;
+}
+
+/* On light backgrounds */
+.light .eyebrow,
+.light .accent {
+  color: #2563eb;
+}
+.light .heading {
+  color: #0e1527;
+}
+
+/* Keep the accent words on one line (used where the design does). */
+.nowrapAccent .accent {
+  white-space: nowrap;
+}

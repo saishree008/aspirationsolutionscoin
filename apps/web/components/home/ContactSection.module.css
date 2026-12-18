@@ -1,0 +1,209 @@
+/* "Talk to our team": form on the left, contact cards + map on the right.
+   Values copied from the approved design. */
+
+.section {
+  background:
+    radial-gradient(900px 520px at 100% 0%, rgba(46, 84, 170, 0.22), transparent 70%),
+    radial-gradient(800px 500px at 0% 100%, rgba(40, 70, 150, 0.14), transparent 70%),
+    #0e1527;
+  color: #fff;
+}
+
+.inner {
+  padding-top: clamp(72px, 11vh, 128px);
+  padding-bottom: clamp(72px, 11vh, 128px);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr);
+  gap: clamp(20px, 2.4vw, 32px);
+  align-items: start;
+}
+
+.intro {
+  margin: 10px 0 22px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: rgba(226, 232, 245, 0.72);
+}
+
+.sideHeading {
+  margin: 0 0 12px;
+  font-size: 17px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.card {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 13px 14px;
+  background: #151e33;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.cardIcon {
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #2563eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.cardTitle {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.cardValue {
+  display: block;
+  margin-top: 2px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #e6ebf5;
+  overflow-wrap: anywhere;
+}
+
+.cardSmall {
+  display: block;
+  margin-top: 1px;
+  font-size: 12px;
+  color: #8a96ab;
+}
+
+.address {
+  display: block;
+  margin-top: 2px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #c9d0dc;
+}
+
+.campusNote {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 7px;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: #c9d0dc;
+  background: rgba(255, 255, 255, 0.07);
+  padding: 3px 9px;
+  border-radius: 5px;
+}
+
+.campusNoteInner {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.tickGreen {
+  color: #16a34a;
+}
+
+/* Map card */
+.map {
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #151e33;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.mapPicture {
+  position: relative;
+  display: block;
+  height: 110px;
+  background: #e9eef6;
+}
+
+.mapPicture img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+}
+
+.mapCredit {
+  position: absolute;
+  right: 6px;
+  bottom: 4px;
+  font-size: 9.5px;
+  color: #5b6478;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 0 4px;
+  border-radius: 3px;
+}
+
+.mapFoot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #e6ebf5;
+}
+
+.mapPlace {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mapOpen {
+  flex: none;
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 6px;
+  padding: 4px 9px;
+  white-space: nowrap;
+}
+
+@media (max-width: 960px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Tablet: contact cards two across, map beside the address. */
+@media (min-width: 600px) and (max-width: 960px) {
+  .side {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .sideHeading {
+    grid-column: 1 / -1;
+  }
+  .map {
+    display: flex;
+    flex-direction: column;
+  }
+  .mapPicture {
+    flex: 1;
+  }
+  .card {
+    margin-bottom: 0;
+  }
+}

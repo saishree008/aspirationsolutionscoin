@@ -57,3 +57,231 @@ export const whoSection = {
     },
   ],
 };
+
+export type CourseCard = {
+  title: string;
+  duration: string;
+  mode: string;
+  image: { src: string; width: number; height: number };
+  courseHref: string;
+  syllabusHref: string;
+};
+
+export const popularCourses = {
+  eyebrow: "POPULAR COURSES",
+  heading: { before: "Get job-ready with our ", accent: "diplomas" },
+  allCourses: { label: "All 14 courses", href: "#" },
+  courses: [
+    {
+      title: "Diploma in Office Management",
+      duration: "6 months",
+      mode: "Offline",
+      image: { src: "/images/courses/office-management.jpg", width: 858, height: 696 },
+      courseHref: "#",
+      syllabusHref: "#",
+    },
+    {
+      title: "Diploma in Computer Application",
+      duration: "6 months",
+      mode: "Offline",
+      image: { src: "/images/courses/computer-application.jpg", width: 858, height: 696 },
+      courseHref: "#",
+      syllabusHref: "#",
+    },
+    {
+      title: "Diploma in Business Accounting & Taxation",
+      duration: "6 months",
+      mode: "Offline",
+      image: { src: "/images/courses/business-accounting-taxation.jpg", width: 858, height: 696 },
+      courseHref: "#",
+      syllabusHref: "#",
+    },
+    {
+      title: "Diploma in Microsoft Office",
+      duration: "3 months",
+      mode: "Offline",
+      image: { src: "/images/courses/microsoft-office.jpg", width: 858, height: 696 },
+      courseHref: "#",
+      syllabusHref: "#",
+    },
+  ] satisfies CourseCard[],
+};
+
+export const shortCourses = {
+  heading: { before: "Upskill fast with ", accent: "one-month courses" },
+  allLink: { label: "Explore all", href: "#" },
+  courses: [
+    { title: "Tally Prime", meta: "Finance · 1 month", href: "#" },
+    { title: "GST Filing", meta: "Finance · 1 month", href: "#" },
+    { title: "Income Tax", meta: "Finance · 1 month", href: "#" },
+    { title: "TDS", meta: "Finance · 1 month", href: "#" },
+    { title: "Advance Excel", meta: "Computer · 1 month", href: "#" },
+    { title: "MS Excel", meta: "Computer · 1 month", href: "#" },
+    { title: "MS Word", meta: "Computer · 1 month", href: "#" },
+    { title: "MS PowerPoint", meta: "Computer · 1 month", href: "#" },
+    { title: "MS Access", meta: "Computer · 1 month", href: "#" },
+    { title: "Computer Basics", meta: "Computer · 1 month", href: "#" },
+  ],
+};
+
+export type AreaIcon = "diploma" | "computer" | "finance" | "corporate" | "code" | "chat";
+
+export const areasSection = {
+  eyebrow: "CATEGORIES & TRACKS",
+  heading: { before: "Choose your ", accent: "area of interest" },
+  subline: "Select a category to discover targeted programs, certifications, and career tracks.",
+  areas: [
+    {
+      icon: "diploma" as AreaIcon,
+      pill: "4 courses",
+      title: "Diplomas, 3 to 6 months",
+      text: "Comprehensive, job-ready programs with direct placement assistance.",
+      link: { label: "View diplomas", href: "#courses" },
+    },
+    {
+      icon: "computer" as AreaIcon,
+      pill: "6 courses",
+      title: "Computer skills",
+      text: "Master essential office software, operating systems, and digital tools.",
+      link: { label: "View courses", href: "#courses" },
+    },
+    {
+      icon: "finance" as AreaIcon,
+      pill: "4 courses",
+      title: "Finance and accounting",
+      text: "Practical training in Tally Prime, GST, TDS, and corporate taxation.",
+      link: { label: "View courses", href: "#courses" },
+    },
+    {
+      icon: "corporate" as AreaIcon,
+      pill: "For companies",
+      title: "Corporate training",
+      text: "Custom software, accounting, and AI training tailored for business teams.",
+      link: { label: "Explore training", href: "#contact" },
+    },
+    {
+      icon: "code" as AreaIcon,
+      pill: "For career growth",
+      title: "Applications & software services",
+      text: "Practical software development, database, and application workflows.",
+      link: { label: "View programs", href: "#contact" },
+    },
+  ],
+  consultation: {
+    icon: "chat" as AreaIcon,
+    pill: "Free consultation",
+    title: "Not sure? Book a free session",
+    text: "Get 1-on-1 career guidance with our expert advisors to find your path.",
+    button: { label: "Schedule session", href: "#contact" },
+  },
+};
+
+export type WhyIcon = "practical" | "mentor" | "placement" | "schedule";
+
+// "100% Practical" and "Industry-Certified Mentors" are not confirmed yet:
+// check with Saishree before launch.
+export const whySection = {
+  eyebrow: "WHY US",
+  heading: { before: "Why choose ", accent: "Aspiration Solutions" },
+  subline: "Built for careers. Designed for real-world impact in Goa.",
+  points: [
+    {
+      icon: "practical" as WhyIcon,
+      title: "Practical Training",
+      text: "Hands-on lessons on the same software you will use at work.",
+      pill: "100% Practical",
+    },
+    {
+      icon: "mentor" as WhyIcon,
+      title: "Industry-Certified Mentors",
+      text: "Trainers with real accounting and IT experience.",
+      pill: "Expert Faculty",
+      highlighted: true,
+    },
+    {
+      icon: "placement" as WhyIcon,
+      title: "Job Placement Assistance",
+      text: "Placement support to help you find the right job after your course.",
+      pill: "Direct Support",
+    },
+    {
+      icon: "schedule" as WhyIcon,
+      title: "Flexible Batch Timings",
+      text: "Pick a batch time that fits around college or work.",
+      pill: "Your Schedule",
+    },
+  ],
+};
+
+export type Review = {
+  name: string;
+  initial: string;
+  avatarColor: string;
+  when: string;
+  stars: number;
+  text: string;
+};
+
+// Real Google reviews (read 16 Dec 2026). Later these come from the API.
+export const reviewsSection = {
+  eyebrow: "LEARNER REVIEWS",
+  heading: { before: "What our ", accent: "learners say" },
+  reviews: [
+    {
+      name: "Rudresh mangueshkar",
+      initial: "R",
+      avatarColor: "#2563EB",
+      when: "3 days ago",
+      stars: 5,
+      text: "I had a great learning experience completing this computer course. The sessions were informative, interactive, and helped me improve my practical knowledge and computer skills. The instructors were supportive and explained the concepts clearly, making learning easy and engaging. Overall, it was a valuable experience, and I am grateful for the opportunity to enhance my skills.",
+    },
+    {
+      name: "Yuga Mandrekar",
+      initial: "Y",
+      avatarColor: "#7C3AED",
+      when: "a week ago",
+      stars: 5,
+      text: "It was a good learning experience for me at aspirations solution.The teaching is very clear & easy to understand and the staff is also very helpful & supportive. It gives you practical knowledge and improves your computer skills. A good place to learn and enhance your skills. Highly recommended!",
+    },
+    {
+      name: "Pranjali Gawandi",
+      initial: "P",
+      avatarColor: "#0E9F6E",
+      when: "2 weeks ago",
+      stars: 5,
+      text: "My experience at Aspirations Solution has been wonderful. The teachers are kind, supportive and always ready to help. They explain every topic in a simple and easy-to-understand way. They also encourage us to ask questions and clear our doubts patiently. The learning environment is comfortable, and I have gained a lot of knowledge",
+    },
+    {
+      name: "Mayuresh Khandeparkar",
+      initial: "M",
+      avatarColor: "#D97706",
+      when: "2 weeks ago",
+      stars: 5,
+      text: "I had a really wonderful experience at Aspiration Solutions and have successfully completed my course. The teachers are very kind, supportive, knowledgeable, and communicative. They make learning easy and enjoyable and are always ready to guide students. It was a great learning experience, and I would definitely recommend Aspiration Solutions to others!",
+    },
+    {
+      name: "Aashwini Kinalkar",
+      initial: "A",
+      avatarColor: "#DB2777",
+      when: "2 weeks ago",
+      stars: 4,
+      text: "My experience at Aspiration Solutions was really good. The teachers are very helpful and friendly. They explain each topic patiently and make sure we understand properly. Whenever I had doubts, they helped me without any hesitation. I learned a lot and felt very comfortable.",
+    },
+  ] satisfies Review[],
+};
+
+export const contactSection = {
+  eyebrow: "CONTACT & CONSULTATION · FREE CAREER COUNSELING",
+  heading: { before: "Talk to ", accent: "our team" },
+  intro: "Get expert guidance on diplomas, syllabus and placement support. Book a free 1-on-1 session.",
+  interests: ["Diplomas", "Computer Skills", "Accounting", "Corporate"],
+  submitLabel: "Book a free session",
+  reassurance: "No obligation · Expert guidance",
+  sideHeading: "Contact & Location",
+  map: {
+    src: "/images/contact/map.jpg",
+    width: 625,
+    height: 188,
+    alt: "Map showing Aspiration Solutions at Kamat Tower, Patto Plaza, Panaji",
+  },
+};

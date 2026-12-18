@@ -31,7 +31,10 @@ Later: Node-capable hosting (the current Hostinger PHP hosting can't run Next.js
 - Step 1 (skeleton): merged in PR #1.
 - Step 2a (first screen: header, phone menu, hero, trust bar): merged in PR #2. Matches the canvas at
   1920, 1440, 1366, 820, 390 and 360 px wide (side-by-side screenshots).
-- Step 2b ("Where do you fit in?"): matches the canvas at 1920, 1440, 1366, 1280, 820, 390 and 360 px.
+- Step 2b ("Where do you fit in?"): merged in PR #4. Side margins widened site-wide in PR #5.
+- Step 2c (rest of the homepage: popular courses, one-month courses, areas of interest, why choose us,
+  reviews, contact + enquiry form, footer): compared with the canvas (using the new margins) at
+  1833, 1440, 1366, 820 and 390 px. The enquiry form does not send yet (Step 3).
 
 ## How sections are ported
 

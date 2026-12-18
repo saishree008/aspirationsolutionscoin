@@ -53,12 +53,18 @@
   max-width: 1600px;
   margin-inline: auto;
   box-sizing: border-box;
-  padding-inline: clamp(24px, 5vw, 80px);
+  padding-inline: var(--page-gutter);
 }
 
 /* Section vertical padding used by most homepage sections. */
 @utility section-y {
   padding-block: clamp(104px, 17vh, 200px);
+}
+
+/* Side padding of the page container. Also used by full-bleed swipe rows
+   (e.g. course cards on phones) so they line up with the page edge. */
+:root {
+  --page-gutter: clamp(24px, 5vw, 80px);
 }
 
 @layer base {
