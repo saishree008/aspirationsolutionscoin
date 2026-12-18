@@ -32,7 +32,9 @@ Eyebrow: small uppercase, letter-spacing 0.12em, brand blue (light blue on dark 
 
 ## Layout
 
-- Page container: max 1160px, side padding `clamp(24px, 6vw, 80px)` (same on every page).
+- Page container: max 1600px, side padding `clamp(24px, 5vw, 80px)` (same on every page).
+  Narrowed from the canvas's 1160px at Saishree's request on 18 Dec 2026; set only in
+  `apps/web/app/globals.css` (`container-site`).
 - Section padding (most sections): `clamp(104px, 17vh, 200px)` top and bottom.
 - Header + hero + trust bar fit one screen on every device.
 - Card shadow: `0 8px 26px rgba(16,24,40,.07)`; buttons 7px radius; pills fully rounded.
