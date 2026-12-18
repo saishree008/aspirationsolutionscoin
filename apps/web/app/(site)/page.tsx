@@ -1,9 +1,10 @@
 import { Hero } from "@/components/home/Hero";
 import heroStyles from "@/components/home/Hero.module.css";
 import { TrustBar } from "@/components/home/TrustBar";
+import { WhoShouldJoin } from "@/components/home/WhoShouldJoin";
 
 // Homepage, migrated section by section from the approved design
-// (docs/design/homepage-approved-canvas.html). Step 2a: first screen.
+// (docs/design/homepage-approved-canvas.html). Done so far: first screen, "Where do you fit in?".
 export default function HomePage() {
   return (
     <main>
@@ -12,6 +13,7 @@ export default function HomePage() {
         <Hero />
         <TrustBar />
       </div>
+      <WhoShouldJoin />
     </main>
   );
 }

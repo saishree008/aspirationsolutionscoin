@@ -29,8 +29,9 @@ Later: Node-capable hosting (the current Hostinger PHP hosting can't run Next.js
 ## Progress
 
 - Step 1 (skeleton): merged in PR #1.
-- Step 2a (first screen: header, phone menu, hero, trust bar): matches the canvas at
+- Step 2a (first screen: header, phone menu, hero, trust bar): merged in PR #2. Matches the canvas at
   1920, 1440, 1366, 820, 390 and 360 px wide (side-by-side screenshots).
+- Step 2b ("Where do you fit in?"): matches the canvas at 1920, 1440, 1366, 1280, 820, 390 and 360 px.
 
 ## How sections are ported
 
