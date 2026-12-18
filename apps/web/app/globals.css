@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens, copied from the approved homepage canvas
+ * (docs/design/homepage-approved-canvas.html). Do not change these
+ * values without design approval: they define the site's look.
+ */
+@theme {
+  --font-sans: var(--font-dm-sans), system-ui, sans-serif;
+  --font-serif: var(--font-newsreader), Georgia, serif;
+
+  /* Brand blues */
+  --color-brand: #2563eb;        /* buttons, links, heading accents */
+  --color-brand-dark: #1d4ed8;   /* hover */
+  --color-brand-light: #5b9bff;  /* accents on dark bands */
+  --color-brand-tint: #e8f0fc;   /* tinted card buttons */
+
+  /* Navy / dark bands */
+  --color-navy: #0e1527;         /* diplomas band, headings on light */
+  --color-navy-card: #151e33;    /* cards on navy */
+  --color-ink-deep: #0a1020;     /* footer */
+  --color-why: #0b1222;          /* why-us band */
+
+  /* Text */
+  --color-ink: #111827;          /* main text on light */
+  --color-body: #374151;
+  --color-muted: #5b6478;
+  --color-subtle: #8a96ab;       /* eyebrows on light grey */
+
+  /* Surfaces and lines */
+  --color-surface: #f6f8fb;      /* light grey sections */
+  --color-surface-2: #eef2f7;
+  --color-line: #e6eaf0;
+  --color-line-strong: #d5d9e0;
+
+  /* Shadows */
+  --shadow-card: 0 8px 26px rgba(16, 24, 40, 0.07);
+  --shadow-tile: 0 6px 16px rgba(16, 24, 40, 0.07), 0 1px 3px rgba(16, 24, 40, 0.05);
+
+  /* Radii */
+  --radius-btn: 7px;
+  --radius-card: 12px;
+}
+
+/*
+ * Shared layout rules from the design.
+ * Same side margins across the whole site (Saishree, 2026-12-16).
+ */
+@utility container-site {
+  max-width: 1160px;
+  margin-inline: auto;
+  box-sizing: border-box;
+  padding-inline: clamp(24px, 6vw, 80px);
+}
+
+/* Section vertical padding used by most homepage sections. */
+@utility section-y {
+  padding-block: clamp(104px, 17vh, 200px);
+}
+
+@layer base {
+  body {
+    margin: 0;
+    background: #fff;
+    color: #1e1e1e;
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  a {
+    color: inherit;
+  }
+}
