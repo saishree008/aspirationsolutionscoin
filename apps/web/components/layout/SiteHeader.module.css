@@ -1,0 +1,176 @@
+/* Header over the hero photo (transparent). Values copied from the
+   approved design: docs/design/homepage-approved-canvas.html */
+
+.header {
+  position: relative;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: clamp(24px, 3vw, 40px);
+  min-height: clamp(72px, 12vh, 120px);
+}
+
+/* Logo sits lower than the nav and overlaps the hero (Saishree 2026-12-13). */
+.logoLink {
+  flex: none;
+  display: flex;
+  align-items: center;
+  height: clamp(64px, min(9vw, 13vh), 124px);
+  position: relative;
+  top: clamp(20px, 4.2vh, 40px);
+}
+
+.logo {
+  height: clamp(60px, min(8.3vw, 12vh), 114px);
+  width: auto;
+  display: block;
+}
+
+.nav {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 2.2vw, 30px);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.navLink {
+  text-decoration: none;
+  padding: 6px 0;
+}
+
+.navLinkMenu {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* DM Sans has no "→", so on the canvas the arrow comes from the
+   fallback font (system-ui in the header, sans-serif in the phone
+   menu). Keep the same fallbacks so it looks the same. */
+.textArrow {
+  font-family: system-ui, sans-serif;
+}
+.textArrowMenu {
+  font-family: sans-serif;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.enquire {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 18px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.menuButton {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  background: transparent;
+  color: #fff;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* Phone menu panel */
+.mobileNav {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .nav {
+    display: none;
+  }
+  .menuButton {
+    display: inline-flex;
+  }
+  .actions {
+    margin-left: auto;
+  }
+
+  .mobileNav.open {
+    display: flex;
+  }
+  .mobileNav {
+    position: absolute;
+    z-index: 20;
+    top: 12px;
+    left: 12px;
+    right: 12px;
+    flex-direction: column;
+    padding: 8px 20px 20px;
+    background: #0e1527;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    font-family: var(--font-sans);
+  }
+  .mobileNavHead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 52px;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #8a96ab;
+  }
+  .mobileNavClose {
+    display: flex;
+    cursor: pointer;
+    color: #fff;
+    padding: 6px;
+    background: none;
+    border: 0;
+  }
+  .mobileNav a {
+    display: block;
+    padding: 14px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    color: #fff;
+    font-size: 17px;
+    font-weight: 500;
+    text-decoration: none;
+  }
+  .mobileNav a.mobileCta {
+    margin-top: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.12);
+    text-align: center;
+    font-size: 15.5px;
+    font-weight: 600;
+    padding: 13px 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .enquire {
+    display: none;
+  }
+}
