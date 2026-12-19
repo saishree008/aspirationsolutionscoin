@@ -2,9 +2,9 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Container } from "@/components/layout/Container";
-import { ChevronDownIcon, CloseIcon, MenuIcon } from "@/components/ui/icons";
+import { CloseIcon, MenuIcon } from "@/components/ui/icons";
 import { enquireCta, mainNav, site } from "@/content/site";
 import styles from "./SiteHeader.module.css";
 
@@ -12,58 +12,65 @@ import styles from "./SiteHeader.module.css";
  * Site header: logo, main navigation and Enquire Now button.
  * On phones (760px and narrower) the navigation moves into a menu panel.
  *
- * Currently the transparent version that sits on top of the homepage
- * hero photo. Its parent must be `position: relative` (the phone menu
- * panel is positioned against it).
+ * At the top of the page it is transparent and sits on the page's
+ * hero (photo or navy banner). Once the page is scrolled it stays fixed
+ * at the top as a smaller, solid navy bar with a smaller logo.
  */
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const close = () => setOpen(false);
+
+  useEffect(() => {
+    const update = () => setScrolled(window.scrollY > 16);
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    return () => window.removeEventListener("scroll", update);
+  }, []);
 
   return (
     <>
+      {/* The outer header keeps the bar's space in the page, so nothing
+          moves when the bar itself is fixed to the top of the window. */}
       <header className={styles.header}>
-        <Container className={styles.bar}>
-          <Link href="/" aria-label={`${site.name} home`} className={styles.logoLink}>
-            <Image
-              src="/images/brand/logo-white.png"
-              alt={site.logoAlt}
-              width={223}
-              height={168}
-              priority
-              className={styles.logo}
-            />
-          </Link>
+        <div className={`${styles.fixedBar} ${scrolled ? styles.scrolled : ""}`}>
+          <Container className={styles.bar}>
+            <Link href="/" aria-label={`${site.name} home`} className={styles.logoLink}>
+              <Image
+                src="/images/brand/logo-white.png"
+                alt={site.logoAlt}
+                width={223}
+                height={168}
+                priority
+                className={styles.logo}
+              />
+            </Link>
 
-          <nav aria-label="Main" className={styles.nav}>
-            {mainNav.map((item) => (
-              <a
-                key={item.label}
-                href={item.href}
-                className={`${styles.navLink} ${item.hasMenu ? styles.navLinkMenu : ""}`}
-              >
-                {item.label}
-                {item.hasMenu && <ChevronDownIcon />}
+            <nav aria-label="Main" className={styles.nav}>
+              {mainNav.map((item) => (
+                <a key={item.label} href={item.href} className={styles.navLink}>
+                  {item.label}
+                </a>
+              ))}
+            </nav>
+
+            <div className={styles.actions}>
+              <a href={enquireCta.href} className={styles.enquire}>
+                {enquireCta.label} <span aria-hidden="true" className={styles.textArrow}>→</span>
               </a>
-            ))}
-          </nav>
-
-          <div className={styles.actions}>
-            <a href={enquireCta.href} className={styles.enquire}>
-              {enquireCta.label} <span aria-hidden="true" className={styles.textArrow}>→</span>
-            </a>
-            <button
-              type="button"
-              className={styles.menuButton}
-              aria-label="Open menu"
-              aria-expanded={open}
-              aria-controls="mobile-menu"
-              onClick={() => setOpen(true)}
-            >
-              <MenuIcon />
-            </button>
-          </div>
-        </Container>
+              <button
+                type="button"
+                className={styles.menuButton}
+                aria-label="Open menu"
+                aria-expanded={open}
+                aria-controls="mobile-menu"
+                onClick={() => setOpen(true)}
+              >
+                <MenuIcon />
+              </button>
+            </div>
+          </Container>
+        </div>
       </header>
 
       <div

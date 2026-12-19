@@ -14,7 +14,7 @@
 
 .aside {
   position: sticky;
-  top: 24px;
+  top: calc(var(--header-compact) + 24px); /* below the fixed header */
   display: flex;
   flex-direction: column;
   gap: 16px;

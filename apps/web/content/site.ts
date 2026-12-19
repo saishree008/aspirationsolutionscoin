@@ -39,16 +39,14 @@ export const footerNav = {
   copyright: "© 2026 Aspiration Solutions, Panaji, Goa · ISO 9001:2015 Certified",
 };
 
-export type NavItem = { label: string; href: string; hasMenu?: boolean };
+export type NavItem = { label: string; href: string };
 
-// Main navigation, in the order shown in the approved design.
-// Links to pages that don't exist yet stay as "#" for now.
+// Main navigation (Saishree 2026-12-19: only these three).
+// Links to pages that don't exist yet stay as placeholders for now.
 export const mainNav: NavItem[] = [
-  { label: "Courses", href: "/#courses", hasMenu: true },
+  { label: "Courses", href: "/courses" },
   { label: "Services", href: "/#areas" },
   { label: "About Us", href: "#" },
-  { label: "Why Us", href: "/#why" },
-  { label: "Testimonials", href: "/#reviews" },
 ];
 
 export const enquireCta = { label: "Enquire Now", href: "#contact" };

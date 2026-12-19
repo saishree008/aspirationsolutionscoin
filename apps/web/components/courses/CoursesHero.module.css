@@ -2,7 +2,7 @@
    diplomas band, with the transparent header on top. */
 
 .hero {
-  position: relative; /* the phone menu panel is positioned against this */
+  position: relative;
   color: #fff;
   overflow: hidden;
   background:

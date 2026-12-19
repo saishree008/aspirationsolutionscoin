@@ -65,6 +65,13 @@
    (e.g. course cards on phones) so they line up with the page edge. */
 :root {
   --page-gutter: clamp(24px, 5vw, 80px);
+  /* Height of the small header that stays at the top while scrolling. */
+  --header-compact: 64px;
+}
+
+/* Links to a section (e.g. #contact) stop below the fixed header. */
+html {
+  scroll-padding-top: var(--header-compact);
 }
 
 @layer base {
