@@ -1,0 +1,8 @@
+/* The About heading is a longer line than the Courses one, so it is set
+   smaller and kept narrower (Saishree: it filled the whole banner). */
+.heading {
+  max-width: 760px;
+  margin-inline: auto;
+  font-size: clamp(28px, 2.8vw, 42px);
+  line-height: 1.15;
+}
