@@ -1,0 +1,210 @@
+.band {
+  background: #f6f8fb;
+  color: #111827;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: clamp(28px, 3vw, 48px);
+  align-items: start;
+  padding-top: clamp(48px, 8vh, 80px);
+  padding-bottom: clamp(72px, 11vh, 120px);
+}
+
+.aside {
+  position: sticky;
+  top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.filter {
+  padding: 18px 14px 14px;
+  background: #fff;
+  border: 1px solid #e6eaf0;
+  border-radius: 12px;
+}
+
+.filterHeading {
+  margin: 0 8px 10px;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: #8a96ab;
+}
+
+.options {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.option {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 42px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  text-align: left;
+  cursor: pointer;
+}
+
+.option:hover {
+  background: #f6f8fb;
+}
+
+.option.active {
+  background: #e8f0fc;
+  color: #1d4ed8;
+}
+
+.optionIcon {
+  display: flex;
+  flex: none;
+  color: #8a96ab;
+}
+
+.active .optionIcon {
+  color: #2563eb;
+}
+
+.optionName {
+  flex: 1;
+}
+
+.count {
+  flex: none;
+  min-width: 26px;
+  padding: 2px 8px;
+  box-sizing: border-box;
+  border-radius: 999px;
+  background: #eef2f7;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  color: #5b6478;
+}
+
+.active .count {
+  background: #fff;
+  color: #2563eb;
+}
+
+.help {
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #e6eaf0;
+  border-radius: 12px;
+}
+
+.helpIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: #e8f0fc;
+  color: #2563eb;
+}
+
+.helpTitle {
+  margin: 12px 0 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.helpText {
+  margin: 6px 0 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #5b6478;
+}
+
+.helpButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 42px;
+  margin-top: 14px;
+  border-radius: 7px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.helpButton:hover {
+  background: #1d4ed8;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(40px, 6vh, 56px);
+}
+
+/* Tablet and phone: the filter becomes a swipeable chip row above the
+   list, and the help box moves below it. */
+@media (max-width: 960px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .aside {
+    position: static;
+    display: contents;
+  }
+  .filter {
+    order: -1;
+    padding: 0;
+    background: none;
+    border: 0;
+  }
+  .filterHeading {
+    margin: 0 0 10px;
+  }
+  .options {
+    flex-direction: row;
+    gap: 8px;
+    overflow-x: auto;
+    margin: 0 calc(-1 * var(--page-gutter));
+    padding: 0 var(--page-gutter) 4px;
+    scrollbar-width: none;
+  }
+  .options::-webkit-scrollbar {
+    display: none;
+  }
+  .option {
+    width: auto;
+    white-space: nowrap;
+    border: 1px solid #e6eaf0;
+    background: #fff;
+    border-radius: 999px;
+    padding: 0 8px 0 14px;
+  }
+  .option.active {
+    border-color: #93b4f5;
+  }
+  .optionIcon {
+    display: none;
+  }
+  .help {
+    order: 1;
+  }
+}

@@ -16,42 +16,59 @@ export type Course = {
   summary: string;
   /** Syllabus PDF. Null where the live site has none. */
   syllabusUrl: string | null;
-  /** Photo, used by diploma cards only. */
-  image?: { src: string; width: number; height: number };
 };
+
+export type CategoryIcon = "diploma" | "computer" | "finance";
 
 export type CourseCategory = {
   id: string;
-  /** Name used in the category links and footer. */
+  /** Name used in the category filter. */
   name: string;
-  eyebrow: string;
-  heading: { before: string; accent: string; after?: string };
-  subline: string;
-  /** "cards" = photo cards (diplomas), "tiles" = compact white tiles. */
-  layout: "cards" | "tiles";
+  /** Section title above the courses. */
+  title: string;
+  icon: CategoryIcon;
+  /** "cards" = diploma cards in two columns, "rows" = one course per row. */
+  layout: "cards" | "rows";
   courses: Course[];
 };
 
-const photo = (file: string) => ({ src: `/images/courses/${file}`, width: 858, height: 696 });
-
 export const coursesHero = {
-  eyebrow: "COURSES",
-  heading: { before: "Our ", accent: "courses" },
+  eyebrow: "EXPLORE PROGRAMS",
+  heading: { before: "Courses built for ", accent: "real jobs", after: "." },
   subline: "Explore our comprehensive IT course offerings for every skill level and career path.",
+  // The course count is added from the data. Only confirmed claims here
+  // ("Flexible Batches" and "Placement Support", confirmed 16 Dec 2026).
+  facts: {
+    courses: { subtitle: "Diplomas and 1-month courses" },
+    duration: { title: "1 to 6 months", subtitle: "Flexible batches" },
+    placement: { title: "Placement support", subtitle: "Job assistance after your course" },
+  },
+};
+
+export const coursesFilter = {
+  heading: "FILTER BY CATEGORY",
+  allLabel: "All programs",
+};
+
+// Same text as the homepage "Not sure?" box (content/home.ts).
+export const helpBox = {
+  title: "Not sure which course?",
+  text: "Get 1-on-1 career guidance with our expert advisors to find your path.",
+  button: { label: "Book a free session", href: "#contact" },
 };
 
 export const courseActions = {
   enquire: { label: "Enquire", href: "#contact" },
   syllabus: { label: "Syllabus" },
+  rowSyllabus: { label: "View syllabus" },
 };
 
 export const courseCategories: CourseCategory[] = [
   {
     id: "diplomas",
     name: "Diplomas",
-    eyebrow: "VOCATIONAL CERTIFICATIONS",
-    heading: { before: "", accent: "Diplomas", after: ", 3 to 6 months" },
-    subline: "Comprehensive, job-ready programs with direct placement assistance.",
+    title: "Diplomas (3 to 6 months)",
+    icon: "diploma",
     layout: "cards",
     courses: [
       {
@@ -61,7 +78,6 @@ export const courseCategories: CourseCategory[] = [
         mode: "Offline",
         summary: "Windows, MS Office (Word, Excel, PowerPoint, Access), Internet, soft-touch typing, plus Tally Prime & GST",
         syllabusUrl: `${SYLLABUS_BASE}/diploma-in-office-management-A85rMgXvqwi5Rx9k.pdf`,
-        image: photo("office-management.jpg"),
       },
       {
         slug: "diploma-in-computer-application",
@@ -70,7 +86,6 @@ export const courseCategories: CourseCategory[] = [
         mode: "Offline",
         summary: "Windows, MS Office (Word, Excel, PowerPoint, Access), Internet, soft-touch typing",
         syllabusUrl: `${SYLLABUS_BASE}/diploma-in-computer-application-mP4N3Grbw4FzLjqw.pdf`,
-        image: photo("computer-application.jpg"),
       },
       {
         slug: "diploma-in-microsoft-office",
@@ -79,7 +94,6 @@ export const courseCategories: CourseCategory[] = [
         mode: "Offline",
         summary: "MS Office (Word, Excel, PowerPoint, Access) and Internet",
         syllabusUrl: `${SYLLABUS_BASE}/diploma-in-microsoft-office-mxB82GK699HrenWj.pdf`,
-        image: photo("microsoft-office.jpg"),
       },
       // Listed three times on the live site (3, 6 and 1 month). Saishree
       // chose to keep all three as separate courses (19 Dec 2026).
@@ -90,7 +104,6 @@ export const courseCategories: CourseCategory[] = [
         mode: "Offline",
         summary: "Tally Prime & GST, GST filing and returns, Income Tax, TDS, payroll, MS Excel",
         syllabusUrl: `${SYLLABUS_BASE}/diploma-in-bussiness-accounting-and-taxation-AE0v79gg7QSR5DKq.pdf`,
-        image: photo("business-accounting-taxation.jpg"),
       },
       {
         slug: "diploma-in-business-accounting-and-taxation-6-months",
@@ -99,17 +112,15 @@ export const courseCategories: CourseCategory[] = [
         mode: "Offline",
         summary: "Tally Prime, Income Tax, GST Filing and TDS",
         syllabusUrl: `${SYLLABUS_BASE}/diploma-in-bussiness-accounting-and-taxation-AE0v79gg7QSR5DKq.pdf`,
-        image: photo("business-accounting-taxation.jpg"),
       },
     ],
   },
   {
     id: "computer-skills",
     name: "Computer skills",
-    eyebrow: "MICROSOFT OFFICE COURSES",
-    heading: { before: "", accent: "Computer skills" },
-    subline: "Master essential office software, operating systems, and digital tools.",
-    layout: "tiles",
+    title: "1-month computer courses",
+    icon: "computer",
+    layout: "rows",
     courses: [
       {
         slug: "computer-basics",
@@ -164,10 +175,9 @@ export const courseCategories: CourseCategory[] = [
   {
     id: "finance-and-accounting",
     name: "Finance and accounting",
-    eyebrow: "BUSINESS ACCOUNTING AND TAXATION",
-    heading: { before: "", accent: "Finance and accounting" },
-    subline: "Practical training in Tally Prime, GST, TDS, and corporate taxation.",
-    layout: "tiles",
+    title: "1-month accounting and taxation courses",
+    icon: "finance",
+    layout: "rows",
     courses: [
       {
         slug: "diploma-in-business-accounting-and-taxation-1-month",
