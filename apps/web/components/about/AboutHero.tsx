@@ -15,6 +15,7 @@ export function AboutHero() {
         <h1 className={styles.heading}>
           {heading.before}
           <span className={styles.accent}>{heading.accent}</span>
+          {heading.after}
         </h1>
         <p className={styles.subline}>{aboutHero.subline}</p>
       </Container>
