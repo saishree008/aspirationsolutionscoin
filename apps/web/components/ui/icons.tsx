@@ -261,3 +261,33 @@ export function FacebookIcon({ size = 18, ...p }: IconProps) {
     </svg>
   );
 }
+
+// Courses page: filter and banner facts (20px, 1.8 stroke).
+export function GridIcon({ size = 18, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 1.8)} {...p}>
+      <rect x="4" y="4" width="6.5" height="6.5" rx="1.5" />
+      <rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5" />
+      <rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5" />
+      <rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5" />
+    </svg>
+  );
+}
+
+export function BookIcon({ size = 20, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 1.8)} {...p}>
+      <path d="M12 6.5C10 5 7 4.5 3 5v13c4-.5 7 0 9 1.5 2-1.5 5-2 9-1.5V5c-4-.5-7 0-9 1.5Z" />
+      <path d="M12 6.5v13" />
+    </svg>
+  );
+}
+
+export function CalendarIcon({ size = 20, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 1.8)} {...p}>
+      <rect x="3.5" y="5" width="17" height="15" rx="2" />
+      <path d="M3.5 10h17M8 3v4M16 3v4" />
+    </svg>
+  );
+}
