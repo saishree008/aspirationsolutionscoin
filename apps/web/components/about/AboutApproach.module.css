@@ -1,0 +1,56 @@
+/* "How we teach": light grey band, three white cards. */
+
+.section {
+  background: linear-gradient(180deg, #f6f8fb 0%, #eef2f7 100%);
+  color: #111827;
+}
+
+.inner {
+  padding-top: clamp(72px, 11vh, 128px);
+  padding-bottom: clamp(72px, 11vh, 128px);
+}
+
+.points {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 28px);
+  margin: clamp(32px, 5vh, 48px) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.point {
+  padding: clamp(24px, 2.4vw, 36px);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 6px 16px rgba(16, 24, 40, 0.07), 0 1px 3px rgba(16, 24, 40, 0.05);
+}
+
+.num {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: #2563eb;
+}
+
+.title {
+  margin: 14px 0 0;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(24px, 1.9vw, 30px);
+  line-height: 1.15;
+  color: #0e1527;
+}
+
+.text {
+  margin: 10px 0 0;
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: #374151;
+}
+
+@media (max-width: 900px) {
+  .points {
+    grid-template-columns: 1fr;
+  }
+}
