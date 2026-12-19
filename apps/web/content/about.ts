@@ -1,93 +1,96 @@
 // About Us page text. Every fact here comes from the institute's own
-// Instagram, Facebook and Google Business Profile, or was confirmed by
-// Saishree. Don't add claims that aren't confirmed (e.g. "job guaranteed",
-// stenography, a founding year).
+// Instagram, Facebook and Google Business Profile, or from Saishree.
+// Don't add claims that aren't confirmed (e.g. "job guaranteed",
+// stenography, a founding year, "10+ years").
 
 export const aboutHero = {
   eyebrow: "ABOUT US",
   // Their own sign-off on Instagram: "Empowering Skills. Building Futures."
   heading: { before: "Empowering skills. ", accent: "Building futures." },
   subline:
-    "An ISO 9001:2015 certified institute of computer education in Panaji, Goa, teaching computer, accounting and tax skills from basic to advanced.",
+    "Practical computer, accounting and tax training for Goa\u2019s students, working professionals and businesses.",
 };
 
-export const aboutStory = {
-  eyebrow: "WHO WE ARE",
-  heading: { before: "Practical skills for ", accent: "real jobs" },
+export const aboutMission = {
+  eyebrow: "OUR MISSION",
+  heading: "Practical skills for real jobs",
   paragraphs: [
     "Aspiration Solutions is an institute of computer education at Kamat Tower, Patto, in Panaji. We teach the computer, accounting and tax skills that offices use every day, from the basics up to advanced level.",
-    "Our learners include students fresh out of college, working professionals adding a new skill, and teams sent by their companies. Diplomas run for 3 to 6 months, short courses for one month, in flexible batches that fit around college or work.",
-    "When a course ends, we stay with you: our placement support helps you take the next step.",
+    "Our learners include students fresh out of college, working professionals adding a new skill, and teams sent by their companies. Diplomas run for 3 to 6 months and short courses for one month.",
   ],
+  ticks: ["Flexible batches", "Placement support", "Training for companies"],
   image: {
-    src: "/images/about/learners-group.jpg",
-    width: 1040,
-    height: 780,
-    alt: "Learners and trainers together at Aspiration Solutions",
+    src: "/images/about/lab-session.jpg",
+    width: 1152,
+    height: 648,
+    alt: "Learners practising at computers in the training room",
+    label: "Practical session, Panaji",
   },
 };
 
-// Numbers shown in a row under the story. The Google rating comes from
+// Numbers row under the mission. The Google rating comes from
 // content/site.ts so it is changed in one place.
 export const aboutFacts = {
-  careers: { title: "1,000+", subtitle: "careers transformed" },
-  iso: { title: "ISO 9001:2015", subtitle: "certified" },
-  hrdf: { title: "HRDF", subtitle: "recognised, Govt of Goa" },
+  careers: { title: "1,000+", subtitle: "Careers transformed" },
+  hrdf: { title: "HRDF Recognised", subtitle: "Govt of Goa" },
+  iso: { title: "ISO Certified", subtitle: "ISO 9001:2015" },
 };
 
-// "Learn. Practice. Grow." is printed on the institute's own posters.
-export const aboutApproach = {
-  eyebrow: "HOW WE TEACH",
-  heading: { before: "Learn. Practice. ", accent: "Grow." },
-  points: [
-    {
-      title: "Learn",
-      text: "Each topic is explained step by step, from the basics up, with time to clear every doubt.",
-    },
-    {
-      title: "Practice",
-      text: "Hands-on work on the software offices use, such as Tally Prime, Excel and GST filing.",
-    },
-    {
-      title: "Grow",
-      text: "Flexible batches while you learn, and placement support when you finish.",
-    },
-  ],
+export type AboutEvent = {
+  date: string;
+  type: string;
+  title: string;
+  text: string;
+  place?: string;
+  image: { src: string; width: number; height: number; alt: string; fullWidth?: boolean };
 };
 
-export const aboutRecognition = {
-  eyebrow: "RECOGNITION",
-  heading: { before: "Certified for ", accent: "quality" },
-  items: [
+// Events and seminars, in the order Saishree gave them.
+// Add new ones to this list; the page lays them out left/right in turn.
+export const aboutEvents = {
+  heading: "History, seminars & corporate training",
+  subline: "Workshops, seminars and training we have run for institutions and companies across Goa.",
+  events: [
     {
-      title: "ISO 9001:2015 certified",
-      text: "Our quality management system is certified by International Certification & Inspection UK Ltd for computer training and software consultancy (certificate ICI/1050174/25, since March 2025).",
+      date: "1 Oct 2018",
+      type: "Seminar",
+      title: "GST in Tally for Goa University\u2019s Finance department",
+      text: "We were proud to train the staff of Goa University\u2019s Finance department on the GST module in Tally, showing how GST work is handled in the software they use every day.",
+      place: "Goa University",
+      image: {
+        src: "/images/about/events/goa-university-gst.jpg",
+        width: 1040,
+        height: 780,
+        alt: "Seminar on GST in Tally for Goa University Finance department staff",
+      },
     },
     {
-      title: "Recognised by HRDF, Government of Goa",
-      text: "We are a recognised training institute with the Human Resource Development Foundation of the Government of Goa.",
+      date: "4 Oct 2018",
+      type: "Corporate training",
+      title: "Tally ERP 9 and GST training for PWD Credit Society staff",
+      text: "Staff of the PWD Credit Society chose us for their training in Tally ERP 9 and GST. We were proud of the confidence they showed in us.",
+      place: "PWD Credit Society",
+      image: {
+        src: "/images/about/events/pwd-credit-society.jpg",
+        width: 1200,
+        height: 583,
+        alt: "PWD Credit Society staff in a Tally training session",
+        // Wide photo: show it whole so nobody at the edges is cut off.
+        fullWidth: true,
+      },
     },
-  ],
-  image: {
-    src: "/images/about/iso-certificate.jpg",
-    width: 458,
-    height: 640,
-    alt: "ISO 9001:2015 certificate of registration for M/s Aspiration Solutions",
-  },
-};
-
-export const aboutBeyond = {
-  eyebrow: "BEYOND THE CLASSROOM",
-  heading: { before: "Learning with ", accent: "professionals" },
-  paragraphs: [
-    "We also run sessions for people already at work. In December 2026 we hosted an Interactive Accountant\u2019s Meet, where accounting professionals and learners shared practical knowledge on Tally Prime.",
-    "Companies can book training for their teams in computer and accounting software.",
-  ],
-  cta: { label: "Plan training for your team", href: "#contact" },
-  image: {
-    src: "/images/about/group-session.jpg",
-    width: 1280,
-    height: 958,
-    alt: "A group training session at Aspiration Solutions",
-  },
+    {
+      date: "7 Oct 2019",
+      type: "Milestone",
+      title: "First class at our EDC branch",
+      text: "On 7 October 2019 we held the first class at our EDC branch in Patto, Panaji, with five tables and five computers. Every learner had a system of their own to practise on.",
+      place: "EDC Complex, Patto, Panaji",
+      image: {
+        src: "/images/about/events/edc-first-class.jpg",
+        width: 1200,
+        height: 628,
+        alt: "Learners at the first class in the EDC branch",
+      },
+    },
+  ] satisfies AboutEvent[],
 };
