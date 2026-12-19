@@ -1,8 +1,24 @@
 /* Header over the hero photo (transparent). Values copied from the
    approved design: docs/design/homepage-approved-canvas.html */
 
+/* Keeps the full-size bar's space in the page; the bar itself is fixed. */
 .header {
   position: relative;
+  min-height: clamp(72px, 12vh, 120px);
+}
+
+/* Fixed to the top of the window. Transparent at the top of the page;
+   once scrolled it becomes a smaller solid navy bar (Saishree 2026-12-19). */
+.fixedBar {
+  position: fixed;
+  z-index: 50;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: transparent;
+  transition:
+    background-color 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
 .bar {
@@ -10,6 +26,7 @@
   align-items: center;
   gap: clamp(24px, 3vw, 40px);
   min-height: clamp(72px, 12vh, 120px);
+  transition: min-height 0.25s ease;
 }
 
 /* Logo sits lower than the nav and overlaps the hero (Saishree 2026-12-13). */
@@ -20,12 +37,41 @@
   height: clamp(64px, min(9vw, 13vh), 124px);
   position: relative;
   top: clamp(20px, 4.2vh, 40px);
+  transition:
+    height 0.25s ease,
+    top 0.25s ease;
 }
 
 .logo {
   height: clamp(60px, min(8.3vw, 12vh), 114px);
   width: auto;
   display: block;
+  transition: height 0.25s ease;
+}
+
+/* Smaller version while scrolling. */
+.scrolled {
+  background: var(--color-navy);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.22);
+}
+.scrolled .bar {
+  min-height: var(--header-compact);
+}
+.scrolled .logoLink {
+  height: 52px;
+  top: 0;
+}
+.scrolled .logo {
+  height: 48px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fixedBar,
+  .bar,
+  .logoLink,
+  .logo {
+    transition: none;
+  }
 }
 
 .nav {
@@ -41,12 +87,6 @@
 .navLink {
   text-decoration: none;
   padding: 6px 0;
-}
-
-.navLinkMenu {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
 }
 
 /* DM Sans has no "→", so on the canvas the arrow comes from the
@@ -102,6 +142,15 @@
 }
 
 @media (max-width: 760px) {
+  .scrolled .bar {
+    min-height: 60px;
+  }
+  .scrolled .logoLink {
+    height: 44px;
+  }
+  .scrolled .logo {
+    height: 40px;
+  }
   .nav {
     display: none;
   }
@@ -115,9 +164,10 @@
   .mobileNav.open {
     display: flex;
   }
+  /* Fixed, so the menu opens in view wherever the page is scrolled. */
   .mobileNav {
-    position: absolute;
-    z-index: 20;
+    position: fixed;
+    z-index: 60;
     top: 12px;
     left: 12px;
     right: 12px;
