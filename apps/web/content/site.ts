@@ -44,11 +44,11 @@ export type NavItem = { label: string; href: string; hasMenu?: boolean };
 // Main navigation, in the order shown in the approved design.
 // Links to pages that don't exist yet stay as "#" for now.
 export const mainNav: NavItem[] = [
-  { label: "Courses", href: "#courses", hasMenu: true },
-  { label: "Services", href: "#areas" },
+  { label: "Courses", href: "/#courses", hasMenu: true },
+  { label: "Services", href: "/#areas" },
   { label: "About Us", href: "#" },
-  { label: "Why Us", href: "#why" },
-  { label: "Testimonials", href: "#reviews" },
+  { label: "Why Us", href: "/#why" },
+  { label: "Testimonials", href: "/#reviews" },
 ];
 
 export const enquireCta = { label: "Enquire Now", href: "#contact" };

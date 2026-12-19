@@ -1,0 +1,47 @@
+/* Courses page banner: same navy and blue accents as the homepage
+   diplomas band, with the transparent header on top. */
+
+.hero {
+  position: relative; /* the phone menu panel is positioned against this */
+  color: #fff;
+  overflow: hidden;
+  background:
+    radial-gradient(900px 520px at 100% 0%, rgba(46, 84, 170, 0.22), transparent 70%),
+    radial-gradient(800px 500px at 0% 100%, rgba(40, 70, 150, 0.14), transparent 70%),
+    #0e1527;
+}
+
+.body {
+  position: relative;
+  padding-top: clamp(56px, 9vh, 96px);
+  padding-bottom: clamp(56px, 9vh, 96px);
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: #5b9bff;
+}
+
+.heading {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(38px, 4.4vw, 64px);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+.accent {
+  color: #5b9bff;
+}
+
+.subline {
+  margin: 16px 0 0;
+  max-width: 560px;
+  font-size: clamp(15px, 1.1vw, 17px);
+  line-height: 1.6;
+  color: #c3cbda;
+}

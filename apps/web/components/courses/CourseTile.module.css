@@ -1,0 +1,66 @@
+/* Same tile look as the homepage one-month courses (ShortCourses.module.css),
+   with a topic line and two links. */
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  padding: 22px 22px 18px;
+  background: #fff;
+  border: 1px solid #eef0f3;
+  box-shadow: 0 6px 16px rgba(16, 24, 40, 0.11), 0 1px 3px rgba(16, 24, 40, 0.06);
+  border-radius: 12px;
+}
+
+.title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #111827;
+}
+
+.meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 6px 0 0;
+  font-size: 12.5px;
+  color: #6b7280;
+}
+
+.summary {
+  margin: 12px 0 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #374151;
+}
+
+.actions {
+  display: flex;
+  gap: 20px;
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+.actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.enquire {
+  color: #2563eb;
+}
+
+.syllabus {
+  color: #5b6478;
+}
+
+.actions a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
