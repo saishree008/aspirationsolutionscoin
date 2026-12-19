@@ -5,7 +5,7 @@ export const site = {
   name: "Aspiration Solutions",
   logoAlt: "Aspiration Solutions, Institute of Computer Education",
   googleProfileUrl: "https://maps.google.com/?cid=14225060777715339427",
-  googleRating: { score: "4.8", reviews: 335 },
+  googleRating: { score: "4.8", reviews: 337 },
   phone: { display: "073876 83716", href: "tel:+917387683716" },
   email: "info@aspirationsolutions.co.in",
   address: "407, 4th Floor, EDC Complex, Kamat Tower, Patto Plaza, Panaji, Goa 403001",
@@ -27,7 +27,7 @@ export const footerNav = {
     { label: "Finance and accounting", href: "#" },
   ],
   company: [
-    { label: "About", href: "#" },
+    { label: "About", href: "/about" },
     { label: "Corporate Training", href: "#" },
     { label: "Services", href: "#" },
     { label: "Contact", href: "#contact" },
@@ -46,7 +46,7 @@ export type NavItem = { label: string; href: string };
 export const mainNav: NavItem[] = [
   { label: "Courses", href: "/courses" },
   { label: "Services", href: "/#areas" },
-  { label: "About Us", href: "#" },
+  { label: "About Us", href: "/about" },
 ];
 
 export const enquireCta = { label: "Enquire Now", href: "#contact" };
