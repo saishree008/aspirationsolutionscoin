@@ -1,8 +1,8 @@
 import { Container } from "@/components/layout/Container";
 import { ArrowRightIcon, BookIcon, CheckIcon, DiplomaIcon } from "@/components/ui/icons";
-import { aboutOffer } from "@/content/about";
+import { offerSection } from "@/content/home";
 import { courseCategories } from "@/content/courses";
-import styles from "./AboutOffer.module.css";
+import styles from "./WhatWeOffer.module.css";
 
 /** Course titles of some categories, without repeats. */
 function titles(ids: string[]) {
@@ -23,11 +23,11 @@ function diplomasWithDuration() {
 }
 
 /**
- * "What we offer": two panels, diplomas (navy) and 1-month courses
+ * "What we offer": two panels, diplomas (blue) and 1-month courses
  * (white), each listing the real course names from content/courses.ts.
  */
-export function AboutOffer() {
-  const { diplomas, short } = aboutOffer;
+export function WhatWeOffer() {
+  const { diplomas, short } = offerSection;
   const diplomaList = diplomasWithDuration();
   const computer = titles(["computer-skills"]);
   // "Diploma in" is dropped here: these are the 1-month versions.
@@ -37,9 +37,9 @@ export function AboutOffer() {
     <section className={styles.section} id="offer">
       <Container className={styles.inner}>
         <div className={styles.head}>
-          <p className={styles.eyebrow}>{aboutOffer.eyebrow}</p>
-          <h2 className={styles.heading}>{aboutOffer.heading}</h2>
-          <p className={styles.subline}>{aboutOffer.subline}</p>
+          <p className={styles.eyebrow}>{offerSection.eyebrow}</p>
+          <h2 className={styles.heading}>{offerSection.heading}</h2>
+          <p className={styles.subline}>{offerSection.subline}</p>
         </div>
 
         <div className={styles.grid}>
