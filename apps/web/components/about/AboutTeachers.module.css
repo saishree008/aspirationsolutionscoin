@@ -1,22 +1,16 @@
-/* Teachers: centred heading and a row of simple trainer cards. */
+/* Meet our teachers: plain white section, round photos in centred rows
+   (Saishree's picture, 2026-12-20). */
 
 .section {
-  background: linear-gradient(180deg, #f6f8fb 0%, #eef2f7 100%);
+  background: #fff;
   color: #111827;
+  border-top: 1px solid #eceef2;
 }
 
 .inner {
   padding-top: clamp(64px, 10vh, 112px);
-  padding-bottom: clamp(64px, 10vh, 112px);
+  padding-bottom: clamp(48px, 8vh, 96px);
   text-align: center;
-}
-
-.eyebrow {
-  margin: 0 0 10px;
-  font-size: 12.5px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  color: #2563eb;
 }
 
 .heading {
@@ -29,92 +23,68 @@
   color: #0e1527;
 }
 
-.subline {
-  margin: 12px auto 0;
-  max-width: 620px;
-  font-size: clamp(15px, 1.1vw, 17px);
-  color: #5b6478;
-}
-
+/* Up to five per row; extra people wrap into a centred row below. */
 .grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: clamp(16px, 2vw, 28px);
-  margin: clamp(36px, 5vh, 56px) 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(36px, 5vh, 56px) clamp(24px, 3.5vw, 56px);
+  max-width: 1100px;
+  margin: clamp(40px, 6vh, 64px) auto 0;
   padding: 0;
   list-style: none;
 }
 
-.card {
+.person {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 32px 22px 28px;
-  border: 1px solid #e6e8ee;
-  border-radius: 14px;
-  background: #fff;
-  box-shadow: 0 6px 20px rgba(14, 21, 39, 0.05);
+  width: clamp(150px, 15vw, 180px);
 }
 
-.avatar {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 88px;
-  height: 88px;
+.photo {
+  position: relative;
+  display: block;
+  width: clamp(120px, 10vw, 150px);
+  aspect-ratio: 1;
+  overflow: hidden;
   border-radius: 50%;
-  background: #e8f0fc;
-  color: #1a2f6e;
+  background: #e8ebf0;
+}
+
+.photo img {
+  object-fit: cover;
 }
 
 .name {
   margin: 18px 0 0;
-  font-size: 18px;
-  font-weight: 700;
+  font-size: 17px;
+  font-weight: 600;
   color: #0e1527;
 }
 
-.subjects {
-  margin: 6px 0 0;
-  font-size: 14.5px;
-  font-weight: 500;
-  line-height: 1.45;
-  color: #2563eb;
-}
-
-.facts {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  width: 100%;
-  margin: 18px 0 0;
-  padding: 16px 0 0;
-  border-top: 1px solid #eceef2;
-  list-style: none;
+.role {
+  margin: 6px 0 4px;
   font-size: 14px;
-  color: #374151;
-}
-
-.facts li {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-}
-
-.facts svg {
-  flex: none;
+  line-height: 1.45;
   color: #5b6478;
 }
 
-@media (max-width: 1000px) {
-  .grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+.meta {
+  margin: 2px 0 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #8a91a0;
 }
 
 @media (max-width: 560px) {
   .grid {
-    grid-template-columns: 1fr;
+    gap: 32px 16px;
+  }
+  .person {
+    width: calc(50% - 8px);
+  }
+  .photo {
+    width: 112px;
   }
 }

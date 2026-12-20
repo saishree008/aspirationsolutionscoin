@@ -248,16 +248,22 @@ export type AboutTeacher = {
   subjects: string;
   qualification: string;
   experience: string;
+  /** Square photo, shown in a circle. Leave out to show a placeholder. */
+  photo?: string;
 };
 
 export const aboutTeachers = {
-  eyebrow: "OUR TEACHERS",
-  heading: "Learn from people who do the work",
-  subline: "Our trainers bring classroom experience and real office practice to every batch.",
+  // Layout from Saishree's picture (2026-12-20): heading, round photos,
+  // name and role underneath. 7 placeholder people with AI-generated
+  // faces (not real staff), to be replaced (Saishree 2026-12-20).
+  heading: "Meet our team",
   teachers: [
-    { name: "Trainer name", subjects: "Tally Prime, GST and TDS", qualification: "M.Com", experience: "10 years of teaching" },
-    { name: "Trainer name", subjects: "MS Office and Advanced Excel", qualification: "BCA", experience: "6 years of teaching" },
-    { name: "Trainer name", subjects: "Income tax and business accounting", qualification: "B.Com, Tally certified", experience: "8 years of teaching" },
-    { name: "Trainer name", subjects: "Computer basics and office management", qualification: "B.Sc (Computer Science)", experience: "5 years of teaching" },
+    { name: "Team member", subjects: "Tally Prime, GST and TDS trainer", qualification: "M.Com", experience: "10 years of experience", photo: "/images/about/team/placeholder-1.jpg" },
+    { name: "Team member", subjects: "MS Office and Advanced Excel trainer", qualification: "BCA", experience: "6 years of experience", photo: "/images/about/team/placeholder-2.jpg" },
+    { name: "Team member", subjects: "Income tax and accounting trainer", qualification: "B.Com, Tally certified", experience: "8 years of experience", photo: "/images/about/team/placeholder-3.jpg" },
+    { name: "Team member", subjects: "Full-stack web developer", qualification: "B.E. (Computer Engineering)", experience: "7 years of experience", photo: "/images/about/team/placeholder-4.jpg" },
+    { name: "Team member", subjects: "Python and data analytics expert", qualification: "MCA", experience: "6 years of experience", photo: "/images/about/team/placeholder-5.jpg" },
+    { name: "Team member", subjects: "AI and machine learning engineer", qualification: "M.Tech (Computer Science)", experience: "5 years of experience", photo: "/images/about/team/placeholder-6.jpg" },
+    { name: "Team member", subjects: "Computer basics and office management trainer", qualification: "B.Sc (Computer Science)", experience: "5 years of experience", photo: "/images/about/team/placeholder-7.jpg" },
   ] as AboutTeacher[],
 };
