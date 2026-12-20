@@ -18,46 +18,6 @@ export const trustBar = {
   hrdf: { title: "Govt of Goa", subtitle: "HRDF Recognised" },
 };
 
-export type AudienceIcon = "graduate" | "promotion" | "team";
-
-export const whoSection = {
-  badge: "1,000+ careers transformed",
-  heading: "Where do you fit in?",
-  subline: "Practical training that fits where you are and where you want to go.",
-  image: {
-    src: "/images/who/who-learners.jpg",
-    width: 1020,
-    height: 1184,
-    alt: "Learners working at computers with a trainer",
-  },
-  cards: [
-    {
-      icon: "graduate" as AudienceIcon,
-      iconColor: "#1F6FE0",
-      title: "Fresh out of college?",
-      text: "Build the practical computer skills employers actually hire for\u2014plus job assistance when you finish.",
-      tags: ["Job-Ready Skills", "Placement Support"],
-      link: { label: "Explore diplomas", href: "#courses" },
-    },
-    {
-      icon: "promotion" as AudienceIcon,
-      iconColor: "#5A5BD5",
-      title: "Ready for a promotion?",
-      text: "Add high-demand accounting and tax tools to your resume without putting your day job on hold.",
-      tags: ["Learn at Your Pace", "Weekend / Evening Batches"],
-      link: { label: "View short courses", href: "#courses" },
-    },
-    {
-      icon: "team" as AudienceIcon,
-      iconColor: "#2A8DBE",
-      title: "Train your workforce",
-      text: "Equip your staff with the exact software and AI workflows your office relies on every single day.",
-      tags: ["Custom Batches", "AI Workflows"],
-      link: { label: "Plan a custom batch", href: "#contact" },
-    },
-  ],
-};
-
 export type CourseCard = {
   title: string;
   duration: string;
@@ -325,22 +285,34 @@ export const teamSection = {
   ] as TeamMember[],
 };
 
-// "What we offer", homepage, under the trust bar (Saishree 2026-12-20). The course
-// names come from content/courses.ts, so they stay in step with /courses.
+// "What we offer", homepage, under the trust bar. Layout from Saishree's
+// picture (2026-12-20): three program rows on the left, a deep blue panel
+// on the right.
+export type OfferIcon = "diploma" | "module" | "corporate";
+
 export const offerSection = {
-  eyebrow: "WHAT WE OFFER",
-  heading: "Courses built around your time",
-  subline: "Go deep with a diploma, or pick up one skill in a month. Every course is practical and made for the workplace.",
-  diplomas: {
-    tag: "3 to 6 months",
-    title: "Diploma courses",
-    text: "Complete programmes that take you from the basics to job-ready skills in computers, office work and accounting.",
-    cta: { label: "Explore diplomas", href: "/courses" },
-  },
-  short: {
-    tag: "1 month",
-    title: "Short-term courses",
-    text: "Focused courses on a single tool or topic, for students and working professionals who want to add a skill quickly.",
-    cta: { label: "Explore short courses", href: "/courses" },
-  },
+  eyebrow: "OUR PROGRAMS",
+  heading: "Training designed for your goals.",
+  text: "Choose a full diploma, a one-month skill module or training for your team. Open to every learner.",
+  cta: { label: "Speak with an advisor", href: "/#contact" },
+  items: [
+    {
+      icon: "diploma" as OfferIcon,
+      title: "Professional diplomas",
+      text: "Practical 3 to 6 month career programmes, with job assistance when you finish.",
+      link: { label: "Explore diplomas", href: "/courses" },
+    },
+    {
+      icon: "module" as OfferIcon,
+      title: "Specialised skill modules",
+      text: "One-month practical courses in Tally, GST, income tax, TDS and Excel.",
+      link: { label: "View skill modules", href: "/courses" },
+    },
+    {
+      icon: "corporate" as OfferIcon,
+      title: "Corporate training",
+      text: "Training in accounting and computer software, planned around your team\u2019s needs.",
+      link: { label: "Enquire for teams", href: "/#contact" },
+    },
+  ],
 };

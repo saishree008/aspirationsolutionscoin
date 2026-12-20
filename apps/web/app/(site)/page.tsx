@@ -8,7 +8,6 @@ import { ShortCourses } from "@/components/home/ShortCourses";
 import { TeamSection } from "@/components/home/TeamSection";
 import { TrustBar } from "@/components/home/TrustBar";
 import { WhatWeOffer } from "@/components/home/WhatWeOffer";
-import { WhoShouldJoin } from "@/components/home/WhoShouldJoin";
 import { WhyChooseUs } from "@/components/home/WhyChooseUs";
 
 // Homepage, ported section by section from the approved design
@@ -23,7 +22,6 @@ export default function HomePage() {
         <TrustBar />
       </div>
       <WhatWeOffer />
-      <WhoShouldJoin />
       <PopularCourses />
       <ShortCourses />
       <AreasOfInterest />
