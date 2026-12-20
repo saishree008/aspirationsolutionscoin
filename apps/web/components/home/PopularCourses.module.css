@@ -1,5 +1,6 @@
-/* "Get job-ready with our diplomas": navy band with four course cards.
-   Values copied from the approved design. */
+/* "Our diplomas": deep blue band, featured diploma card + list.
+   Hovering a row highlights it and swaps the featured card
+   (Saishree 2026-12-21, design 2, deep blue background). */
 
 .section {
   position: relative;
@@ -19,171 +20,278 @@
 
 .head {
   display: flex;
+  flex-wrap: wrap;
   align-items: flex-end;
   justify-content: space-between;
-  gap: 14px 32px;
-  margin-bottom: clamp(28px, 4.5vh, 44px);
+  gap: 24px 60px;
+  margin-bottom: 48px;
 }
 
-.allLink {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  color: #fff;
-  font-size: 14.5px;
-  font-weight: 500;
-  text-decoration: none;
-  white-space: nowrap;
+.heading {
+  max-width: 680px;
+}
+.heading h2 {
+  font-size: clamp(34px, 3.4vw, 52px);
+}
+.heading h2 span {
+  font-style: italic;
+}
+
+.text {
+  max-width: 430px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 17px;
+  line-height: 1.6;
 }
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: clamp(14px, 1.3vw, 20px);
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 20px;
 }
 
-.card {
-  display: flex;
-  flex-direction: column;
-  background: rgba(255, 255, 255, 0.12);
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  border-radius: 12px;
+/* Featured card: all diplomas stacked, the active one fades in. */
+.featured {
+  position: relative;
+  min-height: 420px;
+  border-radius: 16px;
   overflow: hidden;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  background: #fff;
+  color: #0e1527;
+  box-shadow: 0 20px 50px rgba(10, 20, 60, 0.22);
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #fff;
+  opacity: 0;
+  transform: scale(0.985);
+  pointer-events: none;
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+.slide.on {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
 }
 
 .photo {
-  position: relative;
-  aspect-ratio: 5 / 4;
-  background: rgba(255, 255, 255, 0.12);
+  overflow: hidden;
 }
 
 .photo img {
-  position: absolute;
-  inset: 0;
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  display: block;
+  transform: scale(1.06);
+  transition: transform 1.2s ease;
 }
 
-.badge {
-  position: absolute;
-  left: 14px;
-  bottom: 14px;
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  padding: 6px 12px;
-  border-radius: 999px;
-  background: rgba(20, 36, 90, 0.8);
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  -webkit-backdrop-filter: blur(6px);
-  backdrop-filter: blur(6px);
-  font-size: 12px;
-  font-weight: 500;
-  color: #fff;
-  line-height: 1;
+.slide.on .photo img {
+  transform: scale(1);
 }
 
 .body {
   display: flex;
   flex-direction: column;
-  flex: 1;
-  padding: clamp(16px, 1.3vw, 20px);
+  padding: clamp(26px, 2.6vw, 40px);
+}
+
+.tag {
+  align-self: flex-start;
+  padding: 6px 10px;
+  border-radius: 99px;
+  background: #e8f0fc;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
 }
 
 .title {
-  margin: 0;
-  font-size: clamp(15.5px, 1.15vw, 17px);
-  font-weight: 600;
-  line-height: 1.3;
-  color: #f1f4fa;
-  letter-spacing: -0.005em;
+  margin: 20px 0 0;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(26px, 2.2vw, 34px);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
 }
 
-.meta {
+.summary {
+  margin: 14px 0 0;
+  color: #5b6478;
+  font-size: 15.5px;
+  line-height: 1.6;
+}
+
+.foot {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 5px;
-  margin-top: 11px;
-  font-size: 12px;
-  white-space: nowrap;
-  color: #dbe6ff;
-}
-
-.meta span {
-  display: inline-flex;
   align-items: center;
-  gap: 6px;
-}
-
-.actions {
-  display: flex;
-  gap: 8px;
+  justify-content: space-between;
+  gap: 12px;
   margin-top: auto;
-  padding-top: 18px;
+  padding-top: 28px;
 }
 
-.actions a {
-  flex: 1;
+.duration {
+  font-size: 14.5px;
+  font-weight: 600;
+}
+
+.button {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  gap: 5px;
-  min-height: 40px;
-  padding: 0 6px;
+  gap: 10px;
+  padding: 14px 22px;
   border-radius: 7px;
-  font-size: 12.5px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 15px;
   font-weight: 600;
   text-decoration: none;
-  white-space: nowrap;
-  box-sizing: border-box;
+  transition: background 0.2s;
+}
+.button:hover {
+  background: #1d4ed8;
 }
 
-.actions svg {
-  width: 13px;
-  height: 13px;
+/* List of diplomas */
+.list {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.actions a.primary {
-  flex: 1.2;
+.row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 84px 1fr 36px;
+  align-items: center;
+  gap: 18px;
+  height: 100%;
+  padding: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  text-decoration: none;
+  transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease, color 0.3s ease;
+}
+
+.row::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 14px;
+  bottom: 14px;
+  width: 3px;
+  border-radius: 3px;
+  background: #2563eb;
+  transform: scaleY(0);
+  transition: transform 0.3s ease;
+}
+
+.thumb {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 8px;
+  filter: saturate(0.85);
+  transition: filter 0.3s;
+}
+
+.rowTitle {
+  display: block;
+  font-size: 16.5px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.rowMeta {
+  display: block;
+  margin-top: 6px;
+  color: rgba(255, 255, 255, 0.66);
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.rowArrow {
+  display: grid;
+  place-items: center;
+  transition: transform 0.3s ease;
+}
+
+.row.current {
   background: #fff;
-  color: #1d4ed8;
+  color: #0e1527;
+  transform: translateX(-8px);
+  box-shadow: 0 14px 34px rgba(10, 20, 60, 0.25);
+}
+.row.current::before {
+  transform: scaleY(1);
+}
+.row.current .thumb {
+  filter: none;
+}
+.row.current .rowMeta,
+.row.current .rowArrow {
+  color: #2563eb;
+}
+.row.current .rowArrow {
+  transform: translateX(4px);
 }
 
-.actions a.secondary {
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  color: #e5e9f1;
+.all {
+  margin: 40px 0 0;
+  text-align: center;
 }
 
-@media (max-width: 1080px) {
+.all a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 3px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+@media (max-width: 900px) {
   .grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1fr;
+  }
+  .featured {
+    min-height: 500px;
+  }
+  .slide {
+    grid-template-columns: 1fr;
+    grid-template-rows: 220px 1fr;
+  }
+  .row {
+    grid-template-columns: 64px 1fr 28px;
+  }
+  .row.current {
+    transform: none;
   }
 }
 
-/* Phone: cards become a swipe row that runs to the screen edges. */
-@media (max-width: 640px) {
-  .grid {
-    display: flex;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    gap: 14px;
-    margin: 0 calc(-1 * var(--page-gutter));
-    padding: 0 var(--page-gutter) 6px;
-    scrollbar-width: none;
-  }
-  .grid::-webkit-scrollbar {
-    display: none;
-  }
-  .card {
-    flex: 0 0 84%;
-    scroll-snap-align: center;
-  }
-  .head {
-    flex-direction: column;
-    align-items: flex-start;
+@media (prefers-reduced-motion: reduce) {
+  .slide,
+  .photo img,
+  .row,
+  .row::before {
+    transition: none;
   }
 }

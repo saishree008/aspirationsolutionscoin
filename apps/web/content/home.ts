@@ -21,48 +21,50 @@ export const trustBar = {
 export type CourseCard = {
   title: string;
   duration: string;
-  mode: string;
+  /** One line of what the diploma covers (from the courses page). */
+  summary: string;
   image: { src: string; width: number; height: number };
   courseHref: string;
-  syllabusHref: string;
 };
 
+// Saishree 2026-12-21: design 2 (featured card + list, hover swaps the
+// featured diploma), deep blue band, her heading and subtext (polished).
 export const popularCourses = {
-  eyebrow: "POPULAR COURSES",
-  heading: { before: "Get job-ready with our ", accent: "diplomas" },
-  allCourses: { label: "All 14 courses", href: "#" },
+  eyebrow: "OUR DIPLOMAS",
+  heading: { before: "A degree won\u2019t build your career. ", accent: "Skills will." },
+  text: "Employers don\u2019t hire certificates. They hire people who can deliver from day one. Our diplomas give you the hands-on skills to do exactly that.",
+  featuredLabel: "FEATURED DIPLOMA",
+  otherLabel: "DIPLOMA",
+  viewLabel: "View course",
+  allCourses: { label: "See all courses", href: "/courses" },
   courses: [
+    {
+      title: "Diploma in Business Accounting & Taxation",
+      duration: "6 months",
+      summary: "Tally Prime, GST filing, Income Tax and TDS.",
+      image: { src: "/images/courses/business-accounting-taxation.jpg", width: 858, height: 696 },
+      courseHref: "/courses",
+    },
     {
       title: "Diploma in Office Management",
       duration: "6 months",
-      mode: "Offline",
+      summary: "MS Office, typing and Internet, plus Tally Prime and GST.",
       image: { src: "/images/courses/office-management.jpg", width: 858, height: 696 },
-      courseHref: "#",
-      syllabusHref: "#",
+      courseHref: "/courses",
     },
     {
       title: "Diploma in Computer Application",
       duration: "6 months",
-      mode: "Offline",
+      summary: "Windows, MS Office, Internet and typing.",
       image: { src: "/images/courses/computer-application.jpg", width: 858, height: 696 },
-      courseHref: "#",
-      syllabusHref: "#",
-    },
-    {
-      title: "Diploma in Business Accounting & Taxation",
-      duration: "6 months",
-      mode: "Offline",
-      image: { src: "/images/courses/business-accounting-taxation.jpg", width: 858, height: 696 },
-      courseHref: "#",
-      syllabusHref: "#",
+      courseHref: "/courses",
     },
     {
       title: "Diploma in Microsoft Office",
       duration: "3 months",
-      mode: "Offline",
+      summary: "Word, Excel, PowerPoint, Access and Internet.",
       image: { src: "/images/courses/microsoft-office.jpg", width: 858, height: 696 },
-      courseHref: "#",
-      syllabusHref: "#",
+      courseHref: "/courses",
     },
   ] satisfies CourseCard[],
 };
