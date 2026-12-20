@@ -12,7 +12,7 @@ const icons: Record<WhyIcon, typeof ClockIcon> = {
   schedule: ClockIcon,
 };
 
-/** Dark band with four glowing circles, one per reason to choose us. */
+/** Light band with four circles, one per reason to choose us. */
 export function WhyChooseUs() {
   const { heading } = whySection;
 
@@ -23,7 +23,7 @@ export function WhyChooseUs() {
       <Container className={styles.inner}>
         <div className={styles.head}>
           <SectionHeading
-            tone="dark"
+            tone="light"
             eyebrow={whySection.eyebrow}
             before={heading.before}
             accent={heading.accent}

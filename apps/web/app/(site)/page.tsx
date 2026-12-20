@@ -5,6 +5,7 @@ import heroStyles from "@/components/home/Hero.module.css";
 import { PopularCourses } from "@/components/home/PopularCourses";
 import { ReviewsBand } from "@/components/home/ReviewsBand";
 import { ShortCourses } from "@/components/home/ShortCourses";
+import { TeamSection } from "@/components/home/TeamSection";
 import { TrustBar } from "@/components/home/TrustBar";
 import { WhoShouldJoin } from "@/components/home/WhoShouldJoin";
 import { WhyChooseUs } from "@/components/home/WhyChooseUs";
@@ -25,6 +26,7 @@ export default function HomePage() {
       <ShortCourses />
       <AreasOfInterest />
       <WhyChooseUs />
+      <TeamSection />
       <ReviewsBand />
       <ContactSection />
     </main>
