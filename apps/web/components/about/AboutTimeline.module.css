@@ -54,9 +54,15 @@
 }
 
 .both {
-  /* Two photos: keep them smaller so the text keeps room. */
-  --photo: clamp(220px, 22vw, 340px);
-  grid-template-columns: var(--photo) minmax(0, 1fr) var(--photo);
+  /* Two photos side by side, to the right of the text. */
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+}
+
+.pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(16px, 1.6vw, 24px);
+  align-items: center;
 }
 
 .photoWrap {
@@ -136,8 +142,13 @@
   .flip .photoWrap {
     order: 0;
   }
-  /* On phones the second photo is left out to keep each event short. */
-  .both .photoWrap:last-child {
+  /* On phones the photos go above the text; the second one is left out
+     to keep each event short. */
+  .both .pair {
+    order: -1;
+    grid-template-columns: 1fr;
+  }
+  .both .pair .photoWrap:last-child {
     display: none;
   }
   .right {
