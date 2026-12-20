@@ -4,15 +4,13 @@
 // stenography, a founding year, "10+ years").
 
 export const aboutHero = {
-  // Banner text from Saishree's reference picture (2026-12-19). No
-  // eyebrow above it (Saishree 2026-12-20).
+  // Banner from Saishree's reference picture (2026-12-20). "Since 2017"
+  // is from her picture.
+  eyebrow: "ABOUT US \u2014 SINCE 2017",
   headingLines: ["A decade of practical,", "institution-grade training."],
   subline:
     "Empowering Goa\u2019s students, working professionals and businesses through specialised guest lectures, seminars and hands-on corporate training.",
   primary: { label: "Explore Courses", href: "/courses" },
-  secondary: { label: "Enquire Now", href: "/#contact" },
-  // Shown under the buttons; confirmed by Saishree 2026-12-16.
-  note: "1,000+ careers transformed in Goa",
   image: {
     src: "/images/about/lab-session.jpg",
     width: 1152,
@@ -27,10 +25,11 @@ export const aboutFounder = {
   eyebrow: "MEET OUR FOUNDER",
   name: "Vivek Bhandari",
   role: "Founder, Aspiration Solutions",
+  // Wording from Saishree (2026-12-20).
   paragraphs: [
-    "Vivek Bhandari started Aspiration Solutions with just five computers and five students. Nothing came easy, but the institute grew with every batch and every experience, and that small classroom is where the journey began.",
-    "Alongside leading the institute, he works as a software consultant for Tally Prime, guiding businesses to implement and use it efficiently, and as a TDS consultant. Since September 2022 he has also been part-time faculty at the Goa Branch of WIRC of ICAI, teaching Advanced ITT courses to CA students. He studied at Goa University.",
-    "He is still aiming higher. His goal is to make technology simple for young people and for companies, and to share a decade of hands-on experience so they can grow.",
+    "Vivek Bhandari, a Goa University alumnus, started Aspiration Solutions with one goal in mind: making practical, job-ready technology skills accessible to everyone. Progress was hard-earned, yet every batch and lesson sharpened the institute, turning that clear vision into a trusted training hub.",
+    "Alongside leading Aspiration Solutions, he advises businesses as a Tally Prime software and TDS consultant, and has served since September 2022 as part-time faculty for the Goa Branch of WIRC of ICAI, teaching Advanced ITT to CA students.",
+    "Now a decade in, he is still aiming higher: making technology practical for young learners and organisations, and turning hands-on experience into measurable growth.",
   ],
   // From his LinkedIn skills.
   skills: [
@@ -51,10 +50,6 @@ export const aboutFounder = {
 export const aboutMission = {
   eyebrow: "OUR MISSION",
   heading: "Bridging the gap between theory and workplace reality",
-  paragraphs: [
-    "Aspiration Solutions is an institute of computer education at Kamat Tower, Patto, in Panaji. We don\u2019t just teach software: we prepare learners for the day-to-day work of offices, tax consultancies and accounting departments, with practical training in Tally Prime, GST, income tax filing and office computing.",
-    "Our learners include students fresh out of college, working professionals adding a new skill, and teams sent by their companies. Diplomas run for 3 to 6 months and short courses for one month.",
-  ],
   ticks: ["Flexible batches", "Placement support", "Training for companies"],
   allCourses: { label: "View all courses", href: "/courses" },
   // What we do, from the courses page, the ISO certificate scope and the
@@ -204,9 +199,9 @@ export const aboutEvents = {
       text: "Our founder, Vivek Bhandari, was invited as a feature speaker at the BNI Aparant weekly business meeting at Hotel Fortune Miramar. Speaking as an ERP consultant, he showed local business owners how the right business systems and accounting software can make everyday work simpler and help a business grow. The morning was also a chance to connect with entrepreneurs from across Panaji.",
       place: "Hotel Fortune Miramar, Panaji",
       image: {
-        src: "/images/about/events/bni-poster.jpg",
+        src: "/images/about/events/bni-speakers.jpg",
         width: 1440,
-        height: 1292,
+        height: 996,
         alt: "BNI Aparant poster with Vivek Bhandari of Aspiration Solutions as a feature speaker",
       },
     },
@@ -243,4 +238,26 @@ export const aboutCta = {
   heading: "Not sure where to start?",
   text: "Talk to our team for free career guidance and find the course that fits you.",
   button: { label: "Enquire Now", href: "/#contact" },
+};
+
+// Teachers section under the events. DUMMY DATA (Saishree asked for
+// placeholders, 2026-12-20): replace every entry with real names,
+// qualifications and experience before launch.
+export type AboutTeacher = {
+  name: string;
+  subjects: string;
+  qualification: string;
+  experience: string;
+};
+
+export const aboutTeachers = {
+  eyebrow: "OUR TEACHERS",
+  heading: "Learn from people who do the work",
+  subline: "Our trainers bring classroom experience and real office practice to every batch.",
+  teachers: [
+    { name: "Trainer name", subjects: "Tally Prime, GST and TDS", qualification: "M.Com", experience: "10 years of teaching" },
+    { name: "Trainer name", subjects: "MS Office and Advanced Excel", qualification: "BCA", experience: "6 years of teaching" },
+    { name: "Trainer name", subjects: "Income tax and business accounting", qualification: "B.Com, Tally certified", experience: "8 years of teaching" },
+    { name: "Trainer name", subjects: "Computer basics and office management", qualification: "B.Sc (Computer Science)", experience: "5 years of teaching" },
+  ] as AboutTeacher[],
 };

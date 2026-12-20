@@ -19,7 +19,7 @@ const icons: Record<AreaIcon, React.ReactNode> = {
   events: <CalendarIcon size={22} />,
 };
 
-/** "Our mission": heading and text, then a row of what-we-do cards. */
+/** "Our mission": a wide heading and ticks, then a row of what-we-do cards. */
 export function AboutWhatWeDo() {
   return (
     <section className={styles.section}>
@@ -33,13 +33,6 @@ export function AboutWhatWeDo() {
             {aboutMission.allCourses.label}
             <ArrowRightIcon size={14} />
           </a>
-        </div>
-        <div className={styles.intro}>
-          {aboutMission.paragraphs.map((p) => (
-            <p key={p} className={styles.text}>
-              {p}
-            </p>
-          ))}
         </div>
         <ul className={styles.ticks}>
           {aboutMission.ticks.map((t) => (
