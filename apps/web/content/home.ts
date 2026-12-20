@@ -88,55 +88,58 @@ export const shortCourses = {
   ],
 };
 
-export type AreaIcon = "diploma" | "computer" | "finance" | "corporate" | "code" | "chat";
+export type AreaIcon = "code" | "ai" | "marketing" | "steno" | "accounting" | "computer" | "corporate";
 
+// Saishree 2026-12-21: areas = coding, AI, digital marketing, stenography,
+// accounting, computer basics + corporate training (numbered-list design).
+// Coding, AI, marketing and steno have no course pages yet: link to enquiry.
 export const areasSection = {
-  eyebrow: "CATEGORIES & TRACKS",
-  heading: { before: "Choose your ", accent: "area of interest" },
-  subline: "Select a category to discover targeted programs, certifications, and career tracks.",
+  eyebrow: "AREAS OF LEARNING",
+  heading: { before: "The job market has moved on. ", accent: "Have your skills?" },
+  subline: "Pick a skill employers are hiring for now, from coding and AI to accounting and stenography.",
   areas: [
     {
-      icon: "diploma" as AreaIcon,
-      pill: "4 courses",
-      title: "Diplomas, 3 to 6 months",
-      text: "Comprehensive, job-ready programs with direct placement assistance.",
-      link: { label: "View diplomas", href: "#courses" },
+      icon: "code" as AreaIcon,
+      title: "Coding & programming",
+      text: "From your first line of code to building real applications.",
+      href: "#contact",
+    },
+    {
+      icon: "ai" as AreaIcon,
+      title: "Artificial intelligence",
+      text: "Put AI tools to work and stay ahead as jobs change.",
+      href: "#contact",
+    },
+    {
+      icon: "marketing" as AreaIcon,
+      title: "Digital marketing",
+      text: "Grow a brand online with social media, content and ads.",
+      href: "#contact",
+    },
+    {
+      icon: "steno" as AreaIcon,
+      title: "Stenography",
+      text: "Shorthand and high-speed typing for secretarial roles.",
+      href: "#contact",
+    },
+    {
+      icon: "accounting" as AreaIcon,
+      title: "Accounting & taxation",
+      text: "Tally Prime, GST, income tax and TDS, the way offices use them.",
+      href: "/courses",
     },
     {
       icon: "computer" as AreaIcon,
-      pill: "6 courses",
-      title: "Computer skills",
-      text: "Master essential office software, operating systems, and digital tools.",
-      link: { label: "View courses", href: "#courses" },
-    },
-    {
-      icon: "finance" as AreaIcon,
-      pill: "4 courses",
-      title: "Finance and accounting",
-      text: "Practical training in Tally Prime, GST, TDS, and corporate taxation.",
-      link: { label: "View courses", href: "#courses" },
-    },
-    {
-      icon: "corporate" as AreaIcon,
-      pill: "For companies",
-      title: "Corporate training",
-      text: "Custom software, accounting, and AI training tailored for business teams.",
-      link: { label: "Explore training", href: "#contact" },
-    },
-    {
-      icon: "code" as AreaIcon,
-      pill: "For career growth",
-      title: "Applications & software services",
-      text: "Practical software development, database, and application workflows.",
-      link: { label: "View programs", href: "#contact" },
+      title: "Computer essentials",
+      text: "Windows, MS Office and the internet, from the ground up.",
+      href: "/courses",
     },
   ],
-  consultation: {
-    icon: "chat" as AreaIcon,
-    pill: "Free consultation",
-    title: "Not sure? Book a free session",
-    text: "Get 1-on-1 career guidance with our expert advisors to find your path.",
-    button: { label: "Schedule session", href: "#contact" },
+  corporate: {
+    icon: "corporate" as AreaIcon,
+    title: "Corporate training",
+    text: "Any of these skills, taught to your team and planned around your work.",
+    link: { label: "Enquire for teams", href: "#contact" },
   },
 };
 

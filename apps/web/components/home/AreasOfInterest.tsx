@@ -1,78 +1,83 @@
 import { Container } from "@/components/layout/Container";
 import {
   ArrowRightIcon,
-  CalculatorIcon,
-  ChatIcon,
+  ChipIcon,
   CodeIcon,
-  DiplomaIcon,
+  LedgerIcon,
+  MegaphoneIcon,
   MonitorIcon,
+  PenIcon,
   UsersIcon,
 } from "@/components/ui/icons";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import headingStyles from "@/components/ui/SectionHeading.module.css";
 import { areasSection, type AreaIcon } from "@/content/home";
 import styles from "./AreasOfInterest.module.css";
 
-const icons: Record<AreaIcon, typeof ChatIcon> = {
-  diploma: DiplomaIcon,
-  computer: MonitorIcon,
-  finance: CalculatorIcon,
-  corporate: UsersIcon,
+const icons: Record<AreaIcon, typeof CodeIcon> = {
   code: CodeIcon,
-  chat: ChatIcon,
+  ai: ChipIcon,
+  marketing: MegaphoneIcon,
+  steno: PenIcon,
+  accounting: LedgerIcon,
+  computer: MonitorIcon,
+  corporate: UsersIcon,
 };
 
-/** "Choose your area of interest": category cards plus a free-session card. */
+/**
+ * "Areas of learning": heading + deep blue corporate card on the left,
+ * numbered list of skill areas on the right (Saishree 2026-12-21).
+ */
 export function AreasOfInterest() {
-  const { heading, areas, consultation } = areasSection;
-  const ConsultIcon = icons[consultation.icon];
+  const { heading, areas, corporate } = areasSection;
+  const CorporateIcon = icons[corporate.icon];
 
   return (
     <section id="areas" className={styles.section}>
-      <Container className={styles.inner}>
-        <SectionHeading
-          tone="light"
-          eyebrow={areasSection.eyebrow}
-          before={heading.before}
-          accent={heading.accent}
-          className={headingStyles.nowrapAccent}
-        />
-        <p className={styles.subline}>{areasSection.subline}</p>
+      <Container className={`${styles.inner} ${styles.layout}`}>
+        <div className={styles.aside}>
+          <SectionHeading
+            tone="light"
+            eyebrow={areasSection.eyebrow}
+            before={heading.before}
+            accent={heading.accent}
+            className={styles.heading}
+          />
+          <p className={styles.subline}>{areasSection.subline}</p>
 
-        <div className={styles.grid}>
-          {areas.map((area) => {
+          <a href={corporate.link.href} className={styles.corporate}>
+            <span className={styles.corporateIcon}>
+              <CorporateIcon size={22} />
+            </span>
+            <strong className={styles.corporateTitle}>{corporate.title}</strong>
+            <span className={styles.corporateText}>{corporate.text}</span>
+            <span className={styles.corporateLink}>
+              {corporate.link.label} <ArrowRightIcon size={15} />
+            </span>
+          </a>
+        </div>
+
+        <ol className={styles.list}>
+          {areas.map((area, i) => {
             const Icon = icons[area.icon];
             return (
-              <a key={area.title} href={area.link.href} className={styles.card}>
-                <span className={styles.top}>
+              <li key={area.title}>
+                <a href={area.href} className={styles.row}>
+                  <span className={styles.number}>{String(i + 1).padStart(2, "0")}</span>
                   <span className={styles.icon}>
-                    <Icon />
+                    <Icon size={20} />
                   </span>
-                  <span className={styles.pill}>{area.pill}</span>
-                </span>
-                <strong className={styles.title}>{area.title}</strong>
-                <span className={styles.text}>{area.text}</span>
-                <span className={styles.link}>
-                  {area.link.label} <ArrowRightIcon size={15} />
-                </span>
-              </a>
+                  <span>
+                    <strong className={styles.title}>{area.title}</strong>
+                    <span className={styles.text}>{area.text}</span>
+                  </span>
+                  <span className={styles.arrow}>
+                    <ArrowRightIcon size={16} />
+                  </span>
+                </a>
+              </li>
             );
           })}
-
-          <div className={`${styles.card} ${styles.consult}`}>
-            <span className={styles.top}>
-              <span className={styles.icon}>
-                <ConsultIcon />
-              </span>
-              <span className={styles.pill}>{consultation.pill}</span>
-            </span>
-            <strong className={styles.title}>{consultation.title}</strong>
-            <span className={styles.text}>{consultation.text}</span>
-            <a href={consultation.button.href} className={styles.button}>
-              {consultation.button.label} <ArrowRightIcon size={15} />
-            </a>
-          </div>
-        </div>
+        </ol>
       </Container>
     </section>
   );
