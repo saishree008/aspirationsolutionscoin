@@ -1,0 +1,134 @@
+/* Recent events: centred heading and a grid of cards, like the reviews
+   row in Saishree's reference picture. Photos keep their own shape. */
+
+.section {
+  background: #fff;
+  color: #111827;
+}
+
+.inner {
+  padding-top: clamp(64px, 10vh, 112px);
+  padding-bottom: clamp(64px, 10vh, 112px);
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: #2563eb;
+}
+
+.heading {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(30px, 3vw, 44px);
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  color: #0e1527;
+}
+
+.subline {
+  margin: 12px auto 0;
+  max-width: 620px;
+  font-size: clamp(15px, 1.1vw, 17px);
+  color: #5b6478;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 28px);
+  align-items: start;
+  margin: clamp(36px, 5vh, 52px) 0 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
+.card {
+  overflow: hidden;
+  border: 1px solid #e6eaf0;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 6px 16px rgba(16, 24, 40, 0.06);
+}
+
+.photo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.body {
+  padding: 20px 22px 22px;
+}
+
+.meta {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #2563eb;
+}
+
+.title {
+  margin: 8px 0 0;
+  font-size: clamp(17px, 1.3vw, 19px);
+  font-weight: 600;
+  line-height: 1.35;
+  color: #0e1527;
+}
+
+.text {
+  margin: 10px 0 0;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #374151;
+}
+
+.place {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 12px 0 0;
+  font-size: 13px;
+  color: #5b6478;
+}
+
+.moreRow {
+  margin-top: clamp(32px, 5vh, 48px);
+}
+
+.more {
+  min-height: 46px;
+  padding: 0 24px;
+  border: 1px solid #1a2f6e;
+  border-radius: 7px;
+  background: #fff;
+  color: #1a2f6e;
+  font: inherit;
+  font-size: 14.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.more:hover {
+  background: #1a2f6e;
+  color: #fff;
+}
+
+@media (max-width: 1100px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
