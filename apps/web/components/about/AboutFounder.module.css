@@ -1,0 +1,119 @@
+/* "Meet our founder": light grey band, portrait left, profile right. */
+
+.section {
+  background: linear-gradient(180deg, #f6f8fb 0%, #eef2f7 100%);
+  color: #111827;
+}
+
+.inner {
+  padding-top: clamp(64px, 10vh, 112px);
+  padding-bottom: clamp(64px, 10vh, 112px);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: clamp(240px, 24vw, 340px) minmax(0, 1fr);
+  gap: clamp(32px, 5vw, 88px);
+  align-items: center;
+}
+
+.photoWrap {
+  position: relative;
+  padding: 0 0 14px 14px;
+}
+
+.block {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 40%;
+  height: 70%;
+  border-radius: 6px;
+  background: #2563eb;
+}
+
+.photo {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: #2563eb;
+}
+
+.name {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(30px, 3vw, 44px);
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  color: #0e1527;
+}
+
+.role {
+  margin: 6px 0 0;
+  font-size: 15px;
+  font-weight: 500;
+  color: #5b6478;
+}
+
+.text {
+  margin: 16px 0 0;
+  max-width: 760px;
+  font-size: clamp(15.5px, 1.15vw, 17px);
+  line-height: 1.75;
+  color: #374151;
+}
+
+.text:first-of-type {
+  margin-top: 22px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tags li {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid #e6eaf0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #0e1527;
+}
+
+.link {
+  display: inline-block;
+  margin-top: 20px;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .photoWrap {
+    max-width: 300px;
+  }
+}

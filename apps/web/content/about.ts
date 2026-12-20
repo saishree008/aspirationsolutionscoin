@@ -12,6 +12,27 @@ export const aboutHero = {
     "Empowering Goa\u2019s students, working professionals and businesses through specialised guest lectures, seminars and hands-on corporate training.",
 };
 
+// Founder paragraph, from Vivek Bhandari's LinkedIn profile (screenshots
+// from Saishree, 2026-12-20).
+export const aboutFounder = {
+  eyebrow: "MEET OUR FOUNDER",
+  name: "Vivek Bhandari",
+  role: "Founder, Aspiration Solutions",
+  paragraphs: [
+    "Vivek Bhandari is the founder of Aspiration Solutions. Alongside leading the institute, he works as a software consultant for Tally Prime, guiding businesses to implement and use it efficiently, and as a TDS consultant.",
+    "Since September 2022 he has also been part-time faculty at the Goa Branch of WIRC of ICAI, where he teaches Advanced ITT courses to CA students, covering advanced IT tools, data analytics and business applications.",
+    "A Goa University alumnus, his expertise spans Tally Prime and ERP implementation, corporate training and workshops, AI tools and generative AI, and business process optimisation. That mix of real consulting work and teaching is what shapes the practical training at Aspiration Solutions.",
+  ],
+  tags: ["Tally Prime & ERP", "Corporate training", "AI tools", "TDS consulting"],
+  image: {
+    src: "/images/about/vivek-bhandari.jpg",
+    width: 420,
+    height: 444,
+    alt: "Vivek Bhandari, founder of Aspiration Solutions",
+  },
+  linkedin: "https://www.linkedin.com/in/vivekbhandari29th/",
+};
+
 export const aboutMission = {
   eyebrow: "OUR MISSION",
   heading: "Bridging the gap between theory and workplace reality",
