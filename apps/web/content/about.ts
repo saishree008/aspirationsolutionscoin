@@ -9,7 +9,7 @@ export const aboutHero = {
   eyebrow: "ABOUT US \u2014 SINCE 2017",
   headingLines: ["A decade of practical,", "institution-grade training."],
   subline:
-    "Empowering Goa\u2019s students, working professionals and businesses through specialised guest lectures, seminars and hands-on corporate training.",
+    "Empowering students, working professionals and businesses through specialised guest lectures, seminars and hands-on corporate training.",
   primary: { label: "Explore Courses", href: "/courses" },
   image: {
     src: "/images/about/lab-session.jpg",
@@ -59,7 +59,7 @@ export const aboutMission = {
     { icon: "finance", title: "Accounting and tax", text: "Tally Prime, GST, TDS and income tax, taught through everyday business tasks.", href: "/courses" },
     { icon: "corporate", title: "Corporate training", text: "Training for company teams in computer and accounting software.", href: "/#contact" },
     { icon: "code", title: "Software consultancy", text: "Help for businesses to implement and use Tally Prime efficiently.", href: "/#contact" },
-    { icon: "events", title: "Seminars and workshops", text: "Sessions for colleges, schools and professional bodies across Goa.", href: "#events" },
+    { icon: "events", title: "Seminars and workshops", text: "Sessions for colleges, schools and professional bodies.", href: "#events" },
   ] as { icon: AreaIcon; title: string; text: string; href: string }[],
 };
 
@@ -83,7 +83,7 @@ export const aboutEvents = {
   // three latest events and a button for the rest.
   eyebrow: "RECENT EVENTS",
   heading: "Moments that shaped us",
-  subline: "Seminars, workshops and training we have run for colleges, companies and professionals across Goa.",
+  subline: "Seminars, workshops and training we have run for colleges, companies and professionals.",
   visible: 3,
   moreLabel: "View older events",
   lessLabel: "Show fewer events",
@@ -124,8 +124,8 @@ export const aboutEvents = {
       date: "7 Oct 2019",
       type: "Milestone",
       title: "First class at our EDC branch",
-      text: "On 7 October 2019 we held the very first class at our EDC branch in Patto, Panaji. We began with just five tables and five computers, so every learner had a system of their own and the trainer could guide each person at their desk. It was a small start, but it set the pattern for the hands-on, practical classes we run today.",
-      place: "EDC Complex, Patto, Panaji",
+      text: "On 7 October 2019 we held the very first class at our EDC branch. We began with just five tables and five computers, so every learner had a system of their own and the trainer could guide each person at their desk. It was a small start, but it set the pattern for the hands-on, practical classes we run today.",
+      place: "EDC branch",
       image: {
         src: "/images/about/events/edc-first-class.jpg",
         width: 1200,
@@ -149,7 +149,7 @@ export const aboutEvents = {
     {
       date: "18 Feb 2025",
       type: "Professional session",
-      title: "Zoho Books and Tally Prime session at ICAI\u2019s Goa branch",
+      title: "Zoho Books and Tally Prime session at ICAI",
       text: "We conducted an interactive, hands-on session at the Goa branch of WIRC of ICAI, the Institute of Chartered Accountants of India. Participants worked through Zoho Books and Tally Prime at their own computers, following along on the big screen as we went through accounting tasks step by step. The session gave them practical exposure to both tools in one sitting.",
       place: "Goa Branch of WIRC of ICAI",
       image: {
@@ -163,8 +163,8 @@ export const aboutEvents = {
       date: "25 Sep 2025",
       type: "Workshop",
       title: "AI Workshop at the Institute of Menezes Braganza",
-      text: "We hosted an AI workshop at the Institute of Menezes Braganza, Panaji, with the support of YUVA Panaji, Rotary Miramar, DNA-Goa and Softech Computers. The day opened with the traditional lighting of the lamp by our guests, followed by a session on how AI tools can help in study and work. We are grateful to our partners, guests and participants for their energy and encouragement.",
-      place: "Institute of Menezes Braganza, Panaji",
+      text: "We hosted an AI workshop at the Institute of Menezes Braganza, with the support of YUVA Panaji, Rotary Miramar, DNA-Goa and Softech Computers. The day opened with the traditional lighting of the lamp by our guests, followed by a session on how AI tools can help in study and work. We are grateful to our partners, guests and participants for their energy and encouragement.",
+      place: "Institute of Menezes Braganza",
       image: {
         src: "/images/about/events/ai-workshop-imb.jpg",
         width: 1440,
@@ -188,8 +188,8 @@ export const aboutEvents = {
       date: "6 May 2026",
       type: "Business talk",
       title: "Feature presentation at BNI Aparant",
-      text: "Our founder, Vivek Bhandari, was invited as a feature speaker at the BNI Aparant weekly business meeting at Hotel Fortune Miramar. Speaking as an ERP consultant, he showed local business owners how the right business systems and accounting software can make everyday work simpler and help a business grow. The morning was also a chance to connect with entrepreneurs from across Panaji.",
-      place: "Hotel Fortune Miramar, Panaji",
+      text: "Our founder, Vivek Bhandari, was invited as a feature speaker at the BNI Aparant weekly business meeting at Hotel Fortune Miramar. Speaking as an ERP consultant, he showed local business owners how the right business systems and accounting software can make everyday work simpler and help a business grow. The morning was also a chance to connect with local entrepreneurs.",
+      place: "Hotel Fortune Miramar",
       image: {
         src: "/images/about/events/bni-speakers.jpg",
         width: 1440,
@@ -215,7 +215,7 @@ export const aboutEvents = {
       type: "Accountants\u2019 meet",
       title: "Interactive Accountant\u2019s Meet on Tally Prime",
       text: "We hosted an Interactive Accountant\u2019s Meet at our institute, bringing accounting professionals and learners together for a session on Tally Prime. Participants shared practical knowledge, exchanged ideas and experiences, and took away tips they could use at work. The encouraging feedback reflects what we believe in: continuous learning, practical exposure and growing together.",
-      place: "Aspiration Solutions, Panaji",
+      place: "Aspiration Solutions",
       image: {
         src: "/images/about/events/accountants-meet.jpg",
         width: 1164,

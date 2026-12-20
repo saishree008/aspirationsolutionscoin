@@ -22,7 +22,7 @@ const newsreader = Newsreader({
 export const metadata: Metadata = {
   title: "Aspiration Solutions",
   description:
-    "Practical computer, accounting and tax training in Panaji, Goa.",
+    "Practical computer, accounting and tax training.",
 };
 
 export default function RootLayout({

@@ -7,7 +7,7 @@ import { courseCategories } from "@/content/courses";
 export const metadata: Metadata = {
   title: "Courses | Aspiration Solutions",
   description:
-    "Diplomas, computer skills, and finance and accounting courses at Aspiration Solutions, Panaji, Goa.",
+    "Diplomas, computer skills, and finance and accounting courses at Aspiration Solutions.",
 };
 
 // Courses page: banner, category filter next to the course list, then the
