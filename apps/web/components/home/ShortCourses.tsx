@@ -3,18 +3,21 @@ import { ArrowRightIcon } from "@/components/ui/icons";
 import { shortCourses } from "@/content/home";
 import styles from "./ShortCourses.module.css";
 
-/** "Upskill fast with one-month courses": grid of white course tiles. */
+/** One-month courses ("Falling behind at work?"): grid of white course tiles. */
 export function ShortCourses() {
-  const { heading, allLink, courses } = shortCourses;
+  const { heading, text, allLink, courses } = shortCourses;
 
   return (
-    <section className={styles.section}>
+    <section id="short-courses" className={styles.section}>
       <Container className={styles.inner}>
         <div className={styles.head}>
-          <h2 className={styles.heading}>
-            {heading.before}
-            <span className={styles.accent}>{heading.accent}</span>
-          </h2>
+          <div>
+            <h2 className={styles.heading}>
+              {heading.before}
+              <span className={styles.accent}>{heading.accent}</span>
+            </h2>
+            <p className={styles.text}>{text}</p>
+          </div>
           <a href={allLink.href} className={styles.allLink}>
             {allLink.label} <ArrowRightIcon />
           </a>

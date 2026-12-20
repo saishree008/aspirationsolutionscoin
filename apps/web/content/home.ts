@@ -70,7 +70,9 @@ export const popularCourses = {
 };
 
 export const shortCourses = {
-  heading: { before: "Upskill fast with ", accent: "one-month courses" },
+  // Saishree 2026-12-21: heading + subline speak to visitors' worries.
+  heading: { before: "Falling behind at work? ", accent: "Catch up in a month." },
+  text: "Short, practical courses in Tally, GST, tax and Excel that fit around your job or studies.",
   allLink: { label: "Explore all", href: "#" },
   courses: [
     { title: "Tally Prime", meta: "Finance · 1 month", href: "#" },
@@ -301,19 +303,19 @@ export const offerSection = {
     {
       icon: "diploma" as OfferIcon,
       title: "Professional diplomas",
-      text: "Practical 3 to 6 month career programmes, with job assistance when you finish.",
-      link: { label: "Explore diplomas", href: "/courses" },
+      text: "Interviews keep asking for experience you don\u2019t have yet? Build it in 3 to 6 months of hands-on training, with job assistance when you finish.",
+      link: { label: "Explore diplomas", href: "#courses" },
     },
     {
       icon: "module" as OfferIcon,
       title: "Specialised skill modules",
-      text: "One-month practical courses in Tally, GST, income tax, TDS and Excel.",
-      link: { label: "View skill modules", href: "/courses" },
+      text: "One missing skill on your CV can cost you the offer. Close the gap in a month with Tally, GST, income tax, TDS or Excel.",
+      link: { label: "View skill modules", href: "#short-courses" },
     },
     {
       icon: "corporate" as OfferIcon,
       title: "Corporate training",
-      text: "Training in accounting and computer software, planned around your team\u2019s needs.",
+      text: "Is your team still learning software by trial and error? We train them on the accounting and office tools they use every day.",
       link: { label: "Enquire for teams", href: "/#contact" },
     },
   ],
