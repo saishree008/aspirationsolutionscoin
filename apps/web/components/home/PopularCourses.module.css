@@ -1,15 +1,14 @@
-/* "Our diplomas": deep blue band, featured diploma card + list.
-   Hovering a row highlights it and swaps the featured card
-   (Saishree 2026-12-21, design 2, deep blue background). */
+/* "Our diplomas": light blue band, deep blue featured diploma card +
+   white list. Hovering a row highlights it and swaps the featured card
+   (Saishree 2026-12-21, design 2, light blue background). */
 
 .section {
   position: relative;
-  color: #fff;
+  color: #0e1527;
   overflow: hidden;
   background:
-    radial-gradient(900px 520px at 100% 0%, rgba(255, 255, 255, 0.12), transparent 70%),
-    radial-gradient(800px 500px at 0% 100%, rgba(255, 255, 255, 0.06), transparent 70%),
-    linear-gradient(135deg, #1a2f6e 0%, #14245a 100%);
+    radial-gradient(700px 400px at 90% 10%, rgba(255, 255, 255, 0.7), transparent 70%),
+    linear-gradient(180deg, #e3ebf8 0%, #d7e3f5 100%);
 }
 
 .inner {
@@ -40,7 +39,7 @@
 .text {
   max-width: 430px;
   margin: 0;
-  color: rgba(255, 255, 255, 0.78);
+  color: #4b5568;
   font-size: 17px;
   line-height: 1.6;
 }
@@ -57,8 +56,8 @@
   min-height: 420px;
   border-radius: 16px;
   overflow: hidden;
-  background: #fff;
-  color: #0e1527;
+  background: #1a2f6e;
+  color: #fff;
   box-shadow: 0 20px 50px rgba(10, 20, 60, 0.22);
 }
 
@@ -67,7 +66,7 @@
   inset: 0;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  background: #fff;
+  background: #1a2f6e;
   opacity: 0;
   transform: scale(0.985);
   pointer-events: none;
@@ -107,8 +106,8 @@
   align-self: flex-start;
   padding: 6px 10px;
   border-radius: 99px;
-  background: #e8f0fc;
-  color: #2563eb;
+  background: rgba(255, 255, 255, 0.14);
+  color: #dbe6ff;
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -125,7 +124,7 @@
 
 .summary {
   margin: 14px 0 0;
-  color: #5b6478;
+  color: rgba(255, 255, 255, 0.75);
   font-size: 15.5px;
   line-height: 1.6;
 }
@@ -150,15 +149,15 @@
   gap: 10px;
   padding: 14px 22px;
   border-radius: 7px;
-  background: #2563eb;
-  color: #fff;
+  background: #fff;
+  color: #1a2f6e;
   font-size: 15px;
   font-weight: 600;
   text-decoration: none;
   transition: background 0.2s;
 }
 .button:hover {
-  background: #1d4ed8;
+  background: #e8f0fc;
 }
 
 /* List of diplomas */
@@ -178,10 +177,10 @@
   gap: 18px;
   height: 100%;
   padding: 12px;
-  border: 1px solid rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(26, 47, 110, 0.08);
   border-radius: 12px;
-  background: rgba(255, 255, 255, 0.1);
-  color: #fff;
+  background: #fff;
+  color: #0e1527;
   text-decoration: none;
   transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease, color 0.3s ease;
 }
@@ -220,7 +219,7 @@
 .rowMeta {
   display: block;
   margin-top: 6px;
-  color: rgba(255, 255, 255, 0.66);
+  color: #5b6478;
   font-size: 14px;
   transition: color 0.3s;
 }
@@ -261,8 +260,8 @@
   align-items: center;
   gap: 8px;
   padding-bottom: 3px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
-  color: #fff;
+  border-bottom: 1px solid currentColor;
+  color: #0e1527;
   font-size: 15px;
   font-weight: 500;
   text-decoration: none;
