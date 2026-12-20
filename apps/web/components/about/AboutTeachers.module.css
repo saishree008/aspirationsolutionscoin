@@ -1,0 +1,120 @@
+/* Teachers: centred heading and a row of simple trainer cards. */
+
+.section {
+  background: linear-gradient(180deg, #f6f8fb 0%, #eef2f7 100%);
+  color: #111827;
+}
+
+.inner {
+  padding-top: clamp(64px, 10vh, 112px);
+  padding-bottom: clamp(64px, 10vh, 112px);
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: #2563eb;
+}
+
+.heading {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(30px, 3vw, 44px);
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  color: #0e1527;
+}
+
+.subline {
+  margin: 12px auto 0;
+  max-width: 620px;
+  font-size: clamp(15px, 1.1vw, 17px);
+  color: #5b6478;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 28px);
+  margin: clamp(36px, 5vh, 56px) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 22px 28px;
+  border: 1px solid #e6e8ee;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 6px 20px rgba(14, 21, 39, 0.05);
+}
+
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  background: #e8f0fc;
+  color: #1a2f6e;
+}
+
+.name {
+  margin: 18px 0 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #0e1527;
+}
+
+.subjects {
+  margin: 6px 0 0;
+  font-size: 14.5px;
+  font-weight: 500;
+  line-height: 1.45;
+  color: #2563eb;
+}
+
+.facts {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  margin: 18px 0 0;
+  padding: 16px 0 0;
+  border-top: 1px solid #eceef2;
+  list-style: none;
+  font-size: 14px;
+  color: #374151;
+}
+
+.facts li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.facts svg {
+  flex: none;
+  color: #5b6478;
+}
+
+@media (max-width: 1000px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

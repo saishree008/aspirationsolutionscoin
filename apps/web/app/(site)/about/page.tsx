@@ -4,6 +4,7 @@ import { AboutEvents } from "@/components/about/AboutEvents";
 import { AboutFounder } from "@/components/about/AboutFounder";
 import { AboutHero } from "@/components/about/AboutHero";
 import { AboutStats } from "@/components/about/AboutStats";
+import { AboutTeachers } from "@/components/about/AboutTeachers";
 import { AboutWhatWeDo } from "@/components/about/AboutWhatWeDo";
 
 export const metadata: Metadata = {
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
 
 // About Us page, laid out from Saishree's second reference picture
 // (2026-12-20): banner, facts band, founder, mission with what-we-do cards,
-// recent events, and a closing call to action. The footer comes from the
+// recent events, teachers, and a closing call to action. The footer comes from the
 // (site) layout.
 export default function AboutPage() {
   return (
@@ -24,6 +25,7 @@ export default function AboutPage() {
       <AboutFounder />
       <AboutWhatWeDo />
       <AboutEvents />
+      <AboutTeachers />
       <AboutCta />
     </main>
   );

@@ -8,10 +8,10 @@ import styles from "./AboutStats.module.css";
 export function AboutStats() {
   const { score, reviews } = site.googleRating;
   const items = [
-    { icon: <GraduationCapIcon size={30} />, ...aboutFacts.careers },
-    { icon: <GoogleGIcon size={28} aria-label="Google" aria-hidden={undefined} />, title: `${score} \u2605`, subtitle: `Google rating (${reviews} reviews)` },
-    { icon: <DiplomaIcon size={30} />, ...aboutFacts.hrdf },
-    { icon: <ShieldCheckIcon size={30} />, ...aboutFacts.iso },
+    { icon: <GraduationCapIcon size={24} />, ...aboutFacts.careers },
+    { icon: <GoogleGIcon size={22} aria-label="Google" aria-hidden={undefined} />, title: `${score} \u2605`, subtitle: `Google rating (${reviews} reviews)` },
+    { icon: <DiplomaIcon size={24} />, ...aboutFacts.hrdf },
+    { icon: <ShieldCheckIcon size={24} />, ...aboutFacts.iso },
   ];
   return (
     <section className={styles.band}>

@@ -28,7 +28,6 @@
 
 .heading {
   margin: 0;
-  max-width: 760px;
   font-family: var(--font-serif);
   font-weight: 500;
   font-size: clamp(30px, 3vw, 44px);
@@ -52,25 +51,11 @@
   color: #2563eb;
 }
 
-.intro {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 8px clamp(24px, 4vw, 64px);
-  margin-top: 20px;
-}
-
-.text {
-  margin: 0;
-  font-size: clamp(15.5px, 1.15vw, 17px);
-  line-height: 1.75;
-  color: #374151;
-}
-
 .ticks {
   display: flex;
   flex-wrap: wrap;
   gap: 10px 24px;
-  margin: 20px 0 0;
+  margin: 22px 0 0;
   padding: 0;
   list-style: none;
   font-size: 14.5px;
@@ -152,9 +137,6 @@
 }
 
 @media (max-width: 900px) {
-  .intro {
-    grid-template-columns: 1fr;
-  }
   .head {
     flex-direction: column;
     align-items: flex-start;

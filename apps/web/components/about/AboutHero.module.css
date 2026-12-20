@@ -1,11 +1,11 @@
-/* About banner: navy on the left fading into a photo on the right, so the
-   site's white header still reads (layout from Saishree's picture). */
+/* About banner: dark navy on the left, photo on the right half fading
+   into it (Saishree's picture, 2026-12-20). The white header sits on top. */
 
 .hero {
   position: relative;
   overflow: hidden;
   color: #fff;
-  background: #0e1527;
+  background: #0b1120;
 }
 
 .photo {
@@ -13,34 +13,40 @@
   top: 0;
   right: 0;
   bottom: 0;
-  width: 60%;
+  width: 55%;
 }
 
 .photo img {
   object-fit: cover;
-  object-position: 60% 40%;
+  object-position: 55% 45%;
 }
 
+/* Soft fade from the navy into the photo, plus a light shade at the top
+   so the header links stay readable over the photo. */
 .fade {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, #0e1527 0%, #0e1527 38%, rgba(14, 21, 39, 0.78) 52%, rgba(14, 21, 39, 0.15) 75%, rgba(14, 21, 39, 0) 100%),
-    linear-gradient(180deg, rgba(14, 21, 39, 0.55) 0%, rgba(14, 21, 39, 0) 30%);
+    linear-gradient(90deg, #0b1120 0%, #0b1120 45%, rgba(11, 17, 32, 0.6) 52%, rgba(11, 17, 32, 0.12) 64%, rgba(11, 17, 32, 0) 75%),
+    linear-gradient(180deg, rgba(11, 17, 32, 0.5) 0%, rgba(11, 17, 32, 0) 24%);
 }
 
 .body {
   position: relative;
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 32px;
-  padding-top: clamp(40px, 8vh, 88px);
-  padding-bottom: clamp(56px, 10vh, 112px);
+  padding-top: clamp(48px, 9vh, 96px);
+  padding-bottom: clamp(56px, 10vh, 104px);
 }
 
 .copy {
-  max-width: 620px;
+  max-width: 600px;
+}
+
+.eyebrow {
+  margin: 0 0 16px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: #5b9bff;
 }
 
 .heading {
@@ -58,95 +64,30 @@
 }
 
 .subline {
-  margin: 18px 0 0;
+  margin: 20px 0 0;
   max-width: 540px;
-  font-size: clamp(15px, 1.15vw, 17px);
+  font-size: clamp(15px, 1.1vw, 17px);
   line-height: 1.65;
-  color: #c3cbda;
+  color: #b7c0d1;
 }
 
-.buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 28px;
-}
-
-.primary,
-.secondary {
+.primary {
   display: inline-flex;
   align-items: center;
   gap: 10px;
   min-height: 48px;
+  margin-top: 30px;
   padding: 0 22px;
   border-radius: 7px;
+  background: #2563eb;
+  color: #fff;
   font-size: 15px;
   font-weight: 600;
   text-decoration: none;
 }
 
-.primary {
-  background: #2563eb;
-  color: #fff;
-}
-
 .primary:hover {
   background: #1d4ed8;
-}
-
-.secondary {
-  border: 1px solid rgba(255, 255, 255, 0.55);
-  color: #fff;
-}
-
-.secondary:hover {
-  background: rgba(255, 255, 255, 0.08);
-}
-
-.note {
-  margin: 22px 0 0;
-  font-size: 14px;
-  color: #aeb7c7;
-}
-
-/* Small white rating card on the photo. */
-.rating {
-  flex: none;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  padding: 14px 18px;
-  border-radius: 12px;
-  background: #fff;
-  color: #0e1527;
-  text-decoration: none;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
-}
-
-.ratingTop {
-  display: flex;
-  align-items: baseline;
-  gap: 8px;
-}
-
-.ratingTop strong {
-  font-size: 30px;
-  font-weight: 700;
-  line-height: 1;
-}
-
-.stars {
-  color: #f5a623;
-  font-size: 14px;
-  letter-spacing: 1px;
-}
-
-.ratingSub {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 12.5px;
-  color: #5b6478;
 }
 
 @media (max-width: 900px) {
@@ -155,10 +96,6 @@
     opacity: 0.35;
   }
   .fade {
-    background: linear-gradient(180deg, rgba(14, 21, 39, 0.7) 0%, rgba(14, 21, 39, 0.85) 100%);
-  }
-  .body {
-    flex-direction: column;
-    align-items: flex-start;
+    background: linear-gradient(180deg, rgba(11, 17, 32, 0.7) 0%, rgba(11, 17, 32, 0.85) 100%);
   }
 }
