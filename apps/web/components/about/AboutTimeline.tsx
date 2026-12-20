@@ -22,8 +22,8 @@ function Photo({ image, side }: { image: AboutEvent["image"]; side: "left" | "ri
 
 /**
  * Events and seminars, laid out as in Saishree's picture: a photo beside
- * the text, swapping sides each row; an event with two photos gets one
- * on each side.
+ * the text, swapping sides each row; an event with two photos shows both
+ * side by side to the right of the text (Saishree 2026-12-20).
  */
 export function AboutTimeline() {
   return (
@@ -38,7 +38,7 @@ export function AboutTimeline() {
             const layout = e.image2 ? styles.both : flip ? styles.flip : "";
             return (
               <li key={e.title} className={`${styles.row} ${layout}`.trim()}>
-                <Photo image={e.image} side={flip ? "right" : "left"} />
+                {!e.image2 && <Photo image={e.image} side={flip ? "right" : "left"} />}
                 <div className={styles.body}>
                   <p className={styles.meta}>
                     {e.date} · {e.type}
@@ -52,7 +52,12 @@ export function AboutTimeline() {
                     </p>
                   )}
                 </div>
-                {e.image2 && <Photo image={e.image2} side="right" />}
+                {e.image2 && (
+                  <div className={styles.pair}>
+                    <Photo image={e.image} side="right" />
+                    <Photo image={e.image2} side="right" />
+                  </div>
+                )}
               </li>
             );
           })}
