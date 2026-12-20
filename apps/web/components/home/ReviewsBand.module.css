@@ -7,17 +7,20 @@
   overflow: hidden;
 }
 
+/* A little more room than other sections (Saishree 2026-12-20). */
 .inner {
-  padding-top: clamp(104px, 17vh, 200px);
-  padding-bottom: clamp(104px, 17vh, 200px);
+  padding-top: clamp(128px, 20vh, 240px);
+  padding-bottom: clamp(128px, 20vh, 240px);
 }
 
 .head {
+  text-align: center;
+}
+
+.foot {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 16px 32px;
+  justify-content: center;
+  margin-top: clamp(32px, 5vh, 52px);
 }
 
 .ratingBadge {

@@ -27,7 +27,10 @@ function ReviewCard({ review, hidden }: { review: Review; hidden?: boolean }) {
   );
 }
 
-/** Google rating badge plus an endlessly sliding row of review cards. */
+/**
+ * Centred heading, an endlessly sliding row of review cards, then the
+ * Google rating badge underneath (Saishree 2026-12-20).
+ */
 export function ReviewsBand() {
   const { heading, reviews } = reviewsSection;
   const { score, reviews: count } = site.googleRating;
@@ -42,12 +45,6 @@ export function ReviewsBand() {
             before={heading.before}
             accent={heading.accent}
           />
-          <a href={site.googleProfileUrl} target="_blank" rel="noopener" className={styles.ratingBadge}>
-            <GoogleGIcon size={18} aria-label="Google" aria-hidden={undefined} />
-            <strong className={styles.ratingScore}>{score}</strong>
-            <span className={styles.ratingStars}>★★★★★</span>
-            <span className={styles.ratingCount}>{count} reviews ›</span>
-          </a>
         </div>
 
         {/* The cards are listed twice so the slide can loop without a jump. */}
@@ -60,6 +57,15 @@ export function ReviewsBand() {
               <ReviewCard key={`${r.name}-copy`} review={r} hidden />
             ))}
           </div>
+        </div>
+
+        <div className={styles.foot}>
+          <a href={site.googleProfileUrl} target="_blank" rel="noopener" className={styles.ratingBadge}>
+            <GoogleGIcon size={18} aria-label="Google" aria-hidden={undefined} />
+            <strong className={styles.ratingScore}>{score}</strong>
+            <span className={styles.ratingStars}>★★★★★</span>
+            <span className={styles.ratingCount}>{count} reviews ›</span>
+          </a>
         </div>
       </Container>
     </section>
