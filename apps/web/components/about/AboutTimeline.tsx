@@ -15,7 +15,6 @@ function Photo({ image, side }: { image: AboutEvent["image"]; side: "left" | "ri
         height={image.height}
         alt={image.alt}
         sizes="(max-width: 900px) 100vw, 30vw"
-        style={image.fullWidth ? { aspectRatio: `${image.width} / ${image.height}` } : undefined}
       />
     </div>
   );

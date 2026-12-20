@@ -43,7 +43,7 @@ export type AboutEvent = {
   title: string;
   text: string;
   place?: string;
-  image: { src: string; width: number; height: number; alt: string; fullWidth?: boolean };
+  image: { src: string; width: number; height: number; alt: string };
   /** Optional second photo, shown on the other side of the text. */
   image2?: { src: string; width: number; height: number; alt: string };
 };
@@ -61,7 +61,7 @@ export const aboutEvents = {
       date: "1 Oct 2018",
       type: "Seminar",
       title: "GST in Tally for Goa University\u2019s Finance department",
-      text: "We were proud to train the staff of Goa University\u2019s Finance department on the GST module in Tally, showing how GST work is handled in the software they use every day.",
+      text: "On 1 October 2018 we had the privilege of addressing the employees of Goa University\u2019s Finance department on the GST module in Tally. The session showed how GST is recorded and managed inside Tally, so the team could apply it straight away in their daily accounting work. Training a university finance team was a proud moment for us.",
       place: "Goa University",
       image: {
         src: "/images/about/events/goa-university-gst.jpg",
@@ -80,22 +80,20 @@ export const aboutEvents = {
       date: "4 Oct 2018",
       type: "Corporate training",
       title: "Tally ERP 9 and GST training for PWD Credit Society staff",
-      text: "Staff of the PWD Credit Society chose us for their training in Tally ERP 9 and GST. We were proud of the confidence they showed in us.",
+      text: "Staff of the PWD Credit Society chose Aspiration Solutions for their training in Tally ERP 9 and GST. The sessions focused on the everyday accounting work of a credit society, from recording transactions in Tally to handling GST correctly. We were proud of the confidence they placed in us.",
       place: "PWD Credit Society",
       image: {
         src: "/images/about/events/pwd-credit-society.jpg",
         width: 1200,
         height: 583,
         alt: "PWD Credit Society staff in a Tally training session",
-        // Wide photo: show it whole so nobody at the edges is cut off.
-        fullWidth: true,
       },
     },
     {
       date: "7 Oct 2019",
       type: "Milestone",
       title: "First class at our EDC branch",
-      text: "On 7 October 2019 we held the first class at our EDC branch in Patto, Panaji, with five tables and five computers. Every learner had a system of their own to practise on.",
+      text: "On 7 October 2019 we held the very first class at our EDC branch in Patto, Panaji. We began with just five tables and five computers, so every learner had a system of their own and the trainer could guide each person at their desk. It was a small start, but it set the pattern for the hands-on, practical classes we run today.",
       place: "EDC Complex, Patto, Panaji",
       image: {
         src: "/images/about/events/edc-first-class.jpg",
@@ -108,7 +106,7 @@ export const aboutEvents = {
       date: "15 Feb 2024",
       type: "School session",
       title: "Retail and IT session at Government High School, Dona Paula",
-      text: "We were invited to run a session for students of Government High School, Dona Paula, on retail and information technology, introducing them to the computer skills that open doors to future careers.",
+      text: "We were invited to Government High School, Dona Paula, to conduct a session on retail and information technology. Students learned how computers are used in shops and businesses today, and why computer skills matter for the careers ahead of them. It was a chance for us to encourage young learners to start building their skills early.",
       place: "Government High School, Dona Paula",
       image: {
         src: "/images/about/events/school-retail-it.jpg",
@@ -121,21 +119,20 @@ export const aboutEvents = {
       date: "18 Feb 2025",
       type: "Professional session",
       title: "Zoho Books and Tally Prime session at ICAI\u2019s Goa branch",
-      text: "We conducted an interactive, hands-on session at the Goa branch of WIRC of ICAI, where participants worked through Zoho Books and Tally Prime at their own computers.",
+      text: "We conducted an interactive, hands-on session at the Goa branch of WIRC of ICAI, the Institute of Chartered Accountants of India. Participants worked through Zoho Books and Tally Prime at their own computers, following along on the big screen as we went through accounting tasks step by step. The session gave them practical exposure to both tools in one sitting.",
       place: "Goa Branch of WIRC of ICAI",
       image: {
         src: "/images/about/events/icai-wirc.jpg",
         width: 1360,
         height: 590,
         alt: "Participants at computers during the session at the Goa branch of WIRC of ICAI",
-        fullWidth: true,
       },
     },
     {
       date: "25 Sep 2025",
       type: "Workshop",
       title: "AI Workshop at the Institute of Menezes Braganza",
-      text: "We hosted an AI workshop at the Institute of Menezes Braganza, Panaji, with the support of YUVA Panaji, Rotary Miramar, DNA-Goa and Softech Computers. The day opened with the traditional lamp lighting by our guests.",
+      text: "We hosted an AI workshop at the Institute of Menezes Braganza, Panaji, with the support of YUVA Panaji, Rotary Miramar, DNA-Goa and Softech Computers. The day opened with the traditional lighting of the lamp by our guests, followed by a session on how AI tools can help in study and work. We are grateful to our partners, guests and participants for their energy and encouragement.",
       place: "Institute of Menezes Braganza, Panaji",
       image: {
         src: "/images/about/events/ai-workshop-imb.jpg",
@@ -148,7 +145,7 @@ export const aboutEvents = {
       date: "2 May 2026",
       type: "Felicitation",
       title: "Felicitation of bright young achievers",
-      text: "We organised a felicitation program to recognise students for their achievements and encourage the right mindset for the road ahead. CA Vinayak Dhumatkar attended as chief guest, with talks by Divyanand Deshbhandari and Ashwini Raikar.",
+      text: "We organised a felicitation program to celebrate bright young achievers and recognise their hard work. The aim was not only to celebrate marks, but to encourage the right mindset and help students find deeper meaning in the journey ahead. CA Vinayak Dhumatkar graced the event as chief guest, and speakers Divyanand Deshbhandari and Ashwini Raikar shared thoughts that will stay with the students for a long time.",
       image: {
         src: "/images/about/events/felicitation.jpg",
         width: 1440,
@@ -160,20 +157,20 @@ export const aboutEvents = {
       date: "6 May 2026",
       type: "Business talk",
       title: "Feature presentation at BNI Aparant",
-      text: "Our founder, Vivek Bhandari, was a feature speaker at the BNI Aparant weekly business meeting, presenting to local business owners on ERP and business systems.",
+      text: "Our founder, Vivek Bhandari, was invited as a feature speaker at the BNI Aparant weekly business meeting at Hotel Fortune Miramar. Speaking as an ERP consultant, he showed local business owners how the right business systems and accounting software can make everyday work simpler and help a business grow. The morning was also a chance to connect with entrepreneurs from across Panaji.",
       place: "Hotel Fortune Miramar, Panaji",
       image: {
-        src: "/images/about/events/bni-vivek.jpg",
-        width: 420,
-        height: 444,
-        alt: "Vivek Bhandari, founder of Aspiration Solutions",
+        src: "/images/about/events/bni-poster.jpg",
+        width: 1440,
+        height: 1292,
+        alt: "BNI Aparant poster with Vivek Bhandari of Aspiration Solutions as a feature speaker",
       },
     },
     {
       date: "2026",
       type: "College session",
       title: "Excel and AI session at S.S. Dempo College",
-      text: "We conducted an Excel and AI session for students of S.S. Dempo College of Commerce and Economics, organised by Professor Nutan Nayak, sharing practical skills for the modern workplace.",
+      text: "We conducted an Excel and AI session for students of S.S. Dempo College of Commerce and Economics, organised by Professor Nutan Nayak. Students picked up practical Excel techniques and saw how AI tools can speed up everyday office work. Our founder Vivek Bhandari and Samiksha Priolkar from our team led the interaction and answered the students\u2019 questions.",
       place: "S.S. Dempo College of Commerce and Economics",
       image: {
         src: "/images/about/events/dempo-excel-ai.jpg",
@@ -186,14 +183,13 @@ export const aboutEvents = {
       date: "4 Dec 2026",
       type: "Accountants\u2019 meet",
       title: "Interactive Accountant\u2019s Meet on Tally Prime",
-      text: "We hosted an Interactive Accountant\u2019s Meet that brought accounting professionals and learners together for a practical session on Tally Prime, with time to exchange ideas and experiences.",
+      text: "We hosted an Interactive Accountant\u2019s Meet at our institute, bringing accounting professionals and learners together for a session on Tally Prime. Participants shared practical knowledge, exchanged ideas and experiences, and took away tips they could use at work. The encouraging feedback reflects what we believe in: continuous learning, practical exposure and growing together.",
       place: "Aspiration Solutions, Panaji",
       image: {
         src: "/images/about/events/accountants-meet.jpg",
         width: 1164,
         height: 456,
         alt: "The trainer leading the Accountant\u2019s Meet session",
-        fullWidth: true,
       },
     },
   ] satisfies AboutEvent[],
