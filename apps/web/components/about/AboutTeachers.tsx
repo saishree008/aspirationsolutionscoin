@@ -14,13 +14,13 @@ function PlaceholderFace() {
 }
 
 /**
- * "Meet our teachers", from Saishree's picture: centred heading, then
+ * "Meet our team", from Saishree's picture: centred heading, then
  * round photos with the name and role underneath, wrapping into centred
  * rows. Entries are placeholders for now (content/about.ts).
  */
 export function AboutTeachers() {
   return (
-    <section className={styles.section} id="teachers">
+    <section className={styles.section} id="team">
       <Container className={styles.inner}>
         <h2 className={styles.heading}>{aboutTeachers.heading}</h2>
 
