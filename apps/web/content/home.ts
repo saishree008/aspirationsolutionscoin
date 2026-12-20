@@ -28,7 +28,7 @@ export type CourseCard = {
 };
 
 // Saishree 2026-12-21: design 2 (featured card + list, hover swaps the
-// featured diploma), deep blue band, her heading and subtext (polished).
+// featured diploma), light blue band, her heading and subtext (polished).
 export const popularCourses = {
   eyebrow: "OUR DIPLOMAS",
   heading: { before: "A degree won\u2019t build your career. ", accent: "Skills will." },

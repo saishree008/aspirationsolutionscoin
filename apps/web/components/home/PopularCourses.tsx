@@ -9,7 +9,7 @@ import { popularCourses } from "@/content/home";
 import styles from "./PopularCourses.module.css";
 
 /**
- * "Our diplomas": deep blue band with a featured diploma card and a list of
+ * "Our diplomas": light blue band with a featured diploma card and a list of
  * all diplomas. Hovering (or focusing) a row highlights it and shows that
  * diploma in the featured card.
  */
@@ -22,7 +22,7 @@ export function PopularCourses() {
       <Container className={styles.inner}>
         <div className={styles.head}>
           <SectionHeading
-            tone="dark"
+            tone="light"
             eyebrow={popularCourses.eyebrow}
             before={heading.before}
             accent={heading.accent}
