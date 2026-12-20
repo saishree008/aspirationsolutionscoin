@@ -240,30 +240,27 @@ export const aboutCta = {
   button: { label: "Enquire Now", href: "/#contact" },
 };
 
-// Teachers section under the events. DUMMY DATA (Saishree asked for
-// placeholders, 2026-12-20): replace every entry with real names,
-// qualifications and experience before launch.
-export type AboutTeacher = {
-  name: string;
-  subjects: string;
-  qualification: string;
-  experience: string;
-  /** Square photo, shown in a circle. Leave out to show a placeholder. */
-  photo?: string;
-};
-
-export const aboutTeachers = {
-  // Layout from Saishree's picture (2026-12-20): heading, round photos,
-  // name and role underneath. 7 placeholder people with AI-generated
-  // faces (not real staff), to be replaced (Saishree 2026-12-20).
-  heading: "Meet our team",
-  teachers: [
-    { name: "Team member", subjects: "Tally Prime, GST and TDS trainer", qualification: "M.Com", experience: "10 years of experience", photo: "/images/about/team/placeholder-1.jpg" },
-    { name: "Team member", subjects: "MS Office and Advanced Excel trainer", qualification: "BCA", experience: "6 years of experience", photo: "/images/about/team/placeholder-2.jpg" },
-    { name: "Team member", subjects: "Income tax and accounting trainer", qualification: "B.Com, Tally certified", experience: "8 years of experience", photo: "/images/about/team/placeholder-3.jpg" },
-    { name: "Team member", subjects: "Full-stack web developer", qualification: "B.E. (Computer Engineering)", experience: "7 years of experience", photo: "/images/about/team/placeholder-4.jpg" },
-    { name: "Team member", subjects: "Python and data analytics expert", qualification: "MCA", experience: "6 years of experience", photo: "/images/about/team/placeholder-5.jpg" },
-    { name: "Team member", subjects: "AI and machine learning engineer", qualification: "M.Tech (Computer Science)", experience: "5 years of experience", photo: "/images/about/team/placeholder-6.jpg" },
-    { name: "Team member", subjects: "Computer basics and office management trainer", qualification: "B.Sc (Computer Science)", experience: "5 years of experience", photo: "/images/about/team/placeholder-7.jpg" },
-  ] as AboutTeacher[],
+// Offices (Saishree 2026-12-20: Panjim and Mapusa). Panjim address from
+// the website and Google Business Profile; Mapusa from the institute's
+// syllabus PDFs (wording to confirm with Saishree).
+export const aboutOffices = {
+  eyebrow: "VISIT US",
+  heading: "Our offices",
+  subline: "Two centres in North Goa. Drop in and talk to our team.",
+  offices: [
+    {
+      name: "Panjim",
+      label: "Main office",
+      address: "407, 4th Floor, EDC Complex, Kamat Tower, Patto Plaza, Panaji, Goa 403001",
+      mapUrl: "https://maps.google.com/?cid=14225060777715339427",
+      showContact: true,
+    },
+    {
+      name: "Mapusa",
+      label: "Branch",
+      address: "Near Comunidade Ghor, Rajwado, Mapusa, Goa",
+      mapUrl: "https://www.google.com/maps/search/?api=1&query=Comunidade+Ghor+Rajwado+Mapusa+Goa",
+      showContact: false,
+    },
+  ],
 };

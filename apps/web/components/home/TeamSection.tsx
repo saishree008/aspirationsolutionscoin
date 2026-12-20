@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Container } from "@/components/layout/Container";
-import { aboutTeachers } from "@/content/about";
-import styles from "./AboutTeachers.module.css";
+import { teamSection } from "@/content/home";
+import styles from "./TeamSection.module.css";
 
 /** Person silhouette shown until a teacher's photo is added. */
 function PlaceholderFace() {
@@ -16,16 +16,16 @@ function PlaceholderFace() {
 /**
  * "Meet our team", from Saishree's picture: centred heading, then
  * round photos with the name and role underneath, wrapping into centred
- * rows. Entries are placeholders for now (content/about.ts).
+ * rows. Entries are placeholders for now (content/home.ts).
  */
-export function AboutTeachers() {
+export function TeamSection() {
   return (
     <section className={styles.section} id="team">
       <Container className={styles.inner}>
-        <h2 className={styles.heading}>{aboutTeachers.heading}</h2>
+        <h2 className={styles.heading}>{teamSection.heading}</h2>
 
         <ul className={styles.grid}>
-          {aboutTeachers.teachers.map((t, i) => (
+          {teamSection.teachers.map((t, i) => (
             <li key={`${t.name}-${i}`} className={styles.person}>
               <span className={styles.photo}>
                 {t.photo ? (
