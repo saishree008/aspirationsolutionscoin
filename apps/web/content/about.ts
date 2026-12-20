@@ -248,12 +248,14 @@ export type AboutTeacher = {
   subjects: string;
   qualification: string;
   experience: string;
+  /** Square photo, shown in a circle. Leave out to show a placeholder. */
+  photo?: string;
 };
 
 export const aboutTeachers = {
-  eyebrow: "OUR TEACHERS",
-  heading: "Learn from people who do the work",
-  subline: "Our trainers bring classroom experience and real office practice to every batch.",
+  // Layout from Saishree's picture (2026-12-20): heading, round photos,
+  // name and role underneath.
+  heading: "Meet our teachers",
   teachers: [
     { name: "Trainer name", subjects: "Tally Prime, GST and TDS", qualification: "M.Com", experience: "10 years of teaching" },
     { name: "Trainer name", subjects: "MS Office and Advanced Excel", qualification: "BCA", experience: "6 years of teaching" },
