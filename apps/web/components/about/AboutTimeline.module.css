@@ -33,12 +33,12 @@
   padding: 0;
   list-style: none;
   display: grid;
-  gap: clamp(36px, 5vh, 56px);
+  gap: clamp(56px, 8vh, 96px);
 }
 
 .row {
   /* Same photo width on every row. */
-  --photo: clamp(220px, 24vw, 360px);
+  --photo: clamp(260px, 30vw, 460px);
   display: grid;
   grid-template-columns: var(--photo) minmax(0, 1fr);
   gap: clamp(24px, 3vw, 48px);

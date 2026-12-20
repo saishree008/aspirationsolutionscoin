@@ -48,11 +48,14 @@ export type AboutEvent = {
   image2?: { src: string; width: number; height: number; alt: string };
 };
 
-// Events and seminars, in the order Saishree gave them.
-// Add new ones to this list; the page lays them out left/right in turn.
+// Events and seminars, oldest first here; the page shows them newest
+// first (Saishree 2026-12-19). Add new ones in date order; the page lays
+// them out left/right in turn.
 export const aboutEvents = {
-  heading: "History, Seminars & Corporate Training",
-  subline: "A chronological journey of workshops, institutional seminars and corporate programs across Goa.",
+  // Heading and line from Saishree (2026-12-19), lightly polished.
+  heading: "Our Journey",
+  subline:
+    "Nothing came easy, but we grew with every experience. Now we want to share what a decade of that experience has taught us, to help you grow.",
   events: [
     {
       date: "1 Oct 2018",

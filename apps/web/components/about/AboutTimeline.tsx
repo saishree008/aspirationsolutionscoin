@@ -34,7 +34,7 @@ export function AboutTimeline() {
         <p className={styles.subline}>{aboutEvents.subline}</p>
 
         <ol className={styles.list}>
-          {aboutEvents.events.map((e: AboutEvent, i) => {
+          {[...aboutEvents.events].reverse().map((e: AboutEvent, i) => {
             const flip = !e.image2 && i % 2 === 1;
             const layout = e.image2 ? styles.both : flip ? styles.flip : "";
             return (
