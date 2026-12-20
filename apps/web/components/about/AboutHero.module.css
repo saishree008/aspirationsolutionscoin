@@ -5,7 +5,7 @@
   position: relative;
   overflow: hidden;
   color: #fff;
-  background: #2563eb;
+  background: #1a2f6e;
 }
 
 .photo {
@@ -27,8 +27,8 @@
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, #2563eb 0%, #2563eb 45%, rgba(37, 99, 235, 0.6) 52%, rgba(37, 99, 235, 0.12) 64%, rgba(37, 99, 235, 0) 75%),
-    linear-gradient(180deg, rgba(29, 78, 216, 0.45) 0%, rgba(29, 78, 216, 0) 24%);
+    linear-gradient(90deg, #1a2f6e 0%, #1a2f6e 45%, rgba(26, 47, 110, 0.6) 52%, rgba(26, 47, 110, 0.12) 64%, rgba(26, 47, 110, 0) 75%),
+    linear-gradient(180deg, rgba(20, 36, 90, 0.45) 0%, rgba(20, 36, 90, 0) 24%);
 }
 
 .body {
@@ -96,6 +96,6 @@
     opacity: 0.35;
   }
   .fade {
-    background: linear-gradient(180deg, rgba(37, 99, 235, 0.82) 0%, rgba(29, 78, 216, 0.9) 100%);
+    background: linear-gradient(180deg, rgba(26, 47, 110, 0.82) 0%, rgba(20, 36, 90, 0.9) 100%);
   }
 }
