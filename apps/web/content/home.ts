@@ -143,7 +143,7 @@ export type WhyIcon = "practical" | "mentor" | "placement" | "schedule";
 export const whySection = {
   eyebrow: "WHY US",
   heading: { before: "Why choose ", accent: "Aspiration Solutions" },
-  subline: "Built for careers. Designed for real-world impact in Goa.",
+  subline: "Built for careers. Designed for real-world impact.",
   // Badge and link from Saishree's picture (2026-12-20). The picture's
   // "Trusted for over 10 years" is left out until the founding year is
   // confirmed; these two facts are confirmed.

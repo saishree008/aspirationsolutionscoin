@@ -13,7 +13,7 @@ export const site = {
   // "Parking Available" is not confirmed yet: check before launch.
   campusNotes: { parking: "Parking Available", hours: "Open until 7 PM" },
   tagline:
-    "Empowering individuals and organizations with practical computer, accounting, and tax skills in Goa.",
+    "Empowering individuals and organizations with practical computer, accounting, and tax skills.",
   social: {
     instagram: { url: "https://www.instagram.com/aspiration_solutions/", handle: "@aspiration_solutions" },
     facebook: { url: "https://www.facebook.com/aspirationsolutionsP/", name: "Aspiration Solutions" },
@@ -36,7 +36,7 @@ export const footerNav = {
     { label: "Privacy Policy", href: "#" },
     { label: "Terms & Conditions", href: "#" },
   ],
-  copyright: "© 2026 Aspiration Solutions, Panaji, Goa · ISO 9001:2015 Certified",
+  copyright: "© 2026 Aspiration Solutions · ISO 9001:2015 Certified",
 };
 
 export type NavItem = { label: string; href: string };
