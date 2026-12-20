@@ -16,7 +16,7 @@
   --color-brand-tint: #e8f0fc;   /* tinted card buttons */
 
   /* Navy / dark bands */
-  --color-navy: #0e1527;         /* diplomas band, headings on light */
+  --color-navy: #0e1527;         /* headings on light (bands are now blue) */
   --color-navy-card: #151e33;    /* cards on navy */
   --color-ink-deep: #0a1020;     /* footer */
   --color-why: #0b1222;          /* why-us band */

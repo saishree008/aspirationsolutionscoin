@@ -7,6 +7,7 @@ import { ReviewsBand } from "@/components/home/ReviewsBand";
 import { ShortCourses } from "@/components/home/ShortCourses";
 import { TeamSection } from "@/components/home/TeamSection";
 import { TrustBar } from "@/components/home/TrustBar";
+import { WhatWeOffer } from "@/components/home/WhatWeOffer";
 import { WhoShouldJoin } from "@/components/home/WhoShouldJoin";
 import { WhyChooseUs } from "@/components/home/WhyChooseUs";
 
@@ -21,6 +22,7 @@ export default function HomePage() {
         <Hero />
         <TrustBar />
       </div>
+      <WhatWeOffer />
       <WhoShouldJoin />
       <PopularCourses />
       <ShortCourses />

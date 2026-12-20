@@ -6,9 +6,9 @@
   color: #fff;
   overflow: hidden;
   background:
-    radial-gradient(900px 520px at 100% 0%, rgba(46, 84, 170, 0.22), transparent 70%),
-    radial-gradient(800px 500px at 0% 100%, rgba(40, 70, 150, 0.14), transparent 70%),
-    #0e1527;
+    radial-gradient(900px 520px at 100% 0%, rgba(255, 255, 255, 0.12), transparent 70%),
+    radial-gradient(800px 500px at 0% 100%, rgba(255, 255, 255, 0.06), transparent 70%),
+    linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
 }
 
 .inner {
@@ -29,7 +29,7 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: #5b9bff;
+  color: #fff;
   font-size: 14.5px;
   font-weight: 500;
   text-decoration: none;
@@ -45,8 +45,8 @@
 .card {
   display: flex;
   flex-direction: column;
-  background: #151e33;
-  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.22);
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
@@ -55,7 +55,7 @@
 .photo {
   position: relative;
   aspect-ratio: 5 / 4;
-  background: #1b2540;
+  background: rgba(255, 255, 255, 0.12);
 }
 
 .photo img {
@@ -76,7 +76,7 @@
   gap: 5px;
   padding: 6px 12px;
   border-radius: 999px;
-  background: rgba(14, 21, 39, 0.72);
+  background: rgba(29, 78, 216, 0.85);
   border: 1px solid rgba(255, 255, 255, 0.22);
   -webkit-backdrop-filter: blur(6px);
   backdrop-filter: blur(6px);
@@ -110,7 +110,7 @@
   margin-top: 11px;
   font-size: 12px;
   white-space: nowrap;
-  color: #aeb7c7;
+  color: #dbe6ff;
 }
 
 .meta span {
@@ -149,8 +149,8 @@
 
 .actions a.primary {
   flex: 1.2;
-  background: #2563eb;
-  color: #fff;
+  background: #fff;
+  color: #1d4ed8;
 }
 
 .actions a.secondary {

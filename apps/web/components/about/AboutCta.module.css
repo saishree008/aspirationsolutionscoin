@@ -12,7 +12,7 @@
   gap: clamp(16px, 2.4vw, 32px);
   padding: clamp(24px, 3vw, 40px) clamp(24px, 3.4vw, 48px);
   border-radius: 14px;
-  background: linear-gradient(90deg, #14245a 0%, #1a2f6e 100%);
+  background: linear-gradient(90deg, #2563eb 0%, #1d4ed8 100%);
   color: #fff;
 }
 
@@ -43,7 +43,7 @@
 .text {
   margin: 6px 0 0;
   font-size: clamp(14.5px, 1.1vw, 16px);
-  color: #c9d3ea;
+  color: #e3ecff;
 }
 
 .button {

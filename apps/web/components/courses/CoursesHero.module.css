@@ -6,9 +6,9 @@
   color: #fff;
   overflow: hidden;
   background:
-    radial-gradient(900px 520px at 100% 0%, rgba(46, 84, 170, 0.22), transparent 70%),
-    radial-gradient(800px 500px at 0% 100%, rgba(40, 70, 150, 0.14), transparent 70%),
-    #0e1527;
+    radial-gradient(900px 520px at 100% 0%, rgba(255, 255, 255, 0.12), transparent 70%),
+    radial-gradient(800px 500px at 0% 100%, rgba(255, 255, 255, 0.06), transparent 70%),
+    linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
 }
 
 .body {
@@ -23,7 +23,7 @@
   font-size: 12.5px;
   font-weight: 600;
   letter-spacing: 0.12em;
-  color: #5b9bff;
+  color: #dbe6ff;
 }
 
 .heading {
@@ -36,7 +36,7 @@
 }
 
 .accent {
-  color: #5b9bff;
+  color: #ffd27a;
 }
 
 .subline {
@@ -44,7 +44,7 @@
   max-width: 560px;
   font-size: clamp(15px, 1.1vw, 17px);
   line-height: 1.6;
-  color: #c3cbda;
+  color: #dbe6ff;
 }
 
 .facts {
@@ -71,7 +71,7 @@
 
 .factIcon {
   display: flex;
-  color: #5b9bff;
+  color: #ffd27a;
 }
 
 .factTitle {
@@ -84,7 +84,7 @@
 .factSub {
   display: block;
   font-size: 12.5px;
-  color: #aeb7c7;
+  color: #dbe6ff;
 }
 
 @media (max-width: 760px) {

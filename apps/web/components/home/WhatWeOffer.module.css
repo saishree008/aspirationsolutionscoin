@@ -81,7 +81,7 @@
   background: #eef3fc;
   font-size: 13px;
   font-weight: 600;
-  color: #1a2f6e;
+  color: #1d4ed8;
 }
 
 .title {
@@ -132,7 +132,7 @@
 }
 
 .dark .itemMeta {
-  color: #aebbdc;
+  color: #dbe6ff;
 }
 
 .list svg {
@@ -187,12 +187,12 @@
 /* Diplomas panel in navy. */
 .dark {
   border-color: transparent;
-  background: linear-gradient(160deg, #1a2f6e 0%, #14245a 100%);
+  background: linear-gradient(160deg, #2563eb 0%, #1d4ed8 100%);
   color: #fff;
 }
 
 .dark .icon {
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.16);
   color: #f5b544;
 }
 
@@ -206,7 +206,7 @@
 }
 
 .dark .text {
-  color: #c9d3ea;
+  color: #e3ecff;
 }
 
 .dark .list li {

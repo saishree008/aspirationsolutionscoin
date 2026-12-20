@@ -4,10 +4,15 @@ import { aboutOffices } from "@/content/about";
 import { site } from "@/content/site";
 import styles from "./AboutOffices.module.css";
 
-/** "Our offices": one card per centre with address and directions. */
+/**
+ * "Our offices": blue band with one card per centre, each with a live
+ * Google map, the address, contact details and a directions button.
+ */
 export function AboutOffices() {
   return (
     <section className={styles.section} id="offices">
+      <span aria-hidden="true" className={`${styles.ring} ${styles.ring1}`} />
+      <span aria-hidden="true" className={`${styles.ring} ${styles.ring2}`} />
       <Container className={styles.inner}>
         <p className={styles.eyebrow}>{aboutOffices.eyebrow}</p>
         <h2 className={styles.heading}>{aboutOffices.heading}</h2>
@@ -16,14 +21,20 @@ export function AboutOffices() {
         <ul className={styles.grid}>
           {aboutOffices.offices.map((o) => (
             <li key={o.name} className={styles.card}>
-              <span className={styles.icon} aria-hidden="true">
-                <MapPinIcon size={22} />
-              </span>
+              <div className={styles.map}>
+                <iframe
+                  src={o.mapEmbed}
+                  title={`Map of our ${o.name} office`}
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                />
+                <span className={styles.label}>{o.label}</span>
+              </div>
               <div className={styles.body}>
-                <div className={styles.titleRow}>
-                  <h3 className={styles.name}>{o.name}</h3>
-                  <span className={styles.label}>{o.label}</span>
-                </div>
+                <h3 className={styles.name}>
+                  <MapPinIcon size={20} />
+                  {o.name}
+                </h3>
                 <p className={styles.address}>{o.address}</p>
                 {o.showContact && (
                   <ul className={styles.contact}>
@@ -37,9 +48,16 @@ export function AboutOffices() {
                     </li>
                   </ul>
                 )}
-                <a href={o.mapUrl} target="_blank" rel="noopener" className={styles.directions}>
-                  Get directions <ArrowRightIcon size={14} />
-                </a>
+                <div className={styles.actions}>
+                  <a href={o.mapUrl} target="_blank" rel="noopener" className={styles.primary}>
+                    Get directions <ArrowRightIcon size={15} />
+                  </a>
+                  {o.showContact && (
+                    <a href={site.phone.href} className={styles.secondary}>
+                      Call us
+                    </a>
+                  )}
+                </div>
               </div>
             </li>
           ))}

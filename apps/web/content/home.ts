@@ -184,15 +184,23 @@ export const whySection = {
   eyebrow: "WHY US",
   heading: { before: "Why choose ", accent: "Aspiration Solutions" },
   subline: "Built for careers. Designed for real-world impact in Goa.",
+  // Badge and link from Saishree's picture (2026-12-20). The picture's
+  // "Trusted for over 10 years" is left out until the founding year is
+  // confirmed; these two facts are confirmed.
+  badge: ["ISO 9001:2015 certified", "1,000+ careers transformed"],
+  link: { label: "See our training approach", href: "/about" },
   points: [
     {
       icon: "practical" as WhyIcon,
+      tag: "HANDS-ON LEARNING",
       title: "Practical Training",
       text: "Hands-on lessons on the same software you will use at work.",
       pill: "100% Practical",
+      highlighted: true,
     },
     {
       icon: "mentor" as WhyIcon,
+      tag: "EXPERT FACULTY",
       title: "Industry-Certified Mentors",
       text: "Trainers with real accounting and IT experience.",
       pill: "Expert Faculty",
@@ -200,12 +208,14 @@ export const whySection = {
     },
     {
       icon: "placement" as WhyIcon,
+      tag: "CAREER SUPPORT",
       title: "Job Placement Assistance",
       text: "Placement support to help you find the right job after your course.",
       pill: "Direct Support",
     },
     {
       icon: "schedule" as WhyIcon,
+      tag: "FLEXIBLE SCHEDULING",
       title: "Flexible Batch Timings",
       text: "Pick a batch time that fits around college or work.",
       pill: "Your Schedule",
@@ -313,4 +323,24 @@ export const teamSection = {
     { name: "Team member", subjects: "AI and machine learning engineer", qualification: "M.Tech (Computer Science)", experience: "5 years of experience", photo: "/images/home/team/member-6.jpg" },
     { name: "Team member", subjects: "Computer basics and office management trainer", qualification: "B.Sc (Computer Science)", experience: "5 years of experience", photo: "/images/home/team/member-7.jpg" },
   ] as TeamMember[],
+};
+
+// "What we offer", homepage, under the trust bar (Saishree 2026-12-20). The course
+// names come from content/courses.ts, so they stay in step with /courses.
+export const offerSection = {
+  eyebrow: "WHAT WE OFFER",
+  heading: "Courses built around your time",
+  subline: "Go deep with a diploma, or pick up one skill in a month. Every course is practical and made for the workplace.",
+  diplomas: {
+    tag: "3 to 6 months",
+    title: "Diploma courses",
+    text: "Complete programmes that take you from the basics to job-ready skills in computers, office work and accounting.",
+    cta: { label: "Explore diplomas", href: "/courses" },
+  },
+  short: {
+    tag: "1 month",
+    title: "Short-term courses",
+    text: "Focused courses on a single tool or topic, for students and working professionals who want to add a skill quickly.",
+    cta: { label: "Explore short courses", href: "/courses" },
+  },
 };

@@ -18,9 +18,12 @@
 }
 
 /* On dark bands */
-.dark .eyebrow,
+/* On blue bands (Saishree 2026-12-20: dark navy replaced by blue). */
+.dark .eyebrow {
+  color: #dbe6ff;
+}
 .dark .accent {
-  color: #5b9bff;
+  color: #ffd27a;
 }
 .dark .heading {
   color: #fff;

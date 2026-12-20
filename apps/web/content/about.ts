@@ -65,14 +65,6 @@ export const aboutMission = {
 
 export type AreaIcon = "computer" | "finance" | "corporate" | "code" | "events";
 
-// Numbers in the navy band under the banner. The Google rating comes from
-// content/site.ts so it is changed in one place.
-export const aboutFacts = {
-  careers: { title: "1,000+", subtitle: "Careers transformed" },
-  hrdf: { title: "HRDF Recognised", subtitle: "Govt of Goa" },
-  iso: { title: "ISO Certified", subtitle: "ISO 9001:2015" },
-};
-
 export type AboutEvent = {
   date: string;
   type: string;
@@ -245,14 +237,15 @@ export const aboutCta = {
 // syllabus PDFs (wording to confirm with Saishree).
 export const aboutOffices = {
   eyebrow: "VISIT US",
-  heading: "Our offices",
-  subline: "Two centres in North Goa. Drop in and talk to our team.",
+  heading: "Two centres, one standard of training",
+  subline: "Learn close to home in Panjim or Mapusa. Drop in, meet our team and find the right course.",
   offices: [
     {
       name: "Panjim",
       label: "Main office",
       address: "407, 4th Floor, EDC Complex, Kamat Tower, Patto Plaza, Panaji, Goa 403001",
       mapUrl: "https://maps.google.com/?cid=14225060777715339427",
+      mapEmbed: "https://maps.google.com/maps?q=Kamat+Tower,+Patto+Plaza,+Panaji,+Goa&z=16&output=embed",
       showContact: true,
     },
     {
@@ -260,27 +253,9 @@ export const aboutOffices = {
       label: "Branch",
       address: "Near Comunidade Ghor, Rajwado, Mapusa, Goa",
       mapUrl: "https://www.google.com/maps/search/?api=1&query=Comunidade+Ghor+Rajwado+Mapusa+Goa",
+      mapEmbed: "https://maps.google.com/maps?q=Rajwado,+Mapusa,+Goa&z=16&output=embed",
       showContact: false,
     },
   ],
 };
 
-// "What we offer", under the facts band (Saishree 2026-12-20). The course
-// names come from content/courses.ts, so they stay in step with /courses.
-export const aboutOffer = {
-  eyebrow: "WHAT WE OFFER",
-  heading: "Courses built around your time",
-  subline: "Go deep with a diploma, or pick up one skill in a month. Every course is practical and made for the workplace.",
-  diplomas: {
-    tag: "3 to 6 months",
-    title: "Diploma courses",
-    text: "Complete programmes that take you from the basics to job-ready skills in computers, office work and accounting.",
-    cta: { label: "Explore diplomas", href: "/courses" },
-  },
-  short: {
-    tag: "1 month",
-    title: "Short-term courses",
-    text: "Focused courses on a single tool or topic, for students and working professionals who want to add a skill quickly.",
-    cta: { label: "Explore short courses", href: "/courses" },
-  },
-};
