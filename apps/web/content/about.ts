@@ -264,3 +264,23 @@ export const aboutOffices = {
     },
   ],
 };
+
+// "What we offer", under the facts band (Saishree 2026-12-20). The course
+// names come from content/courses.ts, so they stay in step with /courses.
+export const aboutOffer = {
+  eyebrow: "WHAT WE OFFER",
+  heading: "Courses built around your time",
+  subline: "Go deep with a diploma, or pick up one skill in a month. Every course is practical and made for the workplace.",
+  diplomas: {
+    tag: "3 to 6 months",
+    title: "Diploma courses",
+    text: "Complete programmes that take you from the basics to job-ready skills in computers, office work and accounting.",
+    cta: { label: "Explore diplomas", href: "/courses" },
+  },
+  short: {
+    tag: "1 month",
+    title: "Short-term courses",
+    text: "Focused courses on a single tool or topic, for students and working professionals who want to add a skill quickly.",
+    cta: { label: "Explore short courses", href: "/courses" },
+  },
+};
