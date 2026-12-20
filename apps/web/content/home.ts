@@ -31,7 +31,7 @@ export type CourseCard = {
 // featured diploma), light blue band, her heading and subtext (polished).
 export const popularCourses = {
   eyebrow: "OUR DIPLOMAS",
-  heading: { before: "A degree won\u2019t build your career. ", accent: "Skills will." },
+  heading: { before: "A degree won\u2019t build you a career. ", accent: "Skills will." },
   text: "Employers don\u2019t hire certificates. They hire people who can deliver from day one. Our diplomas give you the hands-on skills to do exactly that.",
   featuredLabel: "FEATURED DIPLOMA",
   otherLabel: "DIPLOMA",
