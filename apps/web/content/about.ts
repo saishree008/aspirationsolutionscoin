@@ -4,12 +4,21 @@
 // stenography, a founding year, "10+ years").
 
 export const aboutHero = {
-  eyebrow: "ABOUT US",
-  // Their own sign-off on Instagram: "Empowering Skills. Building Futures."
-  // Banner text from Saishree's reference picture (2026-12-19).
-  heading: { before: "A ", accent: "decade", after: " of practical, institution-grade training" },
+  // Banner text from Saishree's reference picture (2026-12-19). No
+  // eyebrow above it (Saishree 2026-12-20).
+  headingLines: ["A decade of practical,", "institution-grade training."],
   subline:
     "Empowering Goa\u2019s students, working professionals and businesses through specialised guest lectures, seminars and hands-on corporate training.",
+  primary: { label: "Explore Courses", href: "/courses" },
+  secondary: { label: "Enquire Now", href: "/#contact" },
+  // Shown under the buttons; confirmed by Saishree 2026-12-16.
+  note: "1,000+ careers transformed in Goa",
+  image: {
+    src: "/images/about/lab-session.jpg",
+    width: 1152,
+    height: 648,
+    alt: "Learners practising at computers in the training room",
+  },
 };
 
 // Founder paragraph, from Vivek Bhandari's LinkedIn profile (screenshots
@@ -19,11 +28,17 @@ export const aboutFounder = {
   name: "Vivek Bhandari",
   role: "Founder, Aspiration Solutions",
   paragraphs: [
-    "Vivek Bhandari is the founder of Aspiration Solutions. Alongside leading the institute, he works as a software consultant for Tally Prime, guiding businesses to implement and use it efficiently, and as a TDS consultant.",
-    "Since September 2022 he has also been part-time faculty at the Goa Branch of WIRC of ICAI, where he teaches Advanced ITT courses to CA students, covering advanced IT tools, data analytics and business applications.",
-    "A Goa University alumnus, his expertise spans Tally Prime and ERP implementation, corporate training and workshops, AI tools and generative AI, and business process optimisation. That mix of real consulting work and teaching is what shapes the practical training at Aspiration Solutions.",
+    "Vivek Bhandari started Aspiration Solutions with just five computers and five students. Nothing came easy, but the institute grew with every batch and every experience, and that small classroom is where the journey began.",
+    "Alongside leading the institute, he works as a software consultant for Tally Prime, guiding businesses to implement and use it efficiently, and as a TDS consultant. Since September 2022 he has also been part-time faculty at the Goa Branch of WIRC of ICAI, teaching Advanced ITT courses to CA students. He studied at Goa University.",
+    "He is still aiming higher. His goal is to make technology simple for young people and for companies, and to share a decade of hands-on experience so they can grow.",
   ],
-  tags: ["Tally Prime & ERP", "Corporate training", "AI tools", "TDS consulting"],
+  // From his LinkedIn skills.
+  skills: [
+    "Tally Prime and ERP implementation",
+    "Corporate training and workshops",
+    "AI tools and generative AI",
+    "Business process optimisation",
+  ],
   image: {
     src: "/images/about/vivek-bhandari.jpg",
     width: 420,
@@ -41,16 +56,21 @@ export const aboutMission = {
     "Our learners include students fresh out of college, working professionals adding a new skill, and teams sent by their companies. Diplomas run for 3 to 6 months and short courses for one month.",
   ],
   ticks: ["Flexible batches", "Placement support", "Training for companies"],
-  image: {
-    src: "/images/about/lab-session.jpg",
-    width: 1152,
-    height: 648,
-    alt: "Learners practising at computers in the training room",
-    label: "Practical session, Panaji",
-  },
+  allCourses: { label: "View all courses", href: "/courses" },
+  // What we do, from the courses page, the ISO certificate scope and the
+  // founder's LinkedIn.
+  areas: [
+    { icon: "computer", title: "Computer skills", text: "MS Office, Excel and diplomas in computer applications and office management.", href: "/courses" },
+    { icon: "finance", title: "Accounting and tax", text: "Tally Prime, GST, TDS and income tax, taught through everyday business tasks.", href: "/courses" },
+    { icon: "corporate", title: "Corporate training", text: "Training for company teams in computer and accounting software.", href: "/#contact" },
+    { icon: "code", title: "Software consultancy", text: "Help for businesses to implement and use Tally Prime efficiently.", href: "/#contact" },
+    { icon: "events", title: "Seminars and workshops", text: "Sessions for colleges, schools and professional bodies across Goa.", href: "#events" },
+  ] as { icon: AreaIcon; title: string; text: string; href: string }[],
 };
 
-// Numbers row under the mission. The Google rating comes from
+export type AreaIcon = "computer" | "finance" | "corporate" | "code" | "events";
+
+// Numbers in the navy band under the banner. The Google rating comes from
 // content/site.ts so it is changed in one place.
 export const aboutFacts = {
   careers: { title: "1,000+", subtitle: "Careers transformed" },
@@ -65,18 +85,21 @@ export type AboutEvent = {
   text: string;
   place?: string;
   image: { src: string; width: number; height: number; alt: string };
-  /** Optional second photo, shown on the other side of the text. */
+  /** Optional second photo (kept for later use; cards show the first). */
   image2?: { src: string; width: number; height: number; alt: string };
 };
 
 // Events and seminars, oldest first here; the page shows them newest
-// first (Saishree 2026-12-19). Add new ones in date order; the page lays
-// them out left/right in turn.
+// first (Saishree 2026-12-19). Add new ones in date order.
 export const aboutEvents = {
-  // Heading and line from Saishree (2026-12-19), lightly polished.
-  heading: "Our Journey",
-  subline:
-    "Nothing came easy, but we grew with every experience. Now we want to share what a decade of that experience has taught us, to help you grow.",
+  // Saishree 2026-12-20: a catchier title than "Our Journey"; show the
+  // three latest events and a button for the rest.
+  eyebrow: "RECENT EVENTS",
+  heading: "Moments that shaped us",
+  subline: "Seminars, workshops and training we have run for colleges, companies and professionals across Goa.",
+  visible: 3,
+  moreLabel: "View older events",
+  lessLabel: "Show fewer events",
   events: [
     {
       date: "1 Oct 2018",
@@ -214,4 +237,10 @@ export const aboutEvents = {
       },
     },
   ] satisfies AboutEvent[],
+};
+
+export const aboutCta = {
+  heading: "Not sure where to start?",
+  text: "Talk to our team for free career guidance and find the course that fits you.",
+  button: { label: "Enquire Now", href: "/#contact" },
 };

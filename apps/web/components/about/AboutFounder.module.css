@@ -1,43 +1,51 @@
-/* "Meet our founder": light grey band, portrait left, profile right. */
+/* "Meet our founder", laid out like the "why choose us" block in
+   Saishree's reference picture: photo left with a badge, text right. */
 
 .section {
-  background: linear-gradient(180deg, #f6f8fb 0%, #eef2f7 100%);
+  background: #fff;
   color: #111827;
 }
 
 .inner {
-  padding-top: clamp(64px, 10vh, 112px);
-  padding-bottom: clamp(64px, 10vh, 112px);
+  padding-top: clamp(72px, 11vh, 120px);
+  padding-bottom: clamp(56px, 8vh, 88px);
 }
 
 .grid {
   display: grid;
-  grid-template-columns: clamp(240px, 24vw, 340px) minmax(0, 1fr);
+  grid-template-columns: clamp(260px, 30vw, 440px) minmax(0, 1fr);
   gap: clamp(32px, 5vw, 88px);
   align-items: center;
 }
 
 .photoWrap {
   position: relative;
-  padding: 0 0 14px 14px;
-}
-
-.block {
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  width: 40%;
-  height: 70%;
-  border-radius: 6px;
-  background: #2563eb;
 }
 
 .photo {
-  position: relative;
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 12px;
+  border-radius: 14px;
+}
+
+.badge {
+  position: absolute;
+  right: -14px;
+  bottom: 22px;
+  display: flex;
+  flex-direction: column;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: #f5b544;
+  color: #0e1527;
+  font-size: 12.5px;
+  line-height: 1.3;
+  box-shadow: 0 8px 22px rgba(16, 24, 40, 0.18);
+}
+
+.badge strong {
+  font-size: 17px;
 }
 
 .eyebrow {
@@ -58,13 +66,6 @@
   color: #0e1527;
 }
 
-.role {
-  margin: 6px 0 0;
-  font-size: 15px;
-  font-weight: 500;
-  color: #5b6478;
-}
-
 .text {
   margin: 16px 0 0;
   max-width: 760px;
@@ -74,39 +75,55 @@
 }
 
 .text:first-of-type {
-  margin-top: 22px;
+  margin-top: 20px;
 }
 
-.tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+.skills {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 24px;
   margin: 22px 0 0;
   padding: 0;
   list-style: none;
-}
-
-.tags li {
-  padding: 6px 12px;
-  border-radius: 999px;
-  background: #fff;
-  border: 1px solid #e6eaf0;
-  font-size: 13px;
-  font-weight: 500;
+  font-size: 14.5px;
   color: #0e1527;
 }
 
-.link {
-  display: inline-block;
-  margin-top: 20px;
+.skills li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tick {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #1a2f6e;
+  color: #fff;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 28px;
+  min-height: 46px;
+  padding: 0 20px;
+  border-radius: 7px;
+  background: #1a2f6e;
+  color: #fff;
   font-size: 14.5px;
   font-weight: 600;
-  color: #2563eb;
   text-decoration: none;
 }
 
-.link:hover {
-  text-decoration: underline;
+.button:hover {
+  background: #2563eb;
 }
 
 @media (max-width: 900px) {
@@ -114,6 +131,9 @@
     grid-template-columns: 1fr;
   }
   .photoWrap {
-    max-width: 300px;
+    max-width: 340px;
+  }
+  .skills {
+    grid-template-columns: 1fr;
   }
 }
