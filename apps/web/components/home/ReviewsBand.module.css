@@ -2,7 +2,8 @@
    Values copied from the approved design. */
 
 .section {
-  background: #fff;
+  /* Saishree 2026-12-21: light blue background (site's light-band colour). */
+  background: linear-gradient(180deg, #e3ebf8 0%, #d7e3f5 100%);
   color: #111827;
   overflow: hidden;
 }

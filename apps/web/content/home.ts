@@ -164,8 +164,8 @@ export type Review = {
 
 // Real Google reviews (read 16 Dec 2026). Later these come from the API.
 export const reviewsSection = {
-  eyebrow: "LEARNER REVIEWS",
-  heading: { before: "What our ", accent: "learners say" },
+  eyebrow: "STUDENT STORIES",
+  heading: { before: "In our students' ", accent: "own words" },
   reviews: [
     {
       name: "Rudresh mangueshkar",

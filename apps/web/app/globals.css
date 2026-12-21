@@ -65,9 +65,9 @@
 /* Side padding of the page container. Also used by full-bleed swipe rows
    (e.g. course cards on phones) so they line up with the page edge. */
 :root {
-  /* Saishree 2026-12-21: side margins doubled (were clamp(24px, 7vw, 120px)).
-     Phones keep 24px so text still has room. */
-  --page-gutter-base: clamp(24px, 14vw, 240px);
+  /* Saishree 2026-12-21: side margins doubled, then cut to 70% of that
+     (was clamp(24px, 14vw, 240px)). Phones keep their own value below. */
+  --page-gutter-base: clamp(24px, 9.8vw, 168px);
   --page-gutter: var(--page-gutter-base);
   /* Widest the page content gets, as seen on screen. */
   --site-max: 1520px;
