@@ -3,7 +3,6 @@ import { Hero } from "@/components/home/Hero";
 import heroStyles from "@/components/home/Hero.module.css";
 import { PopularCourses } from "@/components/home/PopularCourses";
 import { ReviewsBand } from "@/components/home/ReviewsBand";
-import { ShortCourses } from "@/components/home/ShortCourses";
 import { TeamSection } from "@/components/home/TeamSection";
 import { TrustBar } from "@/components/home/TrustBar";
 import { WhatWeOffer } from "@/components/home/WhatWeOffer";
@@ -22,7 +21,6 @@ export default function HomePage() {
       </div>
       <WhatWeOffer />
       <PopularCourses />
-      <ShortCourses />
       <WhyChooseUs />
       <TeamSection />
       <ReviewsBand />

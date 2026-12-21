@@ -2,6 +2,8 @@
 // Shaped like the future API response so the page won't change when
 // the content moves to the database.
 
+import type { AreaIcon } from "./courses";
+
 export const hero = {
   headingLines: ["Build your skills.", "Shape what\u2019s next."],
   ticks: ["Expert-led learning", "Real-world skills", "Personal guidance"],
@@ -18,74 +20,86 @@ export const trustBar = {
   hrdf: { title: "Govt of Goa", subtitle: "HRDF Recognised" },
 };
 
+
+const SYLLABUS_BASE = "https://assets.zyrosite.com/dJoNW8Wle3t78GNP";
+
 export type CourseCard = {
   title: string;
   duration: string;
-  /** One line of what the diploma covers (from the courses page). */
-  summary: string;
+  /** Category name, shown above the title. */
+  category: string;
+  icon: AreaIcon;
+  /** Short topic pill (from the live courses page). */
+  focus: string;
   image: { src: string; width: number; height: number };
   courseHref: string;
+  syllabusUrl: string;
 };
 
-// Saishree 2026-12-21: design 2 (featured card + list, hover swaps the
-// featured diploma), light blue band, her heading and subtext (polished).
+// Saishree 2026-12-21: row of cards, layout from her reference picture
+// (photo with round badge, category, title, topic pill, type + duration,
+// View course + Syllabus buttons). Our own colours.
 export const popularCourses = {
   eyebrow: "OUR DIPLOMAS",
   heading: { before: "A degree won\u2019t build you a career. ", accent: "Skills will." },
   text: "Employers don\u2019t hire certificates. They hire people who can deliver from day one. Our diplomas give you the hands-on skills to do exactly that.",
-  featuredLabel: "FEATURED DIPLOMA",
-  otherLabel: "DIPLOMA",
+  typeLabel: "Diploma",
   viewLabel: "View course",
-  allCourses: { label: "See all courses", href: "/courses" },
+  syllabusLabel: "Syllabus",
+  prevLabel: "Previous diplomas",
+  nextLabel: "More diplomas",
   courses: [
     {
       title: "Diploma in Business Accounting & Taxation",
       duration: "6 months",
-      summary: "Tally Prime, GST filing, Income Tax and TDS.",
+      category: "Accounting & taxation",
+      icon: "accounting",
+      focus: "Tally Prime, GST, Income Tax & TDS",
       image: { src: "/images/courses/business-accounting-taxation.jpg", width: 858, height: 696 },
-      courseHref: "/courses",
+      courseHref: "/courses#accounting-and-taxation",
+      syllabusUrl: `${SYLLABUS_BASE}/diploma-in-bussiness-accounting-and-taxation-AE0v79gg7QSR5DKq.pdf`,
+    },
+    {
+      title: "Diploma in Business Accounting & Taxation",
+      duration: "3 months",
+      category: "Accounting & taxation",
+      icon: "accounting",
+      focus: "Tally & GST, payroll & MS Excel",
+      image: { src: "/images/about/lab-session.jpg", width: 1152, height: 648 },
+      courseHref: "/courses#accounting-and-taxation",
+      syllabusUrl: `${SYLLABUS_BASE}/diploma-in-bussiness-accounting-and-taxation-AE0v79gg7QSR5DKq.pdf`,
     },
     {
       title: "Diploma in Office Management",
       duration: "6 months",
-      summary: "MS Office, typing and Internet, plus Tally Prime and GST.",
+      category: "Computer essentials",
+      icon: "computer",
+      focus: "MS Office, Tally Prime & GST",
       image: { src: "/images/courses/office-management.jpg", width: 858, height: 696 },
-      courseHref: "/courses",
+      courseHref: "/courses#computer-essentials",
+      syllabusUrl: `${SYLLABUS_BASE}/diploma-in-office-management-A85rMgXvqwi5Rx9k.pdf`,
     },
     {
       title: "Diploma in Computer Application",
       duration: "6 months",
-      summary: "Windows, MS Office, Internet and typing.",
+      category: "Computer essentials",
+      icon: "computer",
+      focus: "Windows, MS Office, Internet & typing",
       image: { src: "/images/courses/computer-application.jpg", width: 858, height: 696 },
-      courseHref: "/courses",
+      courseHref: "/courses#computer-essentials",
+      syllabusUrl: `${SYLLABUS_BASE}/diploma-in-computer-application-mP4N3Grbw4FzLjqw.pdf`,
     },
     {
       title: "Diploma in Microsoft Office",
       duration: "3 months",
-      summary: "Word, Excel, PowerPoint, Access and Internet.",
+      category: "Computer essentials",
+      icon: "computer",
+      focus: "Word, Excel, PowerPoint & Access",
       image: { src: "/images/courses/microsoft-office.jpg", width: 858, height: 696 },
-      courseHref: "/courses",
+      courseHref: "/courses#computer-essentials",
+      syllabusUrl: `${SYLLABUS_BASE}/diploma-in-microsoft-office-mxB82GK699HrenWj.pdf`,
     },
   ] satisfies CourseCard[],
-};
-
-export const shortCourses = {
-  // Saishree 2026-12-21: heading + subline speak to visitors' worries.
-  heading: { before: "Falling behind at work? ", accent: "Catch up in a month." },
-  text: "Short, practical courses in Tally, GST, tax and Excel that fit around your job or studies.",
-  allLink: { label: "Explore all", href: "#" },
-  courses: [
-    { title: "Tally Prime", meta: "Finance · 1 month", href: "#" },
-    { title: "GST Filing", meta: "Finance · 1 month", href: "#" },
-    { title: "Income Tax", meta: "Finance · 1 month", href: "#" },
-    { title: "TDS", meta: "Finance · 1 month", href: "#" },
-    { title: "Advance Excel", meta: "Computer · 1 month", href: "#" },
-    { title: "MS Excel", meta: "Computer · 1 month", href: "#" },
-    { title: "MS Word", meta: "Computer · 1 month", href: "#" },
-    { title: "MS PowerPoint", meta: "Computer · 1 month", href: "#" },
-    { title: "MS Access", meta: "Computer · 1 month", href: "#" },
-    { title: "Computer Basics", meta: "Computer · 1 month", href: "#" },
-  ],
 };
 
 export type WhyIcon = "practical" | "mentor" | "placement" | "schedule";
@@ -258,7 +272,7 @@ export const offerSection = {
       icon: "module" as OfferIcon,
       title: "Specialised skill modules",
       text: "One missing skill on your CV can cost you the offer. Close the gap in a month with Tally, GST, income tax, TDS or Excel.",
-      link: { label: "View skill modules", href: "#short-courses" },
+      link: { label: "View skill modules", href: "/courses#course-list" },
     },
     {
       icon: "corporate" as OfferIcon,
