@@ -263,17 +263,16 @@ export type OfferIcon = "student" | "professional" | "team";
 // "Our programs", exactly as in Saishree's picture (2026-12-21, she asked
 // for it "as is", wording included).
 export const offerSection = {
-  eyebrow: "FLEXIBLE HOURS \u2022 CUSTOM TOPICS \u2022 FOR ANYONE",
-  heading: "Degrees aren\u2019t enough. Learn what employers actually hire for.",
-  text: "Flexible computer, accounting, and tax courses taught around your schedule.",
-  more: { label: "Need a custom schedule or syllabus? Talk to an advisor", href: "/#contact" },
+  eyebrow: "OUR PROGRAMS",
+  heading: { before: "Degrees aren\u2019t enough.", accent: "Learn what employers actually hire for." },
+  text: "Practical, job-ready training for students, working professionals and teams.",
   items: [
     {
       icon: "student" as OfferIcon,
       audience: "STUDENTS & FRESHERS",
       title: "Get practical skills to land your first job",
       text: "Learn hands-on computer, accounting, and tax skills. Morning or afternoon batches.",
-      link: { label: "See beginner courses", href: "/courses#course-list" },
+      link: { label: "See courses", href: "/courses" },
     },
     {
       icon: "professional" as OfferIcon,

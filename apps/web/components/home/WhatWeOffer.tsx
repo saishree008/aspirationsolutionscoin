@@ -51,7 +51,10 @@ export function WhatWeOffer() {
     <section className={styles.section} id="offer">
       <Container className={styles.inner}>
         <p className={styles.eyebrow}>{offerSection.eyebrow}</p>
-        <h2 className={styles.heading}>{offerSection.heading}</h2>
+        <h2 className={styles.heading}>
+          {offerSection.heading.before}{" "}
+          <span className={styles.accent}>{offerSection.heading.accent}</span>
+        </h2>
         <p className={styles.lead}>{offerSection.text}</p>
 
         <ul className={styles.cards}>
@@ -69,10 +72,6 @@ export function WhatWeOffer() {
             </li>
           ))}
         </ul>
-
-        <a href={offerSection.more.href} className={styles.more}>
-          {offerSection.more.label} <span aria-hidden="true">&rarr;</span>
-        </a>
       </Container>
     </section>
   );
