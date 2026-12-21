@@ -263,8 +263,8 @@ export type OfferIcon = "student" | "professional" | "team";
 // "Our programs", exactly as in Saishree's picture (2026-12-21, she asked
 // for it "as is", wording included).
 export const offerSection = {
-  eyebrow: "WHO WE TRAIN",
-  heading: { before: "Degrees aren\u2019t enough.", accent: "Learn what employers actually hire for." },
+  eyebrow: "STAY AHEAD",
+  heading: { before: "The market moves fast.", accent: "Don\u2019t get left behind." },
   text: "Practical, job-ready training for students, working professionals and teams.",
   // Two shared links under the cards (Saishree 2026-12-21).
   actions: {
