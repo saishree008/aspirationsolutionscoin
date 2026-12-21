@@ -258,31 +258,43 @@ export const teamSection = {
 // "What we offer", homepage, under the trust bar. Layout from Saishree's
 // picture (2026-12-20): three program rows on the left, a deep blue panel
 // on the right.
-export type OfferIcon = "diploma" | "module" | "corporate";
+export type OfferIcon = "student" | "professional" | "team";
 
+// "Our programs", from Saishree's picture (2026-12-21), on a dark band.
+// Left out until confirmed: morning/afternoon and evening/weekend
+// batches, training at the client's office, custom syllabus.
 export const offerSection = {
   eyebrow: "OUR PROGRAMS",
-  heading: "Training designed for your goals.",
-  text: "Choose a full diploma, a one-month skill module or training for your team. Open to every learner.",
-  cta: { label: "Speak with an advisor", href: "/#contact" },
+  heading: "Training for every stage of your career.",
+  text: "Practical computer, accounting and tax courses, with flexible batch timings.",
+  more: { label: "Not sure which fits you? Talk to an advisor", href: "/#contact" },
   items: [
     {
-      icon: "diploma" as OfferIcon,
-      title: "Professional diplomas",
-      text: "Interviews keep asking for experience you don\u2019t have yet? Build it in 3 to 6 months of hands-on training, with job assistance when you finish.",
-      link: { label: "Explore diplomas", href: "#courses" },
+      icon: "student" as OfferIcon,
+      audience: "STUDENTS & FRESHERS",
+      title: "Get practical skills to land your first job",
+      text: "Hands-on diplomas in computers, accounting and tax, with job assistance when you finish.",
+      link: { label: "See diplomas", href: "/courses#course-list" },
     },
     {
-      icon: "module" as OfferIcon,
-      title: "Specialised skill modules",
-      text: "One missing skill on your CV can cost you the offer. Close the gap in a month with Tally, GST, income tax, TDS or Excel.",
-      link: { label: "View skill modules", href: "/courses#course-list" },
+      icon: "professional" as OfferIcon,
+      audience: "WORKING PROFESSIONALS",
+      title: "Upgrade your skills without quitting your job",
+      text: "One-month courses in Tally, GST, income tax, TDS and Excel, in a batch that fits your day.",
+      link: { label: "See one-month courses", href: "/courses#course-list" },
     },
     {
-      icon: "corporate" as OfferIcon,
-      title: "Corporate training",
-      text: "Is your team still learning software by trial and error? We train them on the accounting and office tools they use every day.",
+      icon: "team" as OfferIcon,
+      audience: "COMPANIES & TEAMS",
+      title: "Train your staff on real workplace tools",
+      text: "Practical training for your team in accounting, tax and office software.",
       link: { label: "Enquire for teams", href: "/#contact" },
     },
   ],
+};
+
+// Short quote band under the trust bar (Saishree 2026-12-21).
+export const quoteBand = {
+  heading: "The best time to learn a new skill was yesterday. The next best time is today.",
+  subtitle: "Your degree opens the door. Your skills get you the job.",
 };
