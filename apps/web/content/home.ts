@@ -263,31 +263,32 @@ export type OfferIcon = "student" | "professional" | "team";
 // "Our programs", exactly as in Saishree's picture (2026-12-21, she asked
 // for it "as is", wording included).
 export const offerSection = {
-  eyebrow: "FLEXIBLE HOURS \u2022 CUSTOM TOPICS \u2022 FOR ANYONE",
-  heading: "Degrees aren\u2019t enough. Learn what employers actually hire for.",
-  text: "Flexible computer, accounting, and tax courses taught around your schedule.",
-  more: { label: "Need a custom schedule or syllabus? Talk to an advisor", href: "/#contact" },
+  eyebrow: "WHO WE TRAIN",
+  heading: { before: "Degrees aren\u2019t enough.", accent: "Learn what employers actually hire for." },
+  text: "Practical, job-ready training for students, working professionals and teams.",
+  // Two shared links under the cards (Saishree 2026-12-21).
+  actions: {
+    primary: { label: "Talk to our team", href: "/#contact" },
+    secondary: { label: "Explore our courses", href: "/courses" },
+  },
   items: [
     {
       icon: "student" as OfferIcon,
       audience: "STUDENTS & FRESHERS",
       title: "Get practical skills to land your first job",
       text: "Learn hands-on computer, accounting, and tax skills. Morning or afternoon batches.",
-      link: { label: "See beginner courses", href: "/courses#course-list" },
     },
     {
       icon: "professional" as OfferIcon,
       audience: "WORKING PROFESSIONALS",
       title: "Upgrade skills without quitting your job",
       text: "Master Tally, GST, and Advanced Excel during evening or weekend sessions.",
-      link: { label: "See evening & weekend courses", href: "/courses#course-list" },
     },
     {
       icon: "team" as OfferIcon,
       audience: "COMPANIES & TEAMS",
       title: "Train your staff on real workplace tools",
       text: "Custom practical training in tax, accounting, and software, at your office or our lab.",
-      link: { label: "Explore team training", href: "/#contact" },
     },
   ],
 };
