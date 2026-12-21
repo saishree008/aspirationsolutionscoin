@@ -103,15 +103,6 @@
   color: #fff;
 }
 
-.sparkle {
-  position: absolute;
-  right: clamp(32px, 7%, 120px);
-  bottom: clamp(36px, 12%, 120px);
-  font-size: 56px;
-  line-height: 1;
-  color: rgba(255, 255, 255, 0.22);
-}
-
 .eyebrow {
   margin: 0;
   font-size: 13px;

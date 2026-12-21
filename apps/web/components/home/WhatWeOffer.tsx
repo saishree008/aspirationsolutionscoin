@@ -36,7 +36,6 @@ export function WhatWeOffer() {
       </div>
 
       <div className={styles.panel}>
-        <span aria-hidden="true" className={styles.sparkle}>✦</span>
         <p className={styles.eyebrow}>{offerSection.eyebrow}</p>
         <h2 className={styles.heading}>{offerSection.heading}</h2>
         <p className={styles.panelText}>{offerSection.text}</p>
