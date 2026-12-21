@@ -21,11 +21,9 @@ export const site = {
 } as const;
 
 export const footerNav = {
-  courses: [
-    { label: "Diplomas", href: "#" },
-    { label: "Computer skills", href: "#" },
-    { label: "Finance and accounting", href: "#" },
-  ],
+  // Courses column lists every category of the Courses page, each linking to
+  // its section there (Saishree 2026-12-21). Built in SiteFooter from
+  // content/courses.ts so the two always match.
   company: [
     { label: "About", href: "/about" },
     { label: "Corporate Training", href: "#" },

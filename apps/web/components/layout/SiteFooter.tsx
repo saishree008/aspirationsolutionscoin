@@ -1,3 +1,4 @@
+import { courseCategories } from "@/content/courses";
 import Image from "next/image";
 import { Container } from "@/components/layout/Container";
 import { FacebookIcon, InstagramIcon } from "@/components/ui/icons";
@@ -17,9 +18,9 @@ export function SiteFooter() {
           <div>
             <h4 className={styles.colHeading}>Courses</h4>
             <div className={styles.links}>
-              {footerNav.courses.map((l) => (
-                <a key={l.label} href={l.href}>
-                  {l.label}
+              {courseCategories.map((c) => (
+                <a key={c.id} href={`/courses#${c.id}`}>
+                  {c.name}
                 </a>
               ))}
             </div>
@@ -37,22 +38,14 @@ export function SiteFooter() {
           <div>
             <h4 className={styles.colHeading}>Follow Us</h4>
             <div className={styles.social}>
-              <a href={site.social.instagram.url} target="_blank" rel="noopener" className={styles.socialLink}>
+              <a href={site.social.instagram.url} target="_blank" rel="noopener" className={styles.socialLink} aria-label={`Instagram ${site.social.instagram.handle}`}>
                 <span className={`${styles.socialIcon} ${styles.instagram}`}>
                   <InstagramIcon />
                 </span>
-                <span className={styles.socialText}>
-                  <b className={styles.socialName}>Instagram</b>
-                  <span className={styles.socialHandle}>{site.social.instagram.handle}</span>
-                </span>
               </a>
-              <a href={site.social.facebook.url} target="_blank" rel="noopener" className={styles.socialLink}>
+              <a href={site.social.facebook.url} target="_blank" rel="noopener" className={styles.socialLink} aria-label={`Facebook ${site.social.facebook.name}`}>
                 <span className={`${styles.socialIcon} ${styles.facebook}`}>
                   <FacebookIcon />
-                </span>
-                <span className={styles.socialText}>
-                  <b className={styles.socialName}>Facebook</b>
-                  <span className={styles.socialHandle}>{site.social.facebook.name}</span>
                 </span>
               </a>
             </div>

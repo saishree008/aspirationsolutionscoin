@@ -80,8 +80,8 @@
   align-items: center;
   gap: clamp(18px, 2.2vw, 30px);
   font-family: var(--font-sans);
-  /* Saishree 2026-12-21: bigger menu text (was 14px). */
-  font-size: 16.5px;
+  /* Saishree 2026-12-21: bigger menu text (was 14px, then 16.5px). */
+  font-size: 19px;
   font-weight: 500;
 }
 
