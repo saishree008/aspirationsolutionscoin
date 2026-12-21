@@ -33,10 +33,10 @@ export const footerNav = {
     { label: "Contact", href: "#contact" },
   ],
   legal: [
-    { label: "Privacy Policy", href: "#" },
-    { label: "Terms & Conditions", href: "#" },
+    { label: "Privacy Policy", href: "/privacy-policy" },
+    { label: "Terms & Conditions", href: "/terms-and-conditions" },
   ],
-  copyright: "© 2026 Aspiration Solutions · ISO 9001:2015 Certified",
+  copyright: "© 2017 Aspiration Solutions · ISO 9001:2015 Certified",
 };
 
 export type NavItem = { label: string; href: string };

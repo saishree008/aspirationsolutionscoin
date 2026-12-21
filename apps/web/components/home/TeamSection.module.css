@@ -7,8 +7,10 @@
 }
 
 .inner {
-  padding-top: clamp(64px, 10vh, 112px);
-  padding-bottom: clamp(48px, 8vh, 96px);
+  /* Saishree 2026-12-21: half the space above and below (was
+     clamp(64px, 10vh, 112px) / clamp(48px, 8vh, 96px)). */
+  padding-top: clamp(32px, 5vh, 56px);
+  padding-bottom: clamp(24px, 4vh, 48px);
   text-align: center;
 }
 

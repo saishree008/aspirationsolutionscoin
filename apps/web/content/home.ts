@@ -164,8 +164,8 @@ export type Review = {
 
 // Real Google reviews (read 16 Dec 2026). Later these come from the API.
 export const reviewsSection = {
-  eyebrow: "LEARNER REVIEWS",
-  heading: { before: "What our ", accent: "learners say" },
+  eyebrow: "STUDENT STORIES",
+  heading: { before: "In our students' ", accent: "own words" },
   reviews: [
     {
       name: "Rudresh mangueshkar",
@@ -258,31 +258,37 @@ export const teamSection = {
 // "What we offer", homepage, under the trust bar. Layout from Saishree's
 // picture (2026-12-20): three program rows on the left, a deep blue panel
 // on the right.
-export type OfferIcon = "diploma" | "module" | "corporate";
+export type OfferIcon = "student" | "professional" | "team";
 
+// "Our programs", exactly as in Saishree's picture (2026-12-21, she asked
+// for it "as is", wording included).
 export const offerSection = {
-  eyebrow: "OUR PROGRAMS",
-  heading: "Training designed for your goals.",
-  text: "Choose a full diploma, a one-month skill module or training for your team. Open to every learner.",
-  cta: { label: "Speak with an advisor", href: "/#contact" },
+  eyebrow: "FLEXIBLE HOURS \u2022 CUSTOM TOPICS \u2022 FOR ANYONE",
+  heading: "Degrees aren\u2019t enough. Learn what employers actually hire for.",
+  text: "Flexible computer, accounting, and tax courses taught around your schedule.",
+  more: { label: "Need a custom schedule or syllabus? Talk to an advisor", href: "/#contact" },
   items: [
     {
-      icon: "diploma" as OfferIcon,
-      title: "Professional diplomas",
-      text: "Interviews keep asking for experience you don\u2019t have yet? Build it in 3 to 6 months of hands-on training, with job assistance when you finish.",
-      link: { label: "Explore diplomas", href: "#courses" },
+      icon: "student" as OfferIcon,
+      audience: "STUDENTS & FRESHERS",
+      title: "Get practical skills to land your first job",
+      text: "Learn hands-on computer, accounting, and tax skills. Morning or afternoon batches.",
+      link: { label: "See beginner courses", href: "/courses#course-list" },
     },
     {
-      icon: "module" as OfferIcon,
-      title: "Specialised skill modules",
-      text: "One missing skill on your CV can cost you the offer. Close the gap in a month with Tally, GST, income tax, TDS or Excel.",
-      link: { label: "View skill modules", href: "/courses#course-list" },
+      icon: "professional" as OfferIcon,
+      audience: "WORKING PROFESSIONALS",
+      title: "Upgrade skills without quitting your job",
+      text: "Master Tally, GST, and Advanced Excel during evening or weekend sessions.",
+      link: { label: "See evening & weekend courses", href: "/courses#course-list" },
     },
     {
-      icon: "corporate" as OfferIcon,
-      title: "Corporate training",
-      text: "Is your team still learning software by trial and error? We train them on the accounting and office tools they use every day.",
-      link: { label: "Enquire for teams", href: "/#contact" },
+      icon: "team" as OfferIcon,
+      audience: "COMPANIES & TEAMS",
+      title: "Train your staff on real workplace tools",
+      text: "Custom practical training in tax, accounting, and software, at your office or our lab.",
+      link: { label: "Explore team training", href: "/#contact" },
     },
   ],
 };
+
