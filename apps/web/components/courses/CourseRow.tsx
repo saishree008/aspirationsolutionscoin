@@ -1,16 +1,12 @@
 import { ArrowRightIcon } from "@/components/ui/icons";
-import { courseActions, type AreaIcon, type Course } from "@/content/courses";
-import { CourseIcon } from "./CourseIcon";
+import { courseActions, type Course } from "@/content/courses";
 import styles from "./CourseRow.module.css";
 
-/** One short course per row: icon, title, duration and topics, links. */
-export function CourseRow({ course, icon }: { course: Course; icon: AreaIcon }) {
+/** One 1-month course in the list: title, duration + topics, links. */
+export function CourseRow({ course }: { course: Course }) {
   return (
     <article className={styles.row}>
-      <span className={styles.icon}>
-        <CourseIcon icon={icon} size={18} />
-      </span>
-      <div className={styles.text}>
+      <div>
         <h3 className={styles.title}>{course.title}</h3>
         <p className={styles.meta}>
           {course.duration} · {course.summary}
@@ -22,7 +18,7 @@ export function CourseRow({ course, icon }: { course: Course; icon: AreaIcon }) 
         </a>
         {course.syllabusUrl && (
           <a className={styles.syllabus} href={course.syllabusUrl} target="_blank" rel="noopener noreferrer">
-            {courseActions.rowSyllabus.label} <ArrowRightIcon size={14} />
+            {courseActions.syllabus.label} <ArrowRightIcon size={14} />
           </a>
         )}
       </div>
