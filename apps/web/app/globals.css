@@ -46,12 +46,12 @@
  * Page container: the ONE place that sets the left/right margins for every
  * section of every page (Saishree: same margins throughout the site).
  * 2026-12-18: narrowed at Saishree's request (was max 1160px, which left
- * ~220px each side on a laptop). Now max 1600px wide including padding:
+ * ~220px each side on a laptop). Max width = --site-max (on screen) including padding:
  * about 72px each side at 1440px, ~196px at 1833px, 24px on phones.
  */
 @utility container-site {
-  /* 1600px on screen after the site-wide zoom (see body below). */
-  max-width: calc(1600px / var(--site-zoom));
+  /* --site-max on screen after the site-wide zoom (see body below). */
+  max-width: calc(var(--site-max) / var(--site-zoom));
   margin-inline: auto;
   box-sizing: border-box;
   padding-inline: var(--page-gutter);
@@ -65,7 +65,11 @@
 /* Side padding of the page container. Also used by full-bleed swipe rows
    (e.g. course cards on phones) so they line up with the page edge. */
 :root {
-  --page-gutter: clamp(24px, 5vw, 80px);
+  /* Saishree 2026-12-21: wider side margins on every page. */
+  --page-gutter-base: clamp(24px, 7vw, 120px);
+  --page-gutter: var(--page-gutter-base);
+  /* Widest the page content gets, as seen on screen. */
+  --site-max: 1520px;
   /* Height of the small header that stays at the top while scrolling. */
   --header-compact: 64px;
   /* Whole site drawn slightly smaller (Saishree 2026-12-21: text and

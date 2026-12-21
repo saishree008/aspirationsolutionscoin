@@ -215,5 +215,5 @@
 .section > * {
   --site-zoom: var(--contact-zoom);
   /* Same on-screen side margin as the rest of the page. */
-  --page-gutter: calc(clamp(24px, 5vw, 80px) * var(--site-zoom-base) / var(--contact-zoom));
+  --page-gutter: calc(var(--page-gutter-base) * var(--site-zoom-base) / var(--contact-zoom));
 }

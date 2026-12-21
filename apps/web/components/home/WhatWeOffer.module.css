@@ -1,9 +1,9 @@
 /* "What we offer": program rows on the left, deep blue panel on the
    right running to the screen edge (Saishree's picture, 2026-12-20).
-   The outer edges line up with the site's container (max 1600px). */
+   The outer edges line up with the site's container (max --site-max). */
 
 .section {
-  --edge: max(var(--page-gutter), calc((100vw - 1600px) / var(--site-zoom) / 2 + var(--page-gutter)));
+  --edge: max(var(--page-gutter), calc((100vw - var(--site-max)) / var(--site-zoom) / 2 + var(--page-gutter)));
   display: grid;
   grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr);
   background: linear-gradient(135deg, #f4f7fc 0%, #e8eef8 100%);
