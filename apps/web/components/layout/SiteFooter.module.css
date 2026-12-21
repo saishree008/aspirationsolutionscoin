@@ -1,7 +1,7 @@
 /* Site footer. Values copied from the approved design. */
 
 .footer {
-  background: #0b1844;
+  background: #080d1a;
   color: #fff;
 }
 
@@ -26,7 +26,7 @@
   margin: 16px 0 0;
   font-size: 13.5px;
   line-height: 1.6;
-  color: #dbe6ff;
+  color: #cdeef6;
   max-width: 22em;
 }
 
@@ -45,7 +45,7 @@
 }
 
 .links a {
-  color: #dbe6ff;
+  color: #cdeef6;
   text-decoration: none;
 }
 
@@ -94,7 +94,7 @@
   padding-top: 18px;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
   font-size: 13px;
-  color: #c7d7fb;
+  color: #bfe6ef;
 }
 
 .legal {
@@ -103,7 +103,7 @@
 }
 
 .legal a {
-  color: #c7d7fb;
+  color: #bfe6ef;
   text-decoration: none;
 }
 

@@ -7,7 +7,7 @@
   background:
     radial-gradient(900px 520px at 100% 0%, rgba(255, 255, 255, 0.12), transparent 70%),
     radial-gradient(800px 500px at 0% 100%, rgba(255, 255, 255, 0.06), transparent 70%),
-    linear-gradient(135deg, #102056 0%, #0b1844 100%);
+    linear-gradient(135deg, #0f172a 0%, #080d1a 100%);
   color: #fff;
 }
 
@@ -56,7 +56,7 @@
   width: 34px;
   height: 34px;
   border-radius: 50%;
-  background: #2563eb;
+  background: #0891b2;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -83,7 +83,7 @@
   display: block;
   margin-top: 1px;
   font-size: 13.8px;
-  color: #c7d7fb;
+  color: #bfe6ef;
 }
 
 .address {

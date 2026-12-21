@@ -6,7 +6,7 @@
   align-items: center;
   gap: 22px;
   padding: 20px 24px;
-  border-left: 5px solid #102056;
+  border-left: 5px solid #0f172a;
   border-radius: 14px;
   background: #fff;
   box-shadow: 0 8px 22px rgba(16, 24, 40, 0.06);
@@ -18,8 +18,8 @@
   align-items: center;
   padding: 14px 8px;
   border-radius: 10px;
-  background: linear-gradient(135deg, #102056, #0b1844);
-  color: #dbe6ff;
+  background: linear-gradient(135deg, #0f172a, #080d1a);
+  color: #cdeef6;
   font-size: 13.5px;
 }
 
@@ -36,7 +36,7 @@
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #2563eb;
+  color: #0891b2;
 }
 
 .title {
@@ -72,11 +72,11 @@
 }
 
 .primary {
-  background: #2563eb;
+  background: #0891b2;
   color: #fff;
 }
 .primary:hover {
-  background: #1d4ed8;
+  background: #0e7490;
 }
 
 .secondary {
@@ -85,8 +85,8 @@
   color: #0e1527;
 }
 .secondary:hover {
-  border-color: #2563eb;
-  color: #2563eb;
+  border-color: #0891b2;
+  color: #0891b2;
 }
 
 @media (max-width: 900px) {

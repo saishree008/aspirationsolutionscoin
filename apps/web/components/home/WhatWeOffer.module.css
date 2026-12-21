@@ -16,7 +16,7 @@
   font-size: 12.5px;
   font-weight: 600;
   letter-spacing: 0.12em;
-  color: #2557c7;
+  color: #0e7490;
 }
 
 /* Saishree 2026-12-21: heading in the site's serif, second sentence in
@@ -34,7 +34,7 @@
 
 .accent {
   display: block;
-  color: #2563eb;
+  color: #0891b2;
 }
 
 .lead {
@@ -121,12 +121,12 @@
 }
 
 .primary {
-  background: #2563eb;
+  background: #0891b2;
   color: #fff;
 }
 
 .primary:hover {
-  background: #1d4ed8;
+  background: #0e7490;
 }
 
 .secondary {
@@ -136,7 +136,7 @@
 }
 
 .secondary:hover {
-  border-color: #2563eb;
+  border-color: #0891b2;
 }
 
 @media (max-width: 900px) {

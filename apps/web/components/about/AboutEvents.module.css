@@ -17,7 +17,7 @@
   font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.12em;
-  color: #2563eb;
+  color: #0891b2;
 }
 
 .heading {
@@ -72,7 +72,7 @@
   font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #2563eb;
+  color: #0891b2;
 }
 
 .title {
@@ -106,10 +106,10 @@
 .more {
   min-height: 46px;
   padding: 0 24px;
-  border: 1px solid #102056;
+  border: 1px solid #0f172a;
   border-radius: 7px;
   background: #fff;
-  color: #102056;
+  color: #0f172a;
   font: inherit;
   font-size: 16px;
   font-weight: 600;
@@ -117,7 +117,7 @@
 }
 
 .more:hover {
-  background: #102056;
+  background: #0f172a;
   color: #fff;
 }
 

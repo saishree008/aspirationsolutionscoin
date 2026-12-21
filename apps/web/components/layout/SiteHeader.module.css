@@ -51,7 +51,7 @@
 
 /* Smaller version while scrolling. */
 .scrolled {
-  background: #102056;
+  background: #0f172a;
   box-shadow: 0 6px 24px rgba(0, 0, 0, 0.22);
 }
 .scrolled .bar {
@@ -174,7 +174,7 @@
     right: 12px;
     flex-direction: column;
     padding: 8px 20px 20px;
-    background: #102056;
+    background: #0f172a;
     border: 1px solid rgba(255, 255, 255, 0.12);
     border-radius: 14px;
     box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);

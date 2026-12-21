@@ -1,7 +1,7 @@
 /* Legal pages: deep blue strip behind the header, then very small text. */
 
 .band {
-  background: linear-gradient(135deg, #102056 0%, #0b1844 100%);
+  background: linear-gradient(135deg, #0f172a 0%, #080d1a 100%);
   color: #fff;
 }
 
@@ -38,7 +38,7 @@
 .updated {
   margin: 6px 0 0;
   font-size: 12px;
-  color: #dbe6ff;
+  color: #cdeef6;
 }
 
 .heading {
