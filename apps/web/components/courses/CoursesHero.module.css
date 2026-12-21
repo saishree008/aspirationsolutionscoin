@@ -1,5 +1,5 @@
-/* Courses page banner: same navy and blue accents as the homepage
-   diplomas band, with the transparent header on top. */
+/* Courses page banner: deep blue, transparent header on top, heading +
+   facts left, areas of learning tiles right (Saishree 2026-12-21). */
 
 .hero {
   position: relative;
@@ -13,16 +13,19 @@
 
 .body {
   position: relative;
-  text-align: center;
-  padding-top: clamp(40px, 7vh, 72px);
-  padding-bottom: clamp(56px, 9vh, 88px);
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  align-items: center;
+  gap: clamp(32px, 5vw, 80px);
+  padding-top: clamp(40px, 7vh, 80px);
+  padding-bottom: clamp(56px, 9vh, 100px);
 }
 
 .eyebrow {
-  margin: 0 0 12px;
+  margin: 0 0 14px;
   font-size: 12.5px;
   font-weight: 600;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.15em;
   color: #dbe6ff;
 }
 
@@ -30,8 +33,8 @@
   margin: 0;
   font-family: var(--font-serif);
   font-weight: 500;
-  font-size: clamp(36px, 4.2vw, 60px);
-  line-height: 1.08;
+  font-size: clamp(40px, 4.4vw, 68px);
+  line-height: 1.05;
   letter-spacing: -0.02em;
 }
 
@@ -40,61 +43,131 @@
 }
 
 .subline {
-  margin: 14px auto 0;
-  max-width: 560px;
-  font-size: clamp(15px, 1.1vw, 17px);
+  max-width: 520px;
+  margin: 18px 0 0;
+  font-size: 17px;
   line-height: 1.6;
-  color: #dbe6ff;
+  color: rgba(255, 255, 255, 0.8);
 }
 
 .facts {
-  display: inline-flex;
-  margin: clamp(28px, 4.5vh, 40px) 0 0;
+  display: grid;
+  gap: 10px;
+  margin: 28px 0 0;
   padding: 0;
   list-style: none;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 12px;
-  background: rgba(255, 255, 255, 0.05);
-  text-align: left;
+  font-size: 14.5px;
+  color: rgba(255, 255, 255, 0.85);
 }
 
-.fact {
+.facts strong {
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Areas of learning */
+.areas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  scroll-margin-top: calc(var(--header-compact) + 24px);
+}
+
+.tile {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 14px 24px;
+  gap: 14px;
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  text-decoration: none;
+  transition: background 0.25s ease, transform 0.25s ease;
 }
 
-.fact + .fact {
-  border-left: 1px solid rgba(255, 255, 255, 0.12);
+.tile:hover,
+.tile:focus-visible {
+  background: rgba(255, 255, 255, 0.16);
+  transform: translateY(-2px);
 }
 
-.factIcon {
-  display: flex;
+.icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
   color: #ffd27a;
 }
 
-.factTitle {
+.tileTitle {
   display: block;
-  font-size: 14.5px;
+  font-size: 16px;
   font-weight: 600;
-  line-height: 1.3;
 }
 
-.factSub {
+.tileText {
   display: block;
-  font-size: 12.5px;
-  color: #dbe6ff;
+  margin-top: 3px;
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.7);
 }
 
-@media (max-width: 760px) {
-  .facts {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
+/* Corporate training: white bar across both columns */
+.corporate {
+  grid-column: span 2;
+  background: #fff;
+  color: #0e1527;
+}
+.corporate:hover,
+.corporate:focus-visible {
+  background: #fff;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.2);
+}
+.corporate .icon {
+  background: #e8f0fc;
+  color: #2563eb;
+}
+.corporate .tileText {
+  color: #5b6478;
+}
+
+.corporateLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+  font-size: 14px;
+  font-weight: 600;
+  color: #2563eb;
+  white-space: nowrap;
+}
+
+@media (max-width: 960px) {
+  .body {
+    grid-template-columns: 1fr;
   }
-  .fact + .fact {
-    border-left: 0;
-    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+@media (max-width: 600px) {
+  .areas {
+    grid-template-columns: 1fr;
+  }
+  .corporate {
+    grid-column: auto;
+    flex-wrap: wrap;
+  }
+  .corporateLink {
+    margin-left: 58px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tile {
+    transition: none;
   }
 }
