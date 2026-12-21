@@ -260,35 +260,34 @@ export const teamSection = {
 // on the right.
 export type OfferIcon = "student" | "professional" | "team";
 
-// "Our programs", from Saishree's picture (2026-12-21), on a dark band.
-// Left out until confirmed: morning/afternoon and evening/weekend
-// batches, training at the client's office, custom syllabus.
+// "Our programs", exactly as in Saishree's picture (2026-12-21, she asked
+// for it "as is", wording included).
 export const offerSection = {
-  eyebrow: "OUR PROGRAMS",
-  heading: "Training for every stage of your career.",
-  text: "Practical computer, accounting and tax courses, with flexible batch timings.",
-  more: { label: "Not sure which fits you? Talk to an advisor", href: "/#contact" },
+  eyebrow: "FLEXIBLE HOURS \u2022 CUSTOM TOPICS \u2022 FOR ANYONE",
+  heading: "Degrees aren\u2019t enough. Learn what employers actually hire for.",
+  text: "Flexible computer, accounting, and tax courses taught around your schedule.",
+  more: { label: "Need a custom schedule or syllabus? Talk to an advisor", href: "/#contact" },
   items: [
     {
       icon: "student" as OfferIcon,
       audience: "STUDENTS & FRESHERS",
       title: "Get practical skills to land your first job",
-      text: "Hands-on diplomas in computers, accounting and tax, with job assistance when you finish.",
-      link: { label: "See diplomas", href: "/courses#course-list" },
+      text: "Learn hands-on computer, accounting, and tax skills. Morning or afternoon batches.",
+      link: { label: "See beginner courses", href: "/courses#course-list" },
     },
     {
       icon: "professional" as OfferIcon,
       audience: "WORKING PROFESSIONALS",
-      title: "Upgrade your skills without quitting your job",
-      text: "One-month courses in Tally, GST, income tax, TDS and Excel, in a batch that fits your day.",
-      link: { label: "See one-month courses", href: "/courses#course-list" },
+      title: "Upgrade skills without quitting your job",
+      text: "Master Tally, GST, and Advanced Excel during evening or weekend sessions.",
+      link: { label: "See evening & weekend courses", href: "/courses#course-list" },
     },
     {
       icon: "team" as OfferIcon,
       audience: "COMPANIES & TEAMS",
       title: "Train your staff on real workplace tools",
-      text: "Practical training for your team in accounting, tax and office software.",
-      link: { label: "Enquire for teams", href: "/#contact" },
+      text: "Custom practical training in tax, accounting, and software, at your office or our lab.",
+      link: { label: "Explore team training", href: "/#contact" },
     },
   ],
 };
