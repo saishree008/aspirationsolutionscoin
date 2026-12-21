@@ -70,7 +70,10 @@
   --header-compact: 64px;
   /* Whole site drawn slightly smaller (Saishree 2026-12-21: text and
      panels felt too big). 1 = the approved design size. */
-  --site-zoom: 0.9;
+  --site-zoom-base: 0.82;
+  --site-zoom: var(--site-zoom-base);
+  /* "Talk to our team" stays at its 0.9 size (Saishree 2026-12-21). */
+  --contact-zoom: 0.9;
 }
 
 /* Links to a section (e.g. #contact) stop below the fixed header. */
