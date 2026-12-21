@@ -122,8 +122,8 @@ export function CoursesBrowser({ categories }: { categories: CourseCategory[] })
 
       <Container className={styles.list}>
         <div id="course-list" className={styles.anchor} />
-        {sections.map((c) => (
-          <CategorySection key={c.id} category={c} />
+        {sections.map((c, i) => (
+          <CategorySection key={c.id} category={c} index={i} />
         ))}
 
         {comingSoon.length > 0 && (

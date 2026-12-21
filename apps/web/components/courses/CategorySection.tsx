@@ -1,22 +1,27 @@
 import { ArrowRightIcon } from "@/components/ui/icons";
 import { coursesFilter, type CourseCategory } from "@/content/courses";
+import { CourseCard } from "./CourseCard";
 import { CourseIcon } from "./CourseIcon";
-import { CourseRow } from "./CourseRow";
-import { DiplomaCard } from "./DiplomaCard";
 import styles from "./CategorySection.module.css";
 
 /**
- * One area of learning, split layout (design B): name, description and
- * counts on the left (stays in view), diplomas first then 1-month courses
- * on the right. Areas with no courses show an enquiry box.
+ * One category row, styled after Saishree's Canva picture (2026-12-21):
+ * a tall coloured panel on the left (dark, teal on alternate rows) and
+ * white course cards in 2 columns on the right. Text is unchanged from
+ * design B: name, description, counts, Back to top; diplomas first, then
+ * 1-month courses. Areas with no courses show an enquiry box.
  */
-export function CategorySection({ category }: { category: CourseCategory }) {
+export function CategorySection({ category, index }: { category: CourseCategory; index: number }) {
   const { diplomas, shortCourses, empty } = category;
   const none = diplomas.length + shortCourses.length === 0;
 
   return (
-    <section id={category.id} aria-labelledby={`${category.id}-title`} className={styles.section}>
-      <div className={styles.intro}>
+    <section
+      id={category.id}
+      aria-labelledby={`${category.id}-title`}
+      className={`${styles.section} ${index % 2 ? styles.alt : ""}`}
+    >
+      <div className={styles.panel}>
         <span className={styles.icon}>
           <CourseIcon icon={category.icon} size={20} />
         </span>
@@ -38,7 +43,7 @@ export function CategorySection({ category }: { category: CourseCategory }) {
             )}
           </div>
         )}
-        <a href="#top" className={styles.backToTop}>
+        <a href="#top" className={styles.pill}>
           {coursesFilter.backToTop} <span aria-hidden="true">↑</span>
         </a>
       </div>
@@ -47,9 +52,9 @@ export function CategorySection({ category }: { category: CourseCategory }) {
         {diplomas.length > 0 && (
           <>
             <p className={styles.label}>Diplomas · Long term</p>
-            <div className={styles.diplomas}>
+            <div className={styles.grid}>
               {diplomas.map((course) => (
-                <DiplomaCard key={course.slug} course={course} />
+                <CourseCard key={course.slug} course={course} diploma />
               ))}
             </div>
           </>
@@ -58,9 +63,9 @@ export function CategorySection({ category }: { category: CourseCategory }) {
         {shortCourses.length > 0 && (
           <>
             <p className={styles.label}>1-month courses · Short term</p>
-            <div className={styles.rows}>
+            <div className={styles.grid}>
               {shortCourses.map((course) => (
-                <CourseRow key={course.slug} course={course} />
+                <CourseCard key={course.slug} course={course} diploma={false} />
               ))}
             </div>
           </>

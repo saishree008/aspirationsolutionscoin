@@ -49,6 +49,11 @@
   transition: height 0.25s ease;
 }
 
+/* More room above the menu at the top of the page (Saishree 2026-12-21). */
+.fixedBar:not(.scrolled) .bar {
+  padding-top: clamp(14px, 3vh, 32px);
+}
+
 /* Smaller version while scrolling. */
 .scrolled {
   background: #0f172a;
