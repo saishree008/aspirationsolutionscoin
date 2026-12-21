@@ -291,3 +291,37 @@ export function CalendarIcon({ size = 20, ...p }: IconProps) {
     </svg>
   );
 }
+
+export function ChipIcon({ size = 20, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 1.8)} {...p}>
+      <rect x="5" y="5" width="14" height="14" rx="3" />
+      <path d="M9 9h6v6H9zM9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3" />
+    </svg>
+  );
+}
+
+export function MegaphoneIcon({ size = 20, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 1.8)} {...p}>
+      <path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1zM15 9a3 3 0 0 1 0 6M18 6a7 7 0 0 1 0 12" />
+    </svg>
+  );
+}
+
+export function PenIcon({ size = 20, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 1.8)} {...p}>
+      <path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" />
+    </svg>
+  );
+}
+
+export function LedgerIcon({ size = 20, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 1.8)} {...p}>
+      <rect x="5" y="3" width="14" height="18" rx="2" />
+      <path d="M8 7h8M8 11h2M12 11h2M16 11v6M8 15h2M12 15h2" />
+    </svg>
+  );
+}
