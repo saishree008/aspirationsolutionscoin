@@ -1,80 +1,79 @@
-import { ArrowRightIcon, ChevronDownIcon } from "@/components/ui/icons";
-import type { CourseCategory } from "@/content/courses";
+import { ArrowRightIcon } from "@/components/ui/icons";
+import { coursesFilter, type CourseCategory } from "@/content/courses";
 import { CourseIcon } from "./CourseIcon";
 import { CourseRow } from "./CourseRow";
 import { DiplomaCard } from "./DiplomaCard";
 import styles from "./CategorySection.module.css";
 
-type Props = { category: CourseCategory; open: boolean; onToggle: () => void };
-
 /**
- * One area of learning as an expandable panel: its diplomas (cards) and
- * 1-month courses (rows), or an enquiry box when it has no courses yet,
- * plus a link back to the banner.
+ * One area of learning, split layout (design B): name, description and
+ * counts on the left (stays in view), diplomas first then 1-month courses
+ * on the right. Areas with no courses show an enquiry box.
  */
-export function CategorySection({ category, open, onToggle }: Props) {
+export function CategorySection({ category }: { category: CourseCategory }) {
   const { diplomas, shortCourses, empty } = category;
-  const count = diplomas.length + shortCourses.length;
-  const panelId = `${category.id}-panel`;
+  const none = diplomas.length + shortCourses.length === 0;
 
   return (
-    <section id={category.id} aria-label={category.name} className={`${styles.section} ${open ? styles.open : ""}`}>
-      <h2 className={styles.heading}>
-        <button
-          type="button"
-          className={styles.toggle}
-          aria-expanded={open}
-          aria-controls={panelId}
-          onClick={onToggle}
-        >
-          <span className={styles.titleIcon}>
-            <CourseIcon icon={category.icon} size={20} />
-          </span>
-          <span className={styles.title}>{category.name}</span>
-          <span className={styles.meta}>{count > 0 ? `${count} courses` : "Coming soon"}</span>
-          <span className={styles.chevron}>
-            <ChevronDownIcon size={16} />
-          </span>
-        </button>
-      </h2>
+    <section id={category.id} aria-labelledby={`${category.id}-title`} className={styles.section}>
+      <div className={styles.intro}>
+        <span className={styles.icon}>
+          <CourseIcon icon={category.icon} size={20} />
+        </span>
+        <h2 id={`${category.id}-title`} className={styles.title}>
+          {category.name}
+        </h2>
+        <p className={styles.description}>{category.description}</p>
+        {!none && (
+          <div className={styles.stats}>
+            {diplomas.length > 0 && (
+              <span>
+                <strong>{diplomas.length}</strong> Diplomas
+              </span>
+            )}
+            {shortCourses.length > 0 && (
+              <span>
+                <strong>{shortCourses.length}</strong> Short courses
+              </span>
+            )}
+          </div>
+        )}
+        <a href="#top" className={styles.backToTop}>
+          {coursesFilter.backToTop} <span aria-hidden="true">↑</span>
+        </a>
+      </div>
 
-      <div id={panelId} className={styles.panel} hidden={!open}>
-        <div className={styles.inner}>
-          {diplomas.length > 0 && (
-            <>
-              <p className={styles.label}>Diplomas · 3 to 6 months</p>
-              <div className={styles.cards}>
-                {diplomas.map((course) => (
-                  <DiplomaCard key={course.slug} course={course} />
-                ))}
-              </div>
-            </>
-          )}
-
-          {shortCourses.length > 0 && (
-            <>
-              <p className={styles.label}>1-month courses</p>
-              <div className={styles.rows}>
-                {shortCourses.map((course) => (
-                  <CourseRow key={course.slug} course={course} icon={category.icon} />
-                ))}
-              </div>
-            </>
-          )}
-
-          {empty && count === 0 && (
-            <div className={styles.empty}>
-              <p className={styles.emptyText}>{empty.text}</p>
-              <a href={empty.button.href} className={styles.emptyButton}>
-                {empty.button.label} <ArrowRightIcon size={14} />
-              </a>
+      <div className={styles.content}>
+        {diplomas.length > 0 && (
+          <>
+            <p className={styles.label}>Diplomas · Long term</p>
+            <div className={styles.diplomas}>
+              {diplomas.map((course) => (
+                <DiplomaCard key={course.slug} course={course} />
+              ))}
             </div>
-          )}
+          </>
+        )}
 
-          <a href="#top" className={styles.backToTop}>
-            Back to top <span aria-hidden="true">↑</span>
-          </a>
-        </div>
+        {shortCourses.length > 0 && (
+          <>
+            <p className={styles.label}>1-month courses · Short term</p>
+            <div className={styles.rows}>
+              {shortCourses.map((course) => (
+                <CourseRow key={course.slug} course={course} />
+              ))}
+            </div>
+          </>
+        )}
+
+        {none && empty && (
+          <div className={styles.empty}>
+            <p className={styles.emptyText}>{empty.text}</p>
+            <a href={empty.button.href} className={styles.emptyButton}>
+              {empty.button.label} <ArrowRightIcon size={14} />
+            </a>
+          </div>
+        )}
       </div>
     </section>
   );

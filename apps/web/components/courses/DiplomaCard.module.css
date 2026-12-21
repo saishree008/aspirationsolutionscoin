@@ -1,78 +1,101 @@
+/* Wide diploma card with a deep blue duration badge (design B). */
+
 .card {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 22px;
+  padding: 20px 24px;
+  border-left: 5px solid #1a2f6e;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 8px 22px rgba(16, 24, 40, 0.06);
+}
+
+.badge {
   display: flex;
   flex-direction: column;
-  padding: 22px 22px 20px;
-  background: #fff;
-  border: 1px solid #e6eaf0;
-  border-radius: 12px;
-  box-shadow: 0 1px 3px rgba(16, 24, 40, 0.04);
+  align-items: center;
+  padding: 14px 8px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #1a2f6e, #14245a);
+  color: #dbe6ff;
+  font-size: 12px;
 }
 
-.title {
-  margin: 0;
-  font-size: 16.5px;
-  font-weight: 600;
-  line-height: 1.35;
-  color: #111827;
-}
-
-.tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin: 10px 0 0;
+.badge strong {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 1;
+  color: #fff;
 }
 
 .tag {
-  padding: 3px 10px;
-  border-radius: 999px;
-  background: #eef2f7;
-  font-size: 12px;
-  font-weight: 500;
-  color: #374151;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #2563eb;
+}
+
+.title {
+  margin: 4px 0 6px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #0e1527;
 }
 
 .summary {
-  margin: 12px 0 0;
-  font-size: 14px;
-  line-height: 1.55;
+  margin: 0;
   color: #5b6478;
+  font-size: 14px;
+  line-height: 1.5;
 }
 
 .actions {
   display: flex;
   gap: 8px;
-  margin-top: auto;
-  padding-top: 18px;
 }
 
-.actions a {
+.primary,
+.secondary {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  min-height: 38px;
-  padding: 0 14px;
+  padding: 10px 16px;
   border-radius: 7px;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
   text-decoration: none;
-  box-sizing: border-box;
+  white-space: nowrap;
 }
 
 .primary {
   background: #2563eb;
   color: #fff;
 }
-
 .primary:hover {
   background: #1d4ed8;
 }
 
 .secondary {
   border: 1px solid #d5d9e0;
-  color: #111827;
+  background: #fff;
+  color: #0e1527;
+}
+.secondary:hover {
+  border-color: #2563eb;
+  color: #2563eb;
 }
 
-.secondary:hover {
-  border-color: #93b4f5;
+@media (max-width: 900px) {
+  .card {
+    grid-template-columns: 84px minmax(0, 1fr);
+    gap: 16px;
+    padding: 18px;
+  }
+  .actions {
+    grid-column: 1 / -1;
+  }
 }

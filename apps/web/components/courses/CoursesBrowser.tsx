@@ -2,101 +2,166 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { Container } from "@/components/layout/Container";
-import { ArrowRightIcon, ChatIcon, GridIcon } from "@/components/ui/icons";
-import { coursesFilter, helpBox, type CourseCategory } from "@/content/courses";
+import { ArrowRightIcon, ChatIcon, ChevronDownIcon } from "@/components/ui/icons";
+import {
+  coursesFilter,
+  helpBox,
+  type CourseCategory,
+  type DurationFilter,
+} from "@/content/courses";
 import { CategorySection } from "./CategorySection";
 import { CourseIcon } from "./CourseIcon";
 import styles from "./CoursesBrowser.module.css";
 
 const ALL = "all";
+const CORPORATE = "corporate-training";
+
+const size = (c: CourseCategory) => c.diplomas.length + c.shortCourses.length;
 
 /**
- * Filter bar under the banner, then the categories as expandable panels
- * (Saishree 2026-12-21). A banner tile link (#category-id) opens that
- * panel and scrolls to it. The first panel starts open.
+ * Filter bar (category + duration dropdowns) under the banner, then one
+ * section per category (Saishree 2026-12-21, design B). Choosing a
+ * category shows only that section. Areas without courses yet are grouped
+ * in a "Coming soon" row when all categories are shown.
  */
 export function CoursesBrowser({ categories }: { categories: CourseCategory[] }) {
-  const [selected, setSelected] = useState(ALL);
-  const [open, setOpen] = useState<Set<string>>(() => new Set([categories[0]?.id]));
+  const [category, setCategory] = useState(ALL);
+  const [duration, setDuration] = useState<DurationFilter>("all");
 
-  const size = (c: CourseCategory) => c.diplomas.length + c.shortCourses.length;
-  const total = categories.reduce((n, c) => n + size(c), 0);
-  const options = [
-    { id: ALL, name: coursesFilter.allLabel, count: total, icon: <GridIcon size={16} /> },
-    ...categories.map((c) => ({
-      id: c.id,
-      name: c.name,
-      count: size(c),
-      icon: <CourseIcon icon={c.icon} size={16} />,
-    })),
-  ];
-  const visible = selected === ALL ? categories : categories.filter((c) => c.id === selected);
-
-  const toggle = (id: string) =>
-    setOpen((prev) => {
-      const next = new Set(prev);
-      if (next.has(id)) next.delete(id);
-      else next.add(id);
-      return next;
-    });
-
-  // Open the panel named in the URL hash, then scroll to it once open.
-  const openFromHash = useCallback(() => {
+  // Banner tiles link to #category-id: show that category and scroll to it.
+  const fromHash = useCallback(() => {
     const id = window.location.hash.slice(1);
     if (!categories.some((c) => c.id === id)) return;
-    setSelected(ALL);
-    setOpen((prev) => new Set(prev).add(id));
+    setCategory(id);
     requestAnimationFrame(() =>
-      document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" }),
+      requestAnimationFrame(() =>
+        document.getElementById("course-list")?.scrollIntoView({ behavior: "smooth", block: "start" }),
+      ),
     );
   }, [categories]);
 
   useEffect(() => {
-    const first = window.setTimeout(openFromHash, 0); // page opened with a hash
-    window.addEventListener("hashchange", openFromHash);
+    const first = window.setTimeout(fromHash, 0); // page opened with a hash
+    window.addEventListener("hashchange", fromHash);
     return () => {
       window.clearTimeout(first);
-      window.removeEventListener("hashchange", openFromHash);
+      window.removeEventListener("hashchange", fromHash);
     };
-  }, [openFromHash]);
+  }, [fromHash]);
 
-  const choose = (id: string) => {
-    setSelected(id);
-    if (id !== ALL) setOpen((prev) => new Set(prev).add(id));
+  // Apply the duration filter to each category.
+  const filtered = categories.map((c) => ({
+    ...c,
+    diplomas: duration === "short" ? [] : c.diplomas,
+    shortCourses: duration === "long" ? [] : c.shortCourses,
+  }));
+  const showing = filtered.filter((c) => category === ALL || c.id === category);
+  const count = showing.reduce((n, c) => n + size(c), 0);
+
+  const withCourses = showing.filter((c) => size(c) > 0);
+  const single = category !== ALL ? showing[0] : undefined;
+  // A single empty category still gets its own section (with an enquiry box).
+  const sections = single && size(single) === 0 ? [single] : withCourses;
+  const comingSoon =
+    category === ALL && duration === "all"
+      ? categories.filter((c) => size(c) === 0 && c.id !== CORPORATE)
+      : [];
+  const corporate = categories.find((c) => c.id === CORPORATE);
+  const showCorporate = category === ALL && duration === "all" && corporate;
+
+  const filtersOn = category !== ALL || duration !== "all";
+  const clear = () => {
+    setCategory(ALL);
+    setDuration("all");
+    if (window.location.hash) history.replaceState(null, "", window.location.pathname);
   };
 
   return (
     <div className={styles.band}>
       <div className={styles.filterBar}>
-        <Container>
-          <ul className={styles.options} aria-label={coursesFilter.heading}>
-            {options.map((o) => (
-              <li key={o.id}>
-                <button
-                  type="button"
-                  className={`${styles.option} ${selected === o.id ? styles.active : ""}`}
-                  aria-pressed={selected === o.id}
-                  onClick={() => choose(o.id)}
-                >
-                  <span className={styles.optionIcon}>{o.icon}</span>
-                  {o.name}
-                  {o.count > 0 && <span className={styles.count}>{o.count}</span>}
-                </button>
-              </li>
-            ))}
-          </ul>
+        <Container className={styles.filterInner}>
+          <label className={styles.field}>
+            <span className={styles.fieldLabel}>{coursesFilter.category.label}</span>
+            <span className={styles.select}>
+              <select value={category} onChange={(e) => setCategory(e.target.value)}>
+                <option value={ALL}>{coursesFilter.category.all}</option>
+                {categories.map((c) => (
+                  <option key={c.id} value={c.id}>
+                    {c.name}
+                  </option>
+                ))}
+              </select>
+              <ChevronDownIcon size={14} />
+            </span>
+          </label>
+
+          <label className={styles.field}>
+            <span className={styles.fieldLabel}>{coursesFilter.duration.label}</span>
+            <span className={styles.select}>
+              <select value={duration} onChange={(e) => setDuration(e.target.value as DurationFilter)}>
+                {coursesFilter.duration.options.map((o) => (
+                  <option key={o.value} value={o.value}>
+                    {o.label}
+                  </option>
+                ))}
+              </select>
+              <ChevronDownIcon size={14} />
+            </span>
+          </label>
+
+          <p className={styles.count} aria-live="polite">
+            Showing <strong>{count} courses</strong>
+          </p>
+          {filtersOn && (
+            <button type="button" className={styles.clear} onClick={clear}>
+              {coursesFilter.clear}
+            </button>
+          )}
         </Container>
       </div>
 
       <Container className={styles.list}>
-        {visible.map((category) => (
-          <CategorySection
-            key={category.id}
-            category={category}
-            open={open.has(category.id)}
-            onToggle={() => toggle(category.id)}
-          />
+        <div id="course-list" className={styles.anchor} />
+        {sections.map((c) => (
+          <CategorySection key={c.id} category={c} />
         ))}
+
+        {comingSoon.length > 0 && (
+          <div className={styles.soon}>
+            <h2 className={styles.soonHeading}>{coursesFilter.comingSoon.heading}</h2>
+            <p className={styles.soonText}>{coursesFilter.comingSoon.text}</p>
+            <div className={styles.soonGrid}>
+              {comingSoon.map((c) => (
+                <div key={c.id} id={c.id} className={styles.soonCard}>
+                  <span className={styles.soonIcon}>
+                    <CourseIcon icon={c.icon} size={20} />
+                  </span>
+                  <span className={styles.soonPill}>{coursesFilter.comingSoon.pill}</span>
+                  <strong className={styles.soonTitle}>{c.name}</strong>
+                  <span className={styles.soonDesc}>{c.description}</span>
+                  <a href={coursesFilter.comingSoon.link.href} className={styles.soonLink}>
+                    {coursesFilter.comingSoon.link.label} <ArrowRightIcon size={14} />
+                  </a>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {showCorporate && corporate.empty && (
+          <div id={corporate.id} className={styles.corporate}>
+            <span className={styles.corporateIcon}>
+              <CourseIcon icon={corporate.icon} size={20} />
+            </span>
+            <span className={styles.corporateBody}>
+              <strong>{corporate.name}</strong>
+              <span>{corporate.description}</span>
+            </span>
+            <a href={corporate.empty.button.href} className={styles.corporateButton}>
+              {corporate.empty.button.label} <ArrowRightIcon size={14} />
+            </a>
+          </div>
+        )}
 
         <div className={styles.help}>
           <span className={styles.helpIcon}>

@@ -23,6 +23,8 @@ export type CourseCategory = {
   id: string;
   /** Name used in the category filter and as the section title. */
   name: string;
+  /** One line under the section title. */
+  description: string;
   icon: AreaIcon;
   /** Diplomas (3 to 6 months), shown as cards. */
   diplomas: Course[];
@@ -64,9 +66,27 @@ export const coursesHero = {
   },
 };
 
+export type DurationFilter = "all" | "long" | "short";
+
 export const coursesFilter = {
-  heading: "FILTER BY CATEGORY",
-  allLabel: "All programs",
+  heading: "Filter courses",
+  category: { label: "Category", all: "All categories" },
+  duration: {
+    label: "Duration",
+    options: [
+      { value: "all", label: "All durations" },
+      { value: "long", label: "Long term (3 to 6 months)" },
+      { value: "short", label: "Short term (1 month)" },
+    ] as { value: DurationFilter; label: string }[],
+  },
+  clear: "Clear filters",
+  comingSoon: {
+    heading: "Coming soon",
+    text: "New areas we\u2019re adding. Enquire and we\u2019ll tell you when a batch opens.",
+    pill: "COMING SOON",
+    link: { label: "Enquire", href: "#contact" },
+  },
+  backToTop: "Back to top",
 };
 
 // Same text as the homepage "Not sure?" box (content/home.ts).
@@ -89,6 +109,7 @@ export const courseCategories: CourseCategory[] = [
   {
     id: "accounting-and-taxation",
     name: "Accounting & taxation",
+    description: "Tally Prime, GST, income tax and TDS, the way offices use them.",
     icon: "accounting",
     // Business Accounting & Taxation is listed three times on the live site
     // (3, 6 and 1 month). Saishree chose to keep all three (19 Dec 2026).
@@ -157,6 +178,7 @@ export const courseCategories: CourseCategory[] = [
   {
     id: "computer-essentials",
     name: "Computer essentials",
+    description: "Windows, MS Office and the internet, from the ground up.",
     icon: "computer",
     diplomas: [
       {
@@ -238,6 +260,7 @@ export const courseCategories: CourseCategory[] = [
   {
     id: "software-development",
     name: "Software development",
+    description: "Write code and build the websites and apps businesses run on.",
     icon: "code",
     diplomas: [],
     shortCourses: [],
@@ -249,6 +272,7 @@ export const courseCategories: CourseCategory[] = [
   {
     id: "artificial-intelligence",
     name: "Artificial intelligence",
+    description: "Put AI tools to work and stay ahead as jobs change.",
     icon: "ai",
     diplomas: [],
     shortCourses: [],
@@ -260,6 +284,7 @@ export const courseCategories: CourseCategory[] = [
   {
     id: "digital-marketing",
     name: "Digital marketing",
+    description: "Grow a brand online with social media, content and ads.",
     icon: "marketing",
     diplomas: [],
     shortCourses: [],
@@ -271,6 +296,7 @@ export const courseCategories: CourseCategory[] = [
   {
     id: "stenography",
     name: "Stenography",
+    description: "Shorthand and high-speed typing for secretarial roles.",
     icon: "steno",
     diplomas: [],
     shortCourses: [],
@@ -282,6 +308,7 @@ export const courseCategories: CourseCategory[] = [
   {
     id: "corporate-training",
     name: "Corporate training",
+    description: "Any of these skills, taught to your team and planned around your work.",
     icon: "corporate",
     diplomas: [],
     shortCourses: [],
