@@ -1,210 +1,145 @@
+/* Courses list: filter bar under the banner (sticks below the fixed
+   header), then expandable category panels (Saishree 2026-12-21). */
+
 .band {
   background: #dfe8f7;
   color: #111827;
 }
 
-.layout {
-  display: grid;
-  grid-template-columns: 280px minmax(0, 1fr);
-  gap: clamp(28px, 3vw, 48px);
-  align-items: start;
-  padding-top: clamp(48px, 8vh, 80px);
-  padding-bottom: clamp(72px, 11vh, 120px);
-}
-
-.aside {
+.filterBar {
   position: sticky;
-  top: calc(var(--header-compact) + 24px); /* below the fixed header */
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
-.filter {
-  padding: 18px 14px 14px;
-  background: #fff;
-  border: 1px solid #e6eaf0;
-  border-radius: 12px;
-}
-
-.filterHeading {
-  margin: 0 8px 10px;
-  font-size: 11.5px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  color: #8a96ab;
+  top: var(--header-compact);
+  z-index: 5;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #e6eaf0;
 }
 
 .options {
-  margin: 0;
-  padding: 0;
-  list-style: none;
   display: flex;
-  flex-direction: column;
-  gap: 2px;
+  gap: 6px;
+  margin: 0;
+  padding: 12px 0;
+  list-style: none;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.options::-webkit-scrollbar {
+  display: none;
 }
 
 .option {
-  width: 100%;
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 10px;
-  min-height: 42px;
-  padding: 0 10px;
-  border: 0;
-  border-radius: 8px;
-  background: none;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 11px;
+  border: 1px solid #e6eaf0;
+  border-radius: 99px;
+  background: #fff;
   font: inherit;
-  font-size: 14px;
+  font-size: 13.5px;
   font-weight: 500;
   color: #374151;
-  text-align: left;
+  white-space: nowrap;
   cursor: pointer;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
 }
 
 .option:hover {
-  background: #f6f8fb;
+  border-color: #c7d6f2;
 }
 
 .option.active {
-  background: #e8f0fc;
-  color: #1d4ed8;
+  border-color: #2563eb;
+  background: #2563eb;
+  color: #fff;
 }
 
 .optionIcon {
-  display: flex;
-  flex: none;
-  color: #8a96ab;
+  display: none; /* names only, so all filters fit on one line */
 }
-
 .active .optionIcon {
-  color: #2563eb;
-}
-
-.optionName {
-  flex: 1;
+  color: #fff;
 }
 
 .count {
-  flex: none;
-  min-width: 26px;
-  padding: 2px 8px;
-  box-sizing: border-box;
-  border-radius: 999px;
-  background: #eef2f7;
+  min-width: 22px;
+  padding: 1px 7px;
+  border-radius: 99px;
+  background: #eef3fc;
   font-size: 12px;
   font-weight: 600;
   text-align: center;
-  color: #5b6478;
+  color: #2563eb;
 }
-
 .active .count {
-  background: #fff;
-  color: #2563eb;
-}
-
-.help {
-  padding: 20px;
-  background: #fff;
-  border: 1px solid #e6eaf0;
-  border-radius: 12px;
-}
-
-.helpIcon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-  border-radius: 9px;
-  background: #e8f0fc;
-  color: #2563eb;
-}
-
-.helpTitle {
-  margin: 12px 0 0;
-  font-size: 15px;
-  font-weight: 600;
-  color: #111827;
-}
-
-.helpText {
-  margin: 6px 0 0;
-  font-size: 13.5px;
-  line-height: 1.55;
-  color: #5b6478;
-}
-
-.helpButton {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  min-height: 42px;
-  margin-top: 14px;
-  border-radius: 7px;
-  background: #2563eb;
+  background: rgba(255, 255, 255, 0.2);
   color: #fff;
-  font-size: 13.5px;
-  font-weight: 600;
-  text-decoration: none;
-}
-
-.helpButton:hover {
-  background: #1d4ed8;
 }
 
 .list {
   display: flex;
   flex-direction: column;
-  gap: clamp(40px, 6vh, 56px);
+  gap: 14px;
+  padding-top: clamp(32px, 5vh, 56px);
+  padding-bottom: clamp(72px, 11vh, 120px);
 }
 
-/* Tablet and phone: the filter becomes a swipeable chip row above the
-   list, and the help box moves below it. */
-@media (max-width: 960px) {
-  .layout {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .aside {
-    position: static;
-    display: contents;
-  }
-  .filter {
-    order: -1;
-    padding: 0;
-    background: none;
-    border: 0;
-  }
-  .filterHeading {
-    margin: 0 0 10px;
-  }
-  .options {
-    flex-direction: row;
-    gap: 8px;
-    overflow-x: auto;
-    margin: 0 calc(-1 * var(--page-gutter));
-    padding: 0 var(--page-gutter) 4px;
-    scrollbar-width: none;
-  }
-  .options::-webkit-scrollbar {
-    display: none;
-  }
-  .option {
-    width: auto;
-    white-space: nowrap;
-    border: 1px solid #e6eaf0;
-    background: #fff;
-    border-radius: 999px;
-    padding: 0 8px 0 14px;
-  }
-  .option.active {
-    border-color: #93b4f5;
-  }
-  .optionIcon {
-    display: none;
-  }
-  .help {
-    order: 1;
-  }
+/* "Not sure which course?" box after the panels */
+.help {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 20px;
+  margin-top: 18px;
+  padding: 22px 24px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #1a2f6e, #14245a);
+  color: #fff;
+}
+
+.helpIcon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffd27a;
+}
+
+.helpBody {
+  flex: 1 1 280px;
+}
+
+.helpTitle {
+  display: block;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.helpText {
+  display: block;
+  margin-top: 4px;
+  font-size: 14.5px;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.helpButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 7px;
+  background: #fff;
+  color: #1a2f6e;
+  font-size: 14.5px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.helpButton:hover {
+  background: #e8f0fc;
 }

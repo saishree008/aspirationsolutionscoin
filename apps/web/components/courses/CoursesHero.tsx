@@ -18,7 +18,7 @@ export function CoursesHero({ courseCount }: { courseCount: number }) {
   ];
 
   return (
-    <section className={styles.hero}>
+    <section id="top" className={styles.hero}>
       <SiteHeader />
       <Container className={styles.body}>
         <div className={styles.intro}>
