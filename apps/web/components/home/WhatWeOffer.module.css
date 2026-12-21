@@ -97,10 +97,11 @@
   color: #344054;
 }
 
+/* Right-aligned under the cards (Saishree 2026-12-21). */
 .actions {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
+  justify-content: flex-end;
   gap: 14px;
   margin-top: clamp(36px, 5vh, 52px);
 }
