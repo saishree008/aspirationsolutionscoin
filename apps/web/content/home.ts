@@ -69,25 +69,6 @@ export const popularCourses = {
   ] satisfies CourseCard[],
 };
 
-export const shortCourses = {
-  // Saishree 2026-12-21: heading + subline speak to visitors' worries.
-  heading: { before: "Falling behind at work? ", accent: "Catch up in a month." },
-  text: "Short, practical courses in Tally, GST, tax and Excel that fit around your job or studies.",
-  allLink: { label: "Explore all", href: "#" },
-  courses: [
-    { title: "Tally Prime", meta: "Finance · 1 month", href: "#" },
-    { title: "GST Filing", meta: "Finance · 1 month", href: "#" },
-    { title: "Income Tax", meta: "Finance · 1 month", href: "#" },
-    { title: "TDS", meta: "Finance · 1 month", href: "#" },
-    { title: "Advance Excel", meta: "Computer · 1 month", href: "#" },
-    { title: "MS Excel", meta: "Computer · 1 month", href: "#" },
-    { title: "MS Word", meta: "Computer · 1 month", href: "#" },
-    { title: "MS PowerPoint", meta: "Computer · 1 month", href: "#" },
-    { title: "MS Access", meta: "Computer · 1 month", href: "#" },
-    { title: "Computer Basics", meta: "Computer · 1 month", href: "#" },
-  ],
-};
-
 export type WhyIcon = "practical" | "mentor" | "placement" | "schedule";
 
 // "100% Practical" and "Industry-Certified Mentors" are not confirmed yet:
@@ -258,7 +239,7 @@ export const offerSection = {
       icon: "module" as OfferIcon,
       title: "Specialised skill modules",
       text: "One missing skill on your CV can cost you the offer. Close the gap in a month with Tally, GST, income tax, TDS or Excel.",
-      link: { label: "View skill modules", href: "#short-courses" },
+      link: { label: "View skill modules", href: "/courses#course-list" },
     },
     {
       icon: "corporate" as OfferIcon,
