@@ -48,7 +48,6 @@ export const popularCourses = {
   syllabusLabel: "Syllabus",
   prevLabel: "Previous diplomas",
   nextLabel: "More diplomas",
-  allCourses: { label: "See all courses", href: "/courses" },
   courses: [
     {
       title: "Diploma in Business Accounting & Taxation",
@@ -57,6 +56,16 @@ export const popularCourses = {
       icon: "accounting",
       focus: "Tally Prime, GST, Income Tax & TDS",
       image: { src: "/images/courses/business-accounting-taxation.jpg", width: 858, height: 696 },
+      courseHref: "/courses#accounting-and-taxation",
+      syllabusUrl: `${SYLLABUS_BASE}/diploma-in-bussiness-accounting-and-taxation-AE0v79gg7QSR5DKq.pdf`,
+    },
+    {
+      title: "Diploma in Business Accounting & Taxation",
+      duration: "3 months",
+      category: "Accounting & taxation",
+      icon: "accounting",
+      focus: "Tally & GST, payroll & MS Excel",
+      image: { src: "/images/about/lab-session.jpg", width: 1152, height: 648 },
       courseHref: "/courses#accounting-and-taxation",
       syllabusUrl: `${SYLLABUS_BASE}/diploma-in-bussiness-accounting-and-taxation-AE0v79gg7QSR5DKq.pdf`,
     },

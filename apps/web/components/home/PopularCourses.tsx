@@ -17,11 +17,11 @@ import styles from "./PopularCourses.module.css";
 /**
  * "Our diplomas": a row of diploma cards (photo with a round category
  * badge, category, title, topic pill, type + duration, View course and
- * Syllabus buttons). Where the cards don't all fit, the row scrolls
- * sideways and arrow buttons appear.
+ * Syllabus buttons) that scrolls sideways, with arrow buttons
+ * (Saishree 2026-12-21: scrollable panel, no "See all courses" link).
  */
 export function PopularCourses() {
-  const { heading, text, allCourses, courses } = popularCourses;
+  const { heading, text, courses } = popularCourses;
   const rowRef = useRef<HTMLUListElement>(null);
   const [canPrev, setCanPrev] = useState(false);
   const [canNext, setCanNext] = useState(false);
@@ -46,12 +46,18 @@ export function PopularCourses() {
     };
   }, [update]);
 
+  // Move one card left or right, lining the next card up with the edge.
   const scrollBy = (dir: 1 | -1) => {
     const row = rowRef.current;
     if (!row) return;
-    const card = row.querySelector("li");
-    const step = card ? card.getBoundingClientRect().width + 24 : row.clientWidth;
-    row.scrollBy({ left: dir * step, behavior: "smooth" });
+    const pad = parseFloat(getComputedStyle(row).paddingLeft) || 0;
+    const starts = Array.from(row.children, (c) => (c as HTMLElement).offsetLeft - pad);
+    const now = row.scrollLeft;
+    const target =
+      dir === 1
+        ? starts.find((x) => x > now + 4)
+        : [...starts].reverse().find((x) => x < now - 4);
+    row.scrollTo({ left: target ?? (dir === 1 ? row.scrollWidth : 0), behavior: "smooth" });
   };
 
   return (
@@ -136,11 +142,6 @@ export function PopularCourses() {
           )}
         </div>
 
-        <p className={styles.all}>
-          <a href={allCourses.href}>
-            {allCourses.label} <ArrowRightIcon size={15} />
-          </a>
-        </p>
       </Container>
     </section>
   );
