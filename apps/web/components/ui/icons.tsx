@@ -325,3 +325,22 @@ export function LedgerIcon({ size = 20, ...p }: IconProps) {
     </svg>
   );
 }
+
+export function DownloadIcon({ size = 16, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 2.2)} {...p}>
+      <path d="M12 4v11M7 10l5 5 5-5M5 20h14" />
+    </svg>
+  );
+}
+
+export function CertificateIcon({ size = 20, ...p }: IconProps) {
+  return (
+    <svg {...line(size, 1.7)} {...p}>
+      <path d="M14 18H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v6" />
+      <path d="M7 9h10M7 13h4" />
+      <circle cx="18" cy="15" r="2.6" />
+      <path d="m16.6 17.2-.8 3.8 2.2-1.2 2.2 1.2-.8-3.8" />
+    </svg>
+  );
+}

@@ -1,6 +1,5 @@
-/* "Our diplomas": light blue band, deep blue featured diploma card +
-   white list. Hovering a row highlights it and swaps the featured card
-   (Saishree 2026-12-21, design 2, light blue background). */
+/* "Our diplomas": light blue band with a row of white diploma cards.
+   Layout from Saishree's reference picture (2026-12-21), our colours. */
 
 .section {
   position: relative;
@@ -44,210 +43,187 @@
   line-height: 1.6;
 }
 
-.grid {
-  display: grid;
-  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-  gap: 20px;
-}
-
-/* Featured card: all diplomas stacked, the active one fades in. */
-.featured {
+.carousel {
   position: relative;
-  min-height: 420px;
-  border-radius: 16px;
-  overflow: hidden;
-  background: #1a2f6e;
-  color: #fff;
-  box-shadow: 0 20px 50px rgba(10, 20, 60, 0.22);
 }
 
-.slide {
-  position: absolute;
-  inset: 0;
+.row {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  background: #1a2f6e;
-  opacity: 0;
-  transform: scale(0.985);
-  pointer-events: none;
-  transition: opacity 0.45s ease, transform 0.45s ease;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 3 * 24px) / 4);
+  gap: 24px;
+  /* Extra padding so card shadows aren't cut off by the scroll box. */
+  margin: -12px -12px -28px;
+  padding: 12px 12px 36px;
+  scroll-padding: 0 12px;
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.row::-webkit-scrollbar {
+  display: none;
 }
 
-.slide.on {
-  opacity: 1;
-  transform: none;
-  pointer-events: auto;
+.card {
+  display: flex;
+  flex-direction: column;
+  scroll-snap-align: start;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(14, 21, 39, 0.05), 0 10px 30px rgba(26, 47, 110, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 2px 4px rgba(14, 21, 39, 0.06), 0 18px 40px rgba(26, 47, 110, 0.14);
 }
 
 .photo {
-  overflow: hidden;
+  position: relative;
+  aspect-ratio: 16 / 8.5;
 }
-
 .photo img {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transform: scale(1.06);
-  transition: transform 1.2s ease;
 }
 
-.slide.on .photo img {
-  transform: scale(1);
+/* Round badge on the photo's bottom right edge (like the reference's
+   partner logo), holding the category icon. */
+.badge {
+  position: absolute;
+  right: 22px;
+  bottom: -30px;
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: #fff;
+  color: #1a2f6e;
+  box-shadow: 0 6px 16px rgba(26, 47, 110, 0.14);
 }
 
 .body {
   display: flex;
+  flex: 1;
   flex-direction: column;
-  padding: clamp(26px, 2.6vw, 40px);
+  padding: 26px 24px 24px;
 }
 
-.tag {
-  align-self: flex-start;
-  padding: 6px 10px;
-  border-radius: 99px;
-  background: rgba(255, 255, 255, 0.14);
-  color: #dbe6ff;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
+.category {
+  margin: 0 0 8px;
+  padding-right: 80px;
+  color: #5a6478;
+  font-size: 15px;
 }
 
 .title {
-  margin: 20px 0 0;
-  font-family: var(--font-serif);
-  font-weight: 500;
-  font-size: clamp(26px, 2.2vw, 34px);
-  line-height: 1.1;
+  margin: 0 0 16px;
+  color: #0e1527;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.4;
   letter-spacing: -0.01em;
 }
 
-.summary {
-  margin: 14px 0 0;
-  color: rgba(255, 255, 255, 0.75);
-  font-size: 15.5px;
-  line-height: 1.6;
+.pill {
+  align-self: flex-start;
+  margin-bottom: 20px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #e3ebf8;
+  color: #1a2f6e;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.4;
 }
 
-.foot {
+.meta {
+  display: grid;
+  gap: 10px;
+  margin: auto 0 22px;
+  padding: 0;
+  list-style: none;
+  color: #263049;
+  font-size: 15.5px;
+}
+.meta li {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  margin-top: auto;
-  padding-top: 28px;
+  gap: 10px;
+}
+.meta svg {
+  flex: none;
+  color: #5a6478;
 }
 
-.duration {
-  font-size: 14.5px;
-  font-weight: 600;
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
 }
 
-.button {
+.view,
+.syllabus {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  padding: 14px 22px;
-  border-radius: 7px;
-  background: #fff;
-  color: #1a2f6e;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 0 14px;
+  border-radius: 999px;
   font-size: 15px;
   font-weight: 600;
   text-decoration: none;
-  transition: background 0.2s;
-}
-.button:hover {
-  background: #e8f0fc;
+  white-space: nowrap;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
 
-/* List of diplomas */
-.list {
-  display: grid;
-  gap: 12px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.row {
-  position: relative;
-  display: grid;
-  grid-template-columns: 84px 1fr 36px;
-  align-items: center;
-  gap: 18px;
-  height: 100%;
-  padding: 12px;
-  border: 1px solid rgba(26, 47, 110, 0.08);
-  border-radius: 12px;
-  background: #fff;
+.view {
+  border: 1px solid #c3cee3;
   color: #0e1527;
-  text-decoration: none;
-  transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease, color 0.3s ease;
+}
+.view:hover {
+  border-color: #1a2f6e;
+  color: #1a2f6e;
 }
 
-.row::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 14px;
-  bottom: 14px;
-  width: 3px;
-  border-radius: 3px;
+.syllabus {
+  border: 1px solid #2563eb;
   background: #2563eb;
-  transform: scaleY(0);
-  transition: transform 0.3s ease;
+  color: #fff;
+}
+.syllabus:hover {
+  border-color: #1d4fd0;
+  background: #1d4fd0;
 }
 
-.thumb {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 1;
-  object-fit: cover;
-  border-radius: 8px;
-  filter: saturate(0.85);
-  transition: filter 0.3s;
-}
-
-.rowTitle {
-  display: block;
-  font-size: 16.5px;
-  font-weight: 600;
-  line-height: 1.3;
-}
-
-.rowMeta {
-  display: block;
-  margin-top: 6px;
-  color: #5b6478;
-  font-size: 14px;
-  transition: color 0.3s;
-}
-
-.rowArrow {
+.arrow {
+  position: absolute;
+  top: 40%;
   display: grid;
   place-items: center;
-  transition: transform 0.3s ease;
-}
-
-.row.current {
+  width: 52px;
+  height: 52px;
+  border: 0;
+  border-radius: 50%;
   background: #fff;
-  color: #0e1527;
-  transform: translateX(-8px);
-  box-shadow: 0 14px 34px rgba(10, 20, 60, 0.25);
+  color: #1a2f6e;
+  box-shadow: 0 6px 18px rgba(26, 47, 110, 0.18);
+  cursor: pointer;
 }
-.row.current::before {
-  transform: scaleY(1);
+.next {
+  right: -18px;
 }
-.row.current .thumb {
-  filter: none;
+.prev {
+  left: -18px;
 }
-.row.current .rowMeta,
-.row.current .rowArrow {
-  color: #2563eb;
-}
-.row.current .rowArrow {
-  transform: translateX(4px);
+.prev svg {
+  transform: rotate(180deg);
 }
 
 .all {
@@ -267,30 +243,37 @@
   text-decoration: none;
 }
 
-@media (max-width: 900px) {
-  .grid {
-    grid-template-columns: 1fr;
-  }
-  .featured {
-    min-height: 500px;
-  }
-  .slide {
-    grid-template-columns: 1fr;
-    grid-template-rows: 220px 1fr;
-  }
+@media (max-width: 1240px) {
   .row {
-    grid-template-columns: 64px 1fr 28px;
+    grid-auto-columns: calc((100% - 2 * 24px) / 2.6);
   }
-  .row.current {
-    transform: none;
+}
+
+@media (max-width: 820px) {
+  .row {
+    grid-auto-columns: calc((100% - 24px) / 1.6);
+  }
+}
+
+@media (max-width: 560px) {
+  .row {
+    grid-auto-columns: 84%;
+    gap: 16px;
+  }
+  .arrow {
+    display: none;
+  }
+  .view,
+  .syllabus {
+    padding: 0 10px;
+    font-size: 14.5px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .slide,
-  .photo img,
-  .row,
-  .row::before {
+  .card,
+  .view,
+  .syllabus {
     transition: none;
   }
 }
