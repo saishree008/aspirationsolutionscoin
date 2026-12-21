@@ -26,8 +26,8 @@ export const footerNav = {
   // content/courses.ts so the two always match.
   company: [
     { label: "About", href: "/about" },
-    { label: "Corporate Training", href: "#" },
-    { label: "Services", href: "#" },
+    { label: "Corporate Training", href: "/services#corporate-training" },
+    { label: "Services", href: "/services" },
     { label: "Contact", href: "#contact" },
   ],
   legal: [
@@ -43,7 +43,7 @@ export type NavItem = { label: string; href: string };
 // Links to pages that don't exist yet stay as placeholders for now.
 export const mainNav: NavItem[] = [
   { label: "Courses", href: "/courses" },
-  { label: "Services", href: "/#offer" },
+  { label: "Services", href: "/services" },
   { label: "About Us", href: "/about" },
 ];
 
