@@ -69,6 +69,14 @@ export function CoursesBrowser({ categories }: { categories: CourseCategory[] })
   const corporate = categories.find((c) => c.id === CORPORATE);
   const showCorporate = category === ALL && duration === "all" && corporate;
 
+  // Category panel button: show that category with all its courses.
+  const showCategory = (id: string) => {
+    setCategory(id);
+    requestAnimationFrame(() =>
+      document.getElementById("course-list")?.scrollIntoView({ behavior: "smooth", block: "start" }),
+    );
+  };
+
   const filtersOn = category !== ALL || duration !== "all";
   const clear = () => {
     setCategory(ALL);
@@ -122,8 +130,18 @@ export function CoursesBrowser({ categories }: { categories: CourseCategory[] })
 
       <Container className={styles.list}>
         <div id="course-list" className={styles.anchor} />
-        {sections.map((c) => (
-          <CategorySection key={c.id} category={c} />
+        {sections.map((c, i) => (
+          <CategorySection
+            key={c.id}
+            category={c}
+            index={i}
+            single={category !== ALL}
+            onSeeAll={showCategory}
+            onShowAll={() => {
+              clear();
+              showCategory(ALL);
+            }}
+          />
         ))}
 
         {comingSoon.length > 0 && (

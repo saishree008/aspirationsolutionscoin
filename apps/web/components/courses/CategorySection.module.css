@@ -1,112 +1,105 @@
-/* One category, split layout (Saishree 2026-12-21, design B). */
+/* One category row (Saishree's Canva design, 2026-12-21): coloured panel
+   left, 2-column course cards right. Rows alternate white / light grey
+   across the full width. */
 
 .section {
   display: grid;
-  grid-template-columns: 300px minmax(0, 1fr);
-  gap: clamp(28px, 4vw, 64px);
-  padding: 48px 0;
-  border-bottom: 1px solid rgba(14, 21, 39, 0.1);
-  scroll-margin-top: calc(var(--header-compact) + 96px); /* header + filter bar */
-}
-
-.intro {
-  position: sticky;
-  top: calc(var(--header-compact) + 120px);
-  align-self: start;
-}
-
-.icon {
-  display: grid;
-  place-items: center;
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
+  grid-template-columns: minmax(280px, 0.8fr) minmax(0, 2fr);
+  gap: clamp(20px, 2.2vw, 32px);
+  padding: clamp(40px, 6vh, 64px) 0;
   background: #fff;
-  color: #0891b2;
+  /* full-width background behind the contained row */
+  box-shadow: 0 0 0 100vmax #fff;
+  clip-path: inset(0 -100vmax);
+  scroll-margin-top: calc(var(--header-compact) + 80px); /* header + filter bar */
+}
+
+.alt {
+  background: #f4f6f9;
+  box-shadow: 0 0 0 100vmax #f4f6f9;
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(32px, 3vw, 44px) clamp(26px, 2.4vw, 36px);
+  border-radius: 18px;
+  background: linear-gradient(160deg, #0f172a, #080d1a);
+  color: #fff;
+}
+.alt .panel {
+  background: linear-gradient(160deg, #0e7490, #0b5e74);
+}
+
+.eyebrow {
+  margin: 0 0 14px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #cdeef6;
 }
 
 .title {
-  margin: 16px 0 8px;
+  margin: 0 0 14px;
   font-family: var(--font-serif);
   font-weight: 500;
-  font-size: clamp(29.5px, 2.2vw + 1.5px, 35.5px);
-  line-height: 1.12;
+  font-size: clamp(34px, 2.8vw, 46px);
+  line-height: 1.08;
   letter-spacing: -0.01em;
-  color: #0e1527;
 }
 
 .description {
   margin: 0;
-  color: #5b6478;
   font-size: 17px;
-  line-height: 1.55;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.82);
 }
 
 .stats {
-  display: flex;
-  gap: 10px;
-  margin-top: 18px;
+  margin: 18px 0 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #67e8f9;
+}
+.alt .stats {
+  color: #cffafe;
 }
 
-.stats span {
-  padding: 10px 14px;
-  border-radius: 10px;
-  background: #fff;
-  font-size: 14.5px;
-  color: #5b6478;
-}
-
-.stats strong {
-  display: block;
-  font-family: var(--font-serif);
-  font-weight: 500;
-  font-size: 23.5px;
-  color: #0e1527;
-}
-
-.backToTop {
+.pill {
   display: inline-flex;
-  gap: 6px;
-  margin-top: 20px;
-  font-size: 15.5px;
-  font-weight: 600;
-  color: #0891b2;
-  text-decoration: none;
+  align-items: center;
+  gap: 8px;
+  margin-top: 28px;
+  padding: 12px 22px;
+  border: 0;
+  border-radius: 999px;
+  background: #67e8f9;
+  color: #0e1527;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
 }
-.backToTop:hover {
-  text-decoration: underline;
+.pill:hover {
+  background: #a5f3fc;
 }
-
-.label {
-  margin: 28px 0 14px;
-  font-size: 13.5px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: #5b6478;
-}
-.content > .label:first-child {
-  margin-top: 0;
-}
-
-.diplomas {
+.grid {
   display: grid;
-  gap: 12px;
-}
-
-.rows {
-  overflow: hidden;
-  border-radius: 14px;
-  background: #fff;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(14px, 1.4vw, 20px);
 }
 
 .empty {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 14px 24px;
-  padding: 24px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 18px;
+  padding: 32px;
+  border: 1px solid #e2e8f0;
   border-radius: 14px;
   background: #fff;
 }
@@ -139,10 +132,11 @@
 @media (max-width: 900px) {
   .section {
     grid-template-columns: 1fr;
-    gap: 24px;
-    padding: 36px 0;
   }
-  .intro {
-    position: static;
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
   }
 }
