@@ -44,7 +44,7 @@ const icons: Record<OfferIcon, React.ReactNode> = {
 
 /**
  * "Our programs", as in Saishree's picture (2026-12-21): eyebrow,
- * heading and lead on the left, three white cards, advisor link below.
+ * heading and lead on the left, three white cards, two shared buttons below.
  */
 export function WhatWeOffer() {
   return (
@@ -66,12 +66,18 @@ export function WhatWeOffer() {
               <p className={styles.audience}>{item.audience}</p>
               <h3 className={styles.title}>{item.title}</h3>
               <p className={styles.text}>{item.text}</p>
-              <a href={item.link.href} className={styles.link}>
-                {item.link.label} <span aria-hidden="true">&rarr;</span>
-              </a>
             </li>
           ))}
         </ul>
+
+        <div className={styles.actions}>
+          <a href={offerSection.actions.primary.href} className={styles.primary}>
+            {offerSection.actions.primary.label} <span aria-hidden="true">&rarr;</span>
+          </a>
+          <a href={offerSection.actions.secondary.href} className={styles.secondary}>
+            {offerSection.actions.secondary.label} <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
       </Container>
     </section>
   );
