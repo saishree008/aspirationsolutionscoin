@@ -1,217 +1,120 @@
-/* "Why choose Aspiration Solutions", laid out from Saishree's picture
-   (2026-12-20): cards left, heading right, rings in the background. */
+/* "Why choose Aspiration Solutions": minimal, on the deep blue band
+   (Saishree 2026-12-21). Colours follow the site's dark-band rule. */
 
 .section {
-  position: relative;
-  overflow: hidden;
-  background: linear-gradient(135deg, #eef3fc 0%, #dfe8f7 100%);
-  color: #0e1527;
-}
-
-.ring {
-  position: absolute;
-  border-radius: 50%;
-  border: 1.5px solid rgba(37, 99, 235, 0.14);
-  pointer-events: none;
-}
-.ring1 {
-  width: 420px;
-  height: 420px;
-  right: -60px;
-  top: -120px;
-}
-.ring2 {
-  width: 620px;
-  height: 620px;
-  right: -160px;
-  top: -220px;
-}
-.ring3 {
-  width: 820px;
-  height: 820px;
-  right: -260px;
-  top: -320px;
+  background: linear-gradient(135deg, #1a2f6e 0%, #14245a 100%);
+  color: #fff;
 }
 
 .inner {
-  position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
-  align-items: center;
-  gap: clamp(40px, 6vw, 96px);
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: start;
+  gap: clamp(40px, 7vw, 120px);
   padding-top: clamp(96px, 15vh, 176px);
   padding-bottom: clamp(96px, 15vh, 176px);
 }
 
-.cards {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(16px, 1.6vw, 24px);
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.card {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  padding: clamp(20px, 1.8vw, 28px);
-  border: 1.5px solid #dbe3f0;
-  border-radius: 16px;
-  background: #fff;
-  box-shadow: 0 10px 28px rgba(14, 21, 39, 0.07);
-  transition: border-color 0.2s, box-shadow 0.2s;
-}
-
-/* The first two cards are outlined in blue, as in the picture; hover
-   outlines any card. */
-.card.on,
-.card:hover {
-  border-color: #2563eb;
-  box-shadow: 0 12px 32px rgba(37, 99, 235, 0.14);
-}
-
-.tag {
-  padding: 5px 12px;
-  border-radius: 999px;
-  background: #e8f0fc;
-  border: 1px solid #d3e0fa;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  color: #1f4fd1;
-}
-
-.icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 60px;
-  height: 60px;
-  margin-top: 18px;
-  border-radius: 50%;
-  background: #2563eb;
-  color: #fff;
-  box-shadow: 0 0 0 6px #e3ebfb, 0 8px 18px rgba(37, 99, 235, 0.3);
-}
-
-.title {
-  margin: 20px 0 0;
-  font-size: clamp(16.5px, 1.3vw, 19px);
-  font-weight: 600;
-  line-height: 1.3;
-  color: #0e1527;
-}
-
-.text {
-  margin: 8px 0 0;
-  font-size: clamp(14px, 1.05vw, 15.5px);
-  line-height: 1.55;
-  color: #5b6478;
-}
-
-.pill {
-  margin-top: 16px;
-  padding: 5px 12px;
-  border: 1px solid #dbe3f0;
-  border-radius: 999px;
-  font-size: 12.5px;
-  color: #374151;
-}
-
-.copy {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-}
-
 .eyebrow {
-  padding: 7px 16px;
-  border-radius: 999px;
-  background: #d6e3fb;
+  margin: 0;
   font-size: 13px;
   font-weight: 600;
-  letter-spacing: 0.08em;
-  color: #1f4fd1;
+  letter-spacing: 0.14em;
+  color: #dbe6ff;
 }
 
 .heading {
-  margin: 22px 0 0;
+  margin: 18px 0 0;
   font-family: var(--font-serif);
   font-weight: 500;
-  font-size: clamp(38px, 4.2vw, 64px);
+  font-size: clamp(38px, 4.2vw, 62px);
   line-height: 1.08;
   letter-spacing: -0.02em;
-  color: #0e1527;
+  color: #fff;
 }
 
 .accent {
   display: block;
-  color: #2563eb;
+  color: #ffd27a;
 }
 
 .subline {
-  margin: 18px 0 0;
-  font-size: clamp(15.5px, 1.2vw, 18px);
-  color: #5b6478;
+  margin: 20px 0 0;
+  font-size: clamp(16px, 1.2vw, 18px);
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.78);
 }
 
-.badge {
-  display: inline-flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px 10px;
-  margin: 24px 0 0;
-  padding: 10px 16px;
-  border: 1px solid #dbe3f0;
-  border-radius: 10px;
-  background: #fff;
-  box-shadow: 0 6px 18px rgba(14, 21, 39, 0.06);
+.facts {
+  margin: 28px 0 0;
   font-size: 14.5px;
-  color: #1f2937;
-}
-
-.badge svg {
-  color: #2563eb;
-}
-
-.badgeItem {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.dot {
-  color: #9aa3b2;
+  color: rgba(255, 255, 255, 0.66);
+  white-space: pre-wrap;
 }
 
 .link {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  margin-top: 26px;
+  margin-top: 28px;
   font-size: 16px;
   font-weight: 600;
-  color: #1f4fd1;
+  color: #fff;
   text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+  padding-bottom: 3px;
 }
 
 .link:hover {
-  color: #1d4ed8;
+  border-bottom-color: #fff;
+}
+
+.points {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 clamp(32px, 4vw, 64px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.point {
+  padding: 28px 0 36px;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.num {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  color: #ffd27a;
+}
+
+.title {
+  margin: 14px 0 0;
+  font-size: clamp(18px, 1.4vw, 21px);
+  font-weight: 600;
+  line-height: 1.3;
+  color: #fff;
+}
+
+.text {
+  margin: 10px 0 0;
+  font-size: clamp(15px, 1.1vw, 16.5px);
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.72);
 }
 
 @media (max-width: 1000px) {
   .inner {
     grid-template-columns: 1fr;
   }
-  .copy {
-    order: -1;
-  }
 }
 
 @media (max-width: 560px) {
-  .cards {
+  .points {
     grid-template-columns: 1fr;
+  }
+  .point {
+    padding: 22px 0 26px;
   }
 }

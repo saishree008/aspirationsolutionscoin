@@ -18,6 +18,7 @@ export function ContactSection() {
           <div>
             <SectionHeading
               tone="dark"
+              className={styles.heading}
               eyebrow={contactSection.eyebrow}
               before={heading.before}
               accent={heading.accent}
