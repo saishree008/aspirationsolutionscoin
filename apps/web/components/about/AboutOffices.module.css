@@ -3,7 +3,7 @@
 .section {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(135deg, #102056 0%, #0b1844 100%);
+  background: linear-gradient(135deg, #0f172a 0%, #080d1a 100%);
   color: #fff;
 }
 
@@ -38,7 +38,7 @@
   font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.12em;
-  color: #d6e3ff;
+  color: #cfeef5;
 }
 
 .heading {
@@ -56,7 +56,7 @@
   max-width: 640px;
   font-size: clamp(16.5px, 1.1vw + 1.5px, 18.5px);
   line-height: 1.6;
-  color: #dbe6ff;
+  color: #cdeef6;
 }
 
 .grid {
@@ -83,7 +83,7 @@
 .map {
   position: relative;
   height: clamp(200px, 22vw, 260px);
-  background: #dfe8f7;
+  background: #ddf2f7;
 }
 
 .map iframe {
@@ -99,8 +99,8 @@
   left: 14px;
   padding: 6px 12px;
   border-radius: 999px;
-  background: #2563eb;
-  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.35);
+  background: #0891b2;
+  box-shadow: 0 6px 16px rgba(8, 145, 178, 0.35);
   font-size: 14px;
   font-weight: 600;
   color: #fff;
@@ -125,7 +125,7 @@
 }
 
 .name svg {
-  color: #2563eb;
+  color: #0891b2;
 }
 
 .address {
@@ -159,7 +159,7 @@
 }
 
 .contact a:hover {
-  color: #2563eb;
+  color: #0891b2;
 }
 
 .actions {
@@ -184,12 +184,12 @@
 }
 
 .primary {
-  background: #2563eb;
+  background: #0891b2;
   color: #fff;
 }
 
 .primary:hover {
-  background: #1d4ed8;
+  background: #0e7490;
 }
 
 .secondary {
@@ -198,8 +198,8 @@
 }
 
 .secondary:hover {
-  border-color: #2563eb;
-  color: #2563eb;
+  border-color: #0891b2;
+  color: #0891b2;
 }
 
 @media (max-width: 800px) {

@@ -2,7 +2,7 @@
    the fixed header, then the category sections (design B). */
 
 .band {
-  background: #dfe8f7;
+  background: #ddf2f7;
   color: #111827;
 }
 
@@ -42,7 +42,7 @@
   position: relative;
   display: flex;
   align-items: center;
-  color: #2563eb;
+  color: #0891b2;
 }
 
 .select select {
@@ -60,7 +60,7 @@
   cursor: pointer;
 }
 .select select:focus-visible {
-  outline: 2px solid #2563eb;
+  outline: 2px solid #0891b2;
   outline-offset: 1px;
 }
 
@@ -87,7 +87,7 @@
   font: inherit;
   font-size: 15.5px;
   font-weight: 600;
-  color: #2563eb;
+  color: #0891b2;
   cursor: pointer;
 }
 
@@ -139,19 +139,19 @@
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: #e8f0fc;
-  color: #2563eb;
+  background: #eef9fb;
+  color: #0891b2;
 }
 
 .soonPill {
   align-self: flex-start;
   padding: 4px 9px;
   border-radius: 99px;
-  background: #e8f0fc;
+  background: #eef9fb;
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.1em;
-  color: #2563eb;
+  color: #0891b2;
 }
 
 .soonTitle {
@@ -172,7 +172,7 @@
   margin-top: auto;
   font-size: 15.5px;
   font-weight: 600;
-  color: #2563eb;
+  color: #0891b2;
   text-decoration: none;
 }
 
@@ -185,7 +185,7 @@
   margin-top: 14px;
   padding: 24px 28px;
   border-radius: 14px;
-  background: linear-gradient(135deg, #102056, #0b1844);
+  background: linear-gradient(135deg, #0f172a, #080d1a);
   color: #fff;
   scroll-margin-top: calc(var(--header-compact) + 96px);
 }
@@ -198,7 +198,7 @@
   height: 48px;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.14);
-  color: #ffd27a;
+  color: #67e8f9;
 }
 
 .corporateBody {
@@ -220,7 +220,7 @@
   padding: 12px 18px;
   border-radius: 7px;
   background: #fff;
-  color: #102056;
+  color: #0f172a;
   font-size: 15.5px;
   font-weight: 600;
   text-decoration: none;
@@ -247,8 +247,8 @@
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: #e8f0fc;
-  color: #2563eb;
+  background: #eef9fb;
+  color: #0891b2;
 }
 
 .helpBody {
@@ -275,7 +275,7 @@
   gap: 8px;
   padding: 12px 20px;
   border-radius: 7px;
-  background: #2563eb;
+  background: #0891b2;
   color: #fff;
   font-size: 16px;
   font-weight: 600;
@@ -283,7 +283,7 @@
   white-space: nowrap;
 }
 .helpButton:hover {
-  background: #1d4ed8;
+  background: #0e7490;
 }
 
 @media (max-width: 900px) {

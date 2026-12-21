@@ -2,7 +2,7 @@
    Saishree's reference picture. */
 
 .section {
-  background: linear-gradient(180deg, #e3ebf8 0%, #d7e3f5 100%);
+  background: linear-gradient(180deg, #e6f6fa 0%, #d5eef5 100%);
   color: #111827;
 }
 
@@ -23,7 +23,7 @@
   font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.12em;
-  color: #2563eb;
+  color: #0891b2;
 }
 
 .heading {
@@ -48,7 +48,7 @@
 }
 
 .all:hover {
-  color: #2563eb;
+  color: #0891b2;
 }
 
 .ticks {
@@ -69,7 +69,7 @@
 }
 
 .ticks svg {
-  color: #2563eb;
+  color: #0891b2;
 }
 
 .cards {
@@ -99,8 +99,8 @@
   width: 52px;
   height: 52px;
   border-radius: 50%;
-  background: #e8f0fc;
-  color: #2563eb;
+  background: #eef9fb;
+  color: #0891b2;
 }
 
 .cardTitle {
@@ -126,7 +126,7 @@
   margin-top: 14px;
   font-size: 15px;
   font-weight: 600;
-  color: #2563eb;
+  color: #0891b2;
   text-decoration: none;
 }
 

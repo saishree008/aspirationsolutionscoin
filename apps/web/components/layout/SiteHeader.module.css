@@ -51,7 +51,7 @@
 
 /* Smaller version while scrolling. */
 .scrolled {
-  background: #102056;
+  background: #0f172a;
   box-shadow: 0 6px 24px rgba(0, 0, 0, 0.22);
 }
 .scrolled .bar {
@@ -80,8 +80,8 @@
   align-items: center;
   gap: clamp(18px, 2.2vw, 30px);
   font-family: var(--font-sans);
-  /* Saishree 2026-12-21: bigger menu text (was 14px). */
-  font-size: 16.5px;
+  /* Saishree 2026-12-21: bigger menu text (was 14px, then 16.5px). */
+  font-size: 19px;
   font-weight: 500;
 }
 
@@ -174,7 +174,7 @@
     right: 12px;
     flex-direction: column;
     padding: 8px 20px 20px;
-    background: #102056;
+    background: #0f172a;
     border: 1px solid rgba(255, 255, 255, 0.12);
     border-radius: 14px;
     box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);

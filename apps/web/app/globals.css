@@ -5,15 +5,18 @@
  * (docs/design/homepage-approved-canvas.html). Do not change these
  * values without design approval: they define the site's look.
  */
+/* Saishree 2026-12-21: site palette "Midnight & cyan" (theme 11):
+   dark #0f172a / #080d1a, buttons #0891b2 (hover #0e7490), light bands
+   #e6f6fa / #d5eef5, highlight words on dark #67e8f9. */
 @theme {
   --font-sans: var(--font-dm-sans), system-ui, sans-serif;
   --font-serif: var(--font-newsreader), Georgia, serif;
 
   /* Brand blues */
-  --color-brand: #2563eb;        /* buttons, links, heading accents */
-  --color-brand-dark: #1d4ed8;   /* hover */
-  --color-brand-light: #5b9bff;  /* accents on dark bands */
-  --color-brand-tint: #e8f0fc;   /* tinted card buttons */
+  --color-brand: #0891b2;        /* buttons, links, heading accents */
+  --color-brand-dark: #0e7490;   /* hover */
+  --color-brand-light: #22d3ee;  /* accents on dark bands */
+  --color-brand-tint: #eef9fb;   /* tinted card buttons */
 
   /* Navy / dark bands */
   --color-navy: #0e1527;         /* headings on light (bands are now blue) */
