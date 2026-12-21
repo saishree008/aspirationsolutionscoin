@@ -32,16 +32,36 @@ export type CourseCategory = {
   courses: Course[];
 };
 
+export type AreaIcon = "code" | "ai" | "marketing" | "steno" | "accounting" | "computer" | "corporate";
+
+// Banner (Saishree 2026-12-21): heading + facts on the left, areas of
+// learning on the right (moved here from the homepage). Coding, AI,
+// marketing and steno have no course listings yet, so they link to the
+// enquiry form.
 export const coursesHero = {
   eyebrow: "EXPLORE PROGRAMS",
   heading: { before: "Courses built for ", accent: "real jobs", after: "." },
-  subline: "Explore our comprehensive IT course offerings for every skill level and career path.",
+  subline: "From your first line of code to filing GST, find the skill that moves your career forward.",
   // The course count is added from the data. Only confirmed claims here
   // ("Flexible Batches" and "Placement Support", confirmed 16 Dec 2026).
   facts: {
     courses: { subtitle: "Diplomas and 1-month courses" },
     duration: { title: "1 to 6 months", subtitle: "Flexible batches" },
     placement: { title: "Placement support", subtitle: "Job assistance after your course" },
+  },
+  areas: [
+    { icon: "code", title: "Coding & programming", text: "From your first line of code to building real applications.", href: "#contact" },
+    { icon: "ai", title: "Artificial intelligence", text: "Put AI tools to work and stay ahead as jobs change.", href: "#contact" },
+    { icon: "marketing", title: "Digital marketing", text: "Grow a brand online with social media, content and ads.", href: "#contact" },
+    { icon: "steno", title: "Stenography", text: "Shorthand and high-speed typing for secretarial roles.", href: "#contact" },
+    { icon: "accounting", title: "Accounting & taxation", text: "Tally Prime, GST, income tax and TDS, the way offices use them.", href: "#finance-and-accounting" },
+    { icon: "computer", title: "Computer essentials", text: "Windows, MS Office and the internet, from the ground up.", href: "#computer-skills" },
+  ] as { icon: AreaIcon; title: string; text: string; href: string }[],
+  corporate: {
+    icon: "corporate" as AreaIcon,
+    title: "Corporate training",
+    text: "Any of these skills, taught to your team and planned around your work.",
+    link: { label: "Enquire for teams", href: "#contact" },
   },
 };
 

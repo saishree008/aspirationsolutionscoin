@@ -1,4 +1,3 @@
-import { AreasOfInterest } from "@/components/home/AreasOfInterest";
 import { ContactSection } from "@/components/home/ContactSection";
 import { Hero } from "@/components/home/Hero";
 import heroStyles from "@/components/home/Hero.module.css";
@@ -24,7 +23,6 @@ export default function HomePage() {
       <WhatWeOffer />
       <PopularCourses />
       <ShortCourses />
-      <AreasOfInterest />
       <WhyChooseUs />
       <TeamSection />
       <ReviewsBand />

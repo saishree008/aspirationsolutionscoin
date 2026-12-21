@@ -45,7 +45,7 @@ export type NavItem = { label: string; href: string };
 // Links to pages that don't exist yet stay as placeholders for now.
 export const mainNav: NavItem[] = [
   { label: "Courses", href: "/courses" },
-  { label: "Services", href: "/#areas" },
+  { label: "Services", href: "/#offer" },
   { label: "About Us", href: "/about" },
 ];
 

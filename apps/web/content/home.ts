@@ -88,61 +88,6 @@ export const shortCourses = {
   ],
 };
 
-export type AreaIcon = "code" | "ai" | "marketing" | "steno" | "accounting" | "computer" | "corporate";
-
-// Saishree 2026-12-21: areas = coding, AI, digital marketing, stenography,
-// accounting, computer basics + corporate training (numbered-list design).
-// Coding, AI, marketing and steno have no course pages yet: link to enquiry.
-export const areasSection = {
-  eyebrow: "AREAS OF LEARNING",
-  heading: { before: "The job market has moved on. ", accent: "Have your skills?" },
-  subline: "Pick a skill employers are hiring for now, from coding and AI to accounting and stenography.",
-  areas: [
-    {
-      icon: "code" as AreaIcon,
-      title: "Coding & programming",
-      text: "From your first line of code to building real applications.",
-      href: "#contact",
-    },
-    {
-      icon: "ai" as AreaIcon,
-      title: "Artificial intelligence",
-      text: "Put AI tools to work and stay ahead as jobs change.",
-      href: "#contact",
-    },
-    {
-      icon: "marketing" as AreaIcon,
-      title: "Digital marketing",
-      text: "Grow a brand online with social media, content and ads.",
-      href: "#contact",
-    },
-    {
-      icon: "steno" as AreaIcon,
-      title: "Stenography",
-      text: "Shorthand and high-speed typing for secretarial roles.",
-      href: "#contact",
-    },
-    {
-      icon: "accounting" as AreaIcon,
-      title: "Accounting & taxation",
-      text: "Tally Prime, GST, income tax and TDS, the way offices use them.",
-      href: "/courses",
-    },
-    {
-      icon: "computer" as AreaIcon,
-      title: "Computer essentials",
-      text: "Windows, MS Office and the internet, from the ground up.",
-      href: "/courses",
-    },
-  ],
-  corporate: {
-    icon: "corporate" as AreaIcon,
-    title: "Corporate training",
-    text: "Any of these skills, taught to your team and planned around your work.",
-    link: { label: "Enquire for teams", href: "#contact" },
-  },
-};
-
 export type WhyIcon = "practical" | "mentor" | "placement" | "schedule";
 
 // "100% Practical" and "Industry-Certified Mentors" are not confirmed yet:
