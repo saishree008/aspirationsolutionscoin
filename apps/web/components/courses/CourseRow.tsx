@@ -1,10 +1,10 @@
 import { ArrowRightIcon } from "@/components/ui/icons";
-import { courseActions, type CategoryIcon, type Course } from "@/content/courses";
+import { courseActions, type AreaIcon, type Course } from "@/content/courses";
 import { CourseIcon } from "./CourseIcon";
 import styles from "./CourseRow.module.css";
 
 /** One short course per row: icon, title, duration and topics, links. */
-export function CourseRow({ course, icon }: { course: Course; icon: CategoryIcon }) {
+export function CourseRow({ course, icon }: { course: Course; icon: AreaIcon }) {
   return (
     <article className={styles.row}>
       <span className={styles.icon}>

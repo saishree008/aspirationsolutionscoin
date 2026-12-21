@@ -18,26 +18,25 @@ export type Course = {
   syllabusUrl: string | null;
 };
 
-export type CategoryIcon = "diploma" | "computer" | "finance";
 
 export type CourseCategory = {
   id: string;
-  /** Name used in the category filter. */
+  /** Name used in the category filter and as the section title. */
   name: string;
-  /** Section title above the courses. */
-  title: string;
-  icon: CategoryIcon;
-  /** "cards" = diploma cards in two columns, "rows" = one course per row. */
-  layout: "cards" | "rows";
-  courses: Course[];
+  icon: AreaIcon;
+  /** Diplomas (3 to 6 months), shown as cards. */
+  diplomas: Course[];
+  /** 1-month courses, shown one per row. */
+  shortCourses: Course[];
+  /** Shown instead of courses when the category has none yet. */
+  empty?: { text: string; button: { label: string; href: string } };
 };
 
 export type AreaIcon = "code" | "ai" | "marketing" | "steno" | "accounting" | "computer" | "corporate";
 
 // Banner (Saishree 2026-12-21): heading + facts on the left, areas of
-// learning on the right (moved here from the homepage). Coding, AI,
-// marketing and steno have no course listings yet, so they link to the
-// enquiry form.
+// learning on the right (moved here from the homepage). Each tile jumps to
+// its category below.
 export const coursesHero = {
   eyebrow: "EXPLORE PROGRAMS",
   heading: { before: "Courses built for ", accent: "real jobs", after: "." },
@@ -50,18 +49,18 @@ export const coursesHero = {
     placement: { title: "Placement support", subtitle: "Job assistance after your course" },
   },
   areas: [
-    { icon: "code", title: "Coding & programming", text: "From your first line of code to building real applications.", href: "#contact" },
-    { icon: "ai", title: "Artificial intelligence", text: "Put AI tools to work and stay ahead as jobs change.", href: "#contact" },
-    { icon: "marketing", title: "Digital marketing", text: "Grow a brand online with social media, content and ads.", href: "#contact" },
-    { icon: "steno", title: "Stenography", text: "Shorthand and high-speed typing for secretarial roles.", href: "#contact" },
-    { icon: "accounting", title: "Accounting & taxation", text: "Tally Prime, GST, income tax and TDS, the way offices use them.", href: "#finance-and-accounting" },
-    { icon: "computer", title: "Computer essentials", text: "Windows, MS Office and the internet, from the ground up.", href: "#computer-skills" },
+    { icon: "code", title: "Software development", text: "Write code and build the websites and apps businesses run on.", href: "#software-development" },
+    { icon: "ai", title: "Artificial intelligence", text: "Put AI tools to work and stay ahead as jobs change.", href: "#artificial-intelligence" },
+    { icon: "marketing", title: "Digital marketing", text: "Grow a brand online with social media, content and ads.", href: "#digital-marketing" },
+    { icon: "steno", title: "Stenography", text: "Shorthand and high-speed typing for secretarial roles.", href: "#stenography" },
+    { icon: "accounting", title: "Accounting & taxation", text: "Tally Prime, GST, income tax and TDS, the way offices use them.", href: "#accounting-and-taxation" },
+    { icon: "computer", title: "Computer essentials", text: "Windows, MS Office and the internet, from the ground up.", href: "#computer-essentials" },
   ] as { icon: AreaIcon; title: string; text: string; href: string }[],
   corporate: {
     icon: "corporate" as AreaIcon,
     title: "Corporate training",
     text: "Any of these skills, taught to your team and planned around your work.",
-    link: { label: "Enquire for teams", href: "#contact" },
+    link: { label: "Enquire for teams", href: "#corporate-training" },
   },
 };
 
@@ -83,14 +82,83 @@ export const courseActions = {
   rowSyllabus: { label: "View syllabus" },
 };
 
+// Grouped by the banner's areas of learning (Saishree 2026-12-21).
+// Categories with courses come first. Software development, AI, digital
+// marketing and stenography have no courses listed yet.
 export const courseCategories: CourseCategory[] = [
   {
-    id: "diplomas",
-    name: "Diplomas",
-    title: "Diplomas (3 to 6 months)",
-    icon: "diploma",
-    layout: "cards",
-    courses: [
+    id: "accounting-and-taxation",
+    name: "Accounting & taxation",
+    icon: "accounting",
+    // Business Accounting & Taxation is listed three times on the live site
+    // (3, 6 and 1 month). Saishree chose to keep all three (19 Dec 2026).
+    diplomas: [
+      {
+        slug: "diploma-in-business-accounting-and-taxation-3-months",
+        title: "Diploma in Business Accounting & Taxation",
+        duration: "3 months",
+        mode: "Offline",
+        summary: "Tally Prime & GST, GST filing and returns, Income Tax, TDS, payroll, MS Excel",
+        syllabusUrl: `${SYLLABUS_BASE}/diploma-in-bussiness-accounting-and-taxation-AE0v79gg7QSR5DKq.pdf`,
+      },
+      {
+        slug: "diploma-in-business-accounting-and-taxation-6-months",
+        title: "Diploma in Business Accounting & Taxation",
+        duration: "6 months",
+        mode: "Offline",
+        summary: "Tally Prime, Income Tax, GST Filing and TDS",
+        syllabusUrl: `${SYLLABUS_BASE}/diploma-in-bussiness-accounting-and-taxation-AE0v79gg7QSR5DKq.pdf`,
+      },
+    ],
+    shortCourses: [
+      {
+        slug: "diploma-in-business-accounting-and-taxation-1-month",
+        title: "Diploma in Business Accounting & Taxation",
+        duration: "1 month",
+        mode: "Offline",
+        summary: "Tally Prime, Income Tax, GST Filing and TDS",
+        // The live site shows no syllabus for the 1-month version.
+        syllabusUrl: null,
+      },
+      {
+        slug: "tally-prime",
+        title: "Tally Prime",
+        duration: "1 month",
+        mode: "Offline",
+        summary: "Ledger management and financial analysis with TDS and GST",
+        syllabusUrl: `${SYLLABUS_BASE}/tally-with-gst-AGBvz1gEkPHpMMaP.pdf`,
+      },
+      {
+        slug: "gst-filing",
+        title: "GST Filing",
+        duration: "1 month",
+        mode: "Offline",
+        summary: "GST filing and compliance",
+        syllabusUrl: `${SYLLABUS_BASE}/gst-filling-A1arz6X3wbuK4WjM.pdf`,
+      },
+      {
+        slug: "income-tax",
+        title: "Income Tax",
+        duration: "1 month",
+        mode: "Offline",
+        summary: "Income tax and ITR filing",
+        syllabusUrl: `${SYLLABUS_BASE}/income-tax-Yanz0GKooqCnMw6z.pdf`,
+      },
+      {
+        slug: "tds",
+        title: "TDS",
+        duration: "1 month",
+        mode: "Offline",
+        summary: "TDS essentials and compliance",
+        syllabusUrl: `${SYLLABUS_BASE}/tds-m6Lr2zXOlpHj2QMx.pdf`,
+      },
+    ],
+  },
+  {
+    id: "computer-essentials",
+    name: "Computer essentials",
+    icon: "computer",
+    diplomas: [
       {
         slug: "diploma-in-office-management",
         title: "Diploma in Office Management",
@@ -115,33 +183,8 @@ export const courseCategories: CourseCategory[] = [
         summary: "MS Office (Word, Excel, PowerPoint, Access) and Internet",
         syllabusUrl: `${SYLLABUS_BASE}/diploma-in-microsoft-office-mxB82GK699HrenWj.pdf`,
       },
-      // Listed three times on the live site (3, 6 and 1 month). Saishree
-      // chose to keep all three as separate courses (19 Dec 2026).
-      {
-        slug: "diploma-in-business-accounting-and-taxation-3-months",
-        title: "Diploma in Business Accounting & Taxation",
-        duration: "3 months",
-        mode: "Offline",
-        summary: "Tally Prime & GST, GST filing and returns, Income Tax, TDS, payroll, MS Excel",
-        syllabusUrl: `${SYLLABUS_BASE}/diploma-in-bussiness-accounting-and-taxation-AE0v79gg7QSR5DKq.pdf`,
-      },
-      {
-        slug: "diploma-in-business-accounting-and-taxation-6-months",
-        title: "Diploma in Business Accounting & Taxation",
-        duration: "6 months",
-        mode: "Offline",
-        summary: "Tally Prime, Income Tax, GST Filing and TDS",
-        syllabusUrl: `${SYLLABUS_BASE}/diploma-in-bussiness-accounting-and-taxation-AE0v79gg7QSR5DKq.pdf`,
-      },
     ],
-  },
-  {
-    id: "computer-skills",
-    name: "Computer skills",
-    title: "1-month computer courses",
-    icon: "computer",
-    layout: "rows",
-    courses: [
+    shortCourses: [
       {
         slug: "computer-basics",
         title: "Computer Basics",
@@ -193,53 +236,58 @@ export const courseCategories: CourseCategory[] = [
     ],
   },
   {
-    id: "finance-and-accounting",
-    name: "Finance and accounting",
-    title: "1-month accounting and taxation courses",
-    icon: "finance",
-    layout: "rows",
-    courses: [
-      {
-        slug: "diploma-in-business-accounting-and-taxation-1-month",
-        title: "Diploma in Business Accounting & Taxation",
-        duration: "1 month",
-        mode: "Offline",
-        summary: "Tally Prime, Income Tax, GST Filing and TDS",
-        // The live site shows no syllabus for the 1-month version.
-        syllabusUrl: null,
-      },
-      {
-        slug: "tally-prime",
-        title: "Tally Prime",
-        duration: "1 month",
-        mode: "Offline",
-        summary: "Ledger management and financial analysis with TDS and GST",
-        syllabusUrl: `${SYLLABUS_BASE}/tally-with-gst-AGBvz1gEkPHpMMaP.pdf`,
-      },
-      {
-        slug: "gst-filing",
-        title: "GST Filing",
-        duration: "1 month",
-        mode: "Offline",
-        summary: "GST filing and compliance",
-        syllabusUrl: `${SYLLABUS_BASE}/gst-filling-A1arz6X3wbuK4WjM.pdf`,
-      },
-      {
-        slug: "income-tax",
-        title: "Income Tax",
-        duration: "1 month",
-        mode: "Offline",
-        summary: "Income tax and ITR filing",
-        syllabusUrl: `${SYLLABUS_BASE}/income-tax-Yanz0GKooqCnMw6z.pdf`,
-      },
-      {
-        slug: "tds",
-        title: "TDS",
-        duration: "1 month",
-        mode: "Offline",
-        summary: "TDS essentials and compliance",
-        syllabusUrl: `${SYLLABUS_BASE}/tds-m6Lr2zXOlpHj2QMx.pdf`,
-      },
-    ],
+    id: "software-development",
+    name: "Software development",
+    icon: "code",
+    diplomas: [],
+    shortCourses: [],
+    empty: {
+      text: "Courses in this area are coming soon. Tell us what you want to learn and we\u2019ll let you know when a batch opens.",
+      button: { label: "Enquire now", href: "#contact" },
+    },
+  },
+  {
+    id: "artificial-intelligence",
+    name: "Artificial intelligence",
+    icon: "ai",
+    diplomas: [],
+    shortCourses: [],
+    empty: {
+      text: "Courses in this area are coming soon. Tell us what you want to learn and we\u2019ll let you know when a batch opens.",
+      button: { label: "Enquire now", href: "#contact" },
+    },
+  },
+  {
+    id: "digital-marketing",
+    name: "Digital marketing",
+    icon: "marketing",
+    diplomas: [],
+    shortCourses: [],
+    empty: {
+      text: "Courses in this area are coming soon. Tell us what you want to learn and we\u2019ll let you know when a batch opens.",
+      button: { label: "Enquire now", href: "#contact" },
+    },
+  },
+  {
+    id: "stenography",
+    name: "Stenography",
+    icon: "steno",
+    diplomas: [],
+    shortCourses: [],
+    empty: {
+      text: "Courses in this area are coming soon. Tell us what you want to learn and we\u2019ll let you know when a batch opens.",
+      button: { label: "Enquire now", href: "#contact" },
+    },
+  },
+  {
+    id: "corporate-training",
+    name: "Corporate training",
+    icon: "corporate",
+    diplomas: [],
+    shortCourses: [],
+    empty: {
+      text: "Any of these skills, taught to your team and planned around your work.",
+      button: { label: "Enquire for teams", href: "#contact" },
+    },
   },
 ];

@@ -16,13 +16,14 @@ const ALL = "all";
  */
 export function CoursesBrowser({ categories }: { categories: CourseCategory[] }) {
   const [selected, setSelected] = useState(ALL);
-  const total = categories.reduce((n, c) => n + c.courses.length, 0);
+  const size = (c: CourseCategory) => c.diplomas.length + c.shortCourses.length;
+  const total = categories.reduce((n, c) => n + size(c), 0);
   const options = [
     { id: ALL, name: coursesFilter.allLabel, count: total, icon: <GridIcon /> },
     ...categories.map((c) => ({
       id: c.id,
       name: c.name,
-      count: c.courses.length,
+      count: size(c),
       icon: <CourseIcon icon={c.icon} />,
     })),
   ];
@@ -47,7 +48,7 @@ export function CoursesBrowser({ categories }: { categories: CourseCategory[] })
                   >
                     <span className={styles.optionIcon}>{o.icon}</span>
                     <span className={styles.optionName}>{o.name}</span>
-                    <span className={styles.count}>{o.count}</span>
+                    {o.count > 0 && <span className={styles.count}>{o.count}</span>}
                   </button>
                 </li>
               ))}
