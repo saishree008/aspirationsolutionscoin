@@ -14,7 +14,7 @@
 
 .eyebrow {
   margin: 0 0 10px;
-  font-size: 12.5px;
+  font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.12em;
   color: #2563eb;
@@ -24,7 +24,7 @@
   margin: 0;
   font-family: var(--font-serif);
   font-weight: 500;
-  font-size: clamp(30px, 3vw, 44px);
+  font-size: clamp(31.5px, 3vw + 1.5px, 45.5px);
   line-height: 1.1;
   letter-spacing: -0.015em;
   color: #0e1527;
@@ -33,7 +33,7 @@
 .subline {
   margin: 12px auto 0;
   max-width: 620px;
-  font-size: clamp(15px, 1.1vw, 17px);
+  font-size: clamp(16.5px, 1.1vw + 1.5px, 18.5px);
   color: #5b6478;
 }
 
@@ -68,7 +68,7 @@
 
 .meta {
   margin: 0;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -77,7 +77,7 @@
 
 .title {
   margin: 8px 0 0;
-  font-size: clamp(17px, 1.3vw, 19px);
+  font-size: clamp(18.5px, 1.3vw + 1.5px, 20.5px);
   font-weight: 600;
   line-height: 1.35;
   color: #0e1527;
@@ -85,7 +85,7 @@
 
 .text {
   margin: 10px 0 0;
-  font-size: 15px;
+  font-size: 16.5px;
   line-height: 1.7;
   color: #374151;
 }
@@ -95,7 +95,7 @@
   align-items: center;
   gap: 6px;
   margin: 12px 0 0;
-  font-size: 13px;
+  font-size: 14.5px;
   color: #5b6478;
 }
 
@@ -111,7 +111,7 @@
   background: #fff;
   color: #1a2f6e;
   font: inherit;
-  font-size: 14.5px;
+  font-size: 16px;
   font-weight: 600;
   cursor: pointer;
 }

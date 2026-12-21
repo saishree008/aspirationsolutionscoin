@@ -17,7 +17,7 @@
 
 .label {
   display: block;
-  font-size: 13px;
+  font-size: 14.95px;
   font-weight: 600;
   color: #111827;
 }
@@ -27,8 +27,8 @@
   width: 100%;
   box-sizing: border-box;
   margin-top: 6px;
-  font: 400 14px var(--font-sans);
-  min-height: 40px;
+  font: 400 16px var(--font-sans);
+  min-height: 44px;
   padding: 0 12px;
   border: 1px solid #dce2eb;
   border-radius: 7px;
@@ -55,7 +55,7 @@ textarea.field {
 }
 
 .chip {
-  font: 500 12px var(--font-sans);
+  font: 500 13.8px var(--font-sans);
   padding: 4px 9px;
   border-radius: 5px;
   border: 0;
@@ -86,14 +86,14 @@ textarea.field {
   border-radius: 7px;
   background: #2563eb;
   color: #fff;
-  font: 600 15px var(--font-sans);
+  font: 600 17px var(--font-sans);
   cursor: pointer;
 }
 
 .note {
   margin: 9px 0 0;
   text-align: center;
-  font-size: 12.5px;
+  font-size: 14.37px;
   color: #5b6478;
 }
 
