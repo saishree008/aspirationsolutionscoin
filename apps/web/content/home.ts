@@ -39,6 +39,10 @@ export type CourseCard = {
 // Saishree 2026-12-21: row of cards, layout from her reference picture
 // (photo with round badge, category, title, topic pill, type + duration,
 // View course + Syllabus buttons). Our own colours.
+// Photos (Saishree 2026-12-21: Indian faces, scenes from her picture):
+// free Unsplash License photos from unsplash.com (ids ZMQ4qEmcp0I,
+// 2j8ygLo8cqE, cW4lLTavU80, Uz8THWPXwhI). The 3-month diploma uses our
+// own lab photo.
 export const popularCourses = {
   eyebrow: "OUR DIPLOMAS",
   heading: { before: "A degree won\u2019t build you a career. ", accent: "Skills will." },
@@ -55,7 +59,7 @@ export const popularCourses = {
       category: "Accounting & taxation",
       icon: "accounting",
       focus: "Tally Prime, GST, Income Tax & TDS",
-      image: { src: "/images/courses/business-accounting-taxation.jpg", width: 858, height: 696 },
+      image: { src: "/images/courses/business-accounting-taxation.jpg", width: 1400, height: 933 },
       courseHref: "/courses#accounting-and-taxation",
       syllabusUrl: `${SYLLABUS_BASE}/diploma-in-bussiness-accounting-and-taxation-AE0v79gg7QSR5DKq.pdf`,
     },
@@ -75,7 +79,7 @@ export const popularCourses = {
       category: "Computer essentials",
       icon: "computer",
       focus: "MS Office, Tally Prime & GST",
-      image: { src: "/images/courses/office-management.jpg", width: 858, height: 696 },
+      image: { src: "/images/courses/office-management.jpg", width: 1400, height: 788 },
       courseHref: "/courses#computer-essentials",
       syllabusUrl: `${SYLLABUS_BASE}/diploma-in-office-management-A85rMgXvqwi5Rx9k.pdf`,
     },
@@ -85,7 +89,7 @@ export const popularCourses = {
       category: "Computer essentials",
       icon: "computer",
       focus: "Windows, MS Office, Internet & typing",
-      image: { src: "/images/courses/computer-application.jpg", width: 858, height: 696 },
+      image: { src: "/images/courses/computer-application.jpg", width: 1400, height: 1024 },
       courseHref: "/courses#computer-essentials",
       syllabusUrl: `${SYLLABUS_BASE}/diploma-in-computer-application-mP4N3Grbw4FzLjqw.pdf`,
     },
@@ -95,7 +99,7 @@ export const popularCourses = {
       category: "Computer essentials",
       icon: "computer",
       focus: "Word, Excel, PowerPoint & Access",
-      image: { src: "/images/courses/microsoft-office.jpg", width: 858, height: 696 },
+      image: { src: "/images/courses/microsoft-office.jpg", width: 1400, height: 933 },
       courseHref: "/courses#computer-essentials",
       syllabusUrl: `${SYLLABUS_BASE}/diploma-in-microsoft-office-mxB82GK699HrenWj.pdf`,
     },

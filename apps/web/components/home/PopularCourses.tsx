@@ -77,7 +77,7 @@ export function PopularCourses() {
         <div className={styles.carousel}>
           <ul ref={rowRef} className={styles.row}>
             {courses.map((course) => (
-              <li key={course.title} className={styles.card}>
+              <li key={`${course.title}-${course.duration}`} className={styles.card}>
                 <div className={styles.photo}>
                   <Image
                     src={course.image.src}

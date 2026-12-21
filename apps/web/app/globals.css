@@ -50,7 +50,8 @@
  * about 72px each side at 1440px, ~196px at 1833px, 24px on phones.
  */
 @utility container-site {
-  max-width: 1600px;
+  /* 1600px on screen after the site-wide zoom (see body below). */
+  max-width: calc(1600px / var(--site-zoom));
   margin-inline: auto;
   box-sizing: border-box;
   padding-inline: var(--page-gutter);
@@ -67,15 +68,19 @@
   --page-gutter: clamp(24px, 5vw, 80px);
   /* Height of the small header that stays at the top while scrolling. */
   --header-compact: 64px;
+  /* Whole site drawn slightly smaller (Saishree 2026-12-21: text and
+     panels felt too big). 1 = the approved design size. */
+  --site-zoom: 0.9;
 }
 
 /* Links to a section (e.g. #contact) stop below the fixed header. */
 html {
-  scroll-padding-top: var(--header-compact);
+  scroll-padding-top: calc(var(--header-compact) * var(--site-zoom));
 }
 
 @layer base {
   body {
+    zoom: var(--site-zoom);
     margin: 0;
     background: #fff;
     color: #1e1e1e;
