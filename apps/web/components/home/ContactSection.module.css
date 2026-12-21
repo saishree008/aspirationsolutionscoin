@@ -2,6 +2,8 @@
    Values copied from the approved design. */
 
 .section {
+  /* Kept at --contact-zoom while the rest of the site is smaller. */
+  zoom: calc(var(--contact-zoom) / var(--site-zoom));
   background:
     radial-gradient(900px 520px at 100% 0%, rgba(255, 255, 255, 0.12), transparent 70%),
     radial-gradient(800px 500px at 0% 100%, rgba(255, 255, 255, 0.06), transparent 70%),
@@ -206,4 +208,12 @@
   .card {
     margin-bottom: 0;
   }
+}
+
+/* Inside this section, size things as if the site zoom were the
+   contact zoom (container width etc.). */
+.section > * {
+  --site-zoom: var(--contact-zoom);
+  /* Same on-screen side margin as the rest of the page. */
+  --page-gutter: calc(clamp(24px, 5vw, 80px) * var(--site-zoom-base) / var(--contact-zoom));
 }
