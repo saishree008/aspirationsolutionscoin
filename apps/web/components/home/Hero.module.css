@@ -5,8 +5,9 @@
 .fold {
   display: flex;
   flex-direction: column;
-  min-height: min(100vh, 980px);
-  min-height: min(100svh, 980px);
+  /* Divided by the site zoom so it still fills the screen. */
+  min-height: calc(min(100vh, 980px) / var(--site-zoom));
+  min-height: calc(min(100svh, 980px) / var(--site-zoom));
 }
 
 .hero {
