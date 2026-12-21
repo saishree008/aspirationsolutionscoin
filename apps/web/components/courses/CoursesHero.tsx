@@ -1,27 +1,9 @@
 import { Container } from "@/components/layout/Container";
 import { SiteHeader } from "@/components/layout/SiteHeader";
-import {
-  ArrowRightIcon,
-  ChipIcon,
-  CodeIcon,
-  LedgerIcon,
-  MegaphoneIcon,
-  MonitorIcon,
-  PenIcon,
-  UsersIcon,
-} from "@/components/ui/icons";
-import { coursesHero, type AreaIcon } from "@/content/courses";
+import { ArrowRightIcon } from "@/components/ui/icons";
+import { coursesHero } from "@/content/courses";
+import { CourseIcon } from "./CourseIcon";
 import styles from "./CoursesHero.module.css";
-
-const icons: Record<AreaIcon, typeof CodeIcon> = {
-  code: CodeIcon,
-  ai: ChipIcon,
-  marketing: MegaphoneIcon,
-  steno: PenIcon,
-  accounting: LedgerIcon,
-  computer: MonitorIcon,
-  corporate: UsersIcon,
-};
 
 /**
  * Deep blue page banner: site header, then heading + facts on the left and
@@ -34,10 +16,9 @@ export function CoursesHero({ courseCount }: { courseCount: number }) {
     facts.duration,
     facts.placement,
   ];
-  const CorporateIcon = icons[corporate.icon];
 
   return (
-    <section className={styles.hero}>
+    <section id="top" className={styles.hero}>
       <SiteHeader />
       <Container className={styles.body}>
         <div className={styles.intro}>
@@ -59,11 +40,10 @@ export function CoursesHero({ courseCount }: { courseCount: number }) {
 
         <div id="areas" className={styles.areas}>
           {areas.map((area) => {
-            const Icon = icons[area.icon];
             return (
               <a key={area.title} href={area.href} className={styles.tile}>
                 <span className={styles.icon}>
-                  <Icon size={20} />
+                  <CourseIcon icon={area.icon} size={20} />
                 </span>
                 <span>
                   <strong className={styles.tileTitle}>{area.title}</strong>
@@ -75,7 +55,7 @@ export function CoursesHero({ courseCount }: { courseCount: number }) {
 
           <a href={corporate.link.href} className={`${styles.tile} ${styles.corporate}`}>
             <span className={styles.icon}>
-              <CorporateIcon size={20} />
+              <CourseIcon icon={corporate.icon} size={20} />
             </span>
             <span>
               <strong className={styles.tileTitle}>{corporate.title}</strong>
