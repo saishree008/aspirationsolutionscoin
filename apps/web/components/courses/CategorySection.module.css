@@ -32,13 +32,18 @@
   background: linear-gradient(160deg, #0e7490, #0b5e74);
 }
 
-.eyebrow {
-  margin: 0 0 14px;
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: #cdeef6;
+.icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 18px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  color: #67e8f9;
+}
+.alt .icon {
+  color: #cffafe;
 }
 
 .title {
@@ -58,13 +63,25 @@
 }
 
 .stats {
-  margin: 18px 0 0;
-  font-size: 15px;
-  font-weight: 600;
-  color: #67e8f9;
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
 }
-.alt .stats {
-  color: #cffafe;
+
+.stats span {
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  font-size: 14.5px;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.stats strong {
+  display: block;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 23.5px;
+  color: #fff;
 }
 
 .pill {
@@ -73,19 +90,29 @@
   gap: 8px;
   margin-top: 28px;
   padding: 12px 22px;
-  border: 0;
   border-radius: 999px;
   background: #67e8f9;
   color: #0e1527;
-  font: inherit;
   font-size: 16px;
   font-weight: 700;
-  cursor: pointer;
+  text-decoration: none;
   transition: background 0.2s;
 }
 .pill:hover {
   background: #a5f3fc;
 }
+.label {
+  margin: 28px 0 14px;
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #5b6478;
+}
+.content > .label:first-child {
+  margin-top: 0;
+}
+
 .grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -136,7 +163,19 @@
 }
 
 @media (max-width: 600px) {
-  .grid {
+  .label {
+  margin: 28px 0 14px;
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #5b6478;
+}
+.content > .label:first-child {
+  margin-top: 0;
+}
+
+.grid {
     grid-template-columns: 1fr;
   }
 }

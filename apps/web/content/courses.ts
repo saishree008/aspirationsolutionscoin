@@ -23,8 +23,6 @@ export type CourseCategory = {
   id: string;
   /** Name used in the category filter and as the section title. */
   name: string;
-  /** Small label above the section title, e.g. "FOR FINANCE ROLES". */
-  eyebrow: string;
   /** One line under the section title. */
   description: string;
   icon: AreaIcon;
@@ -89,12 +87,6 @@ export const coursesFilter = {
     link: { label: "Enquire", href: "#contact" },
   },
   backToTop: "Back to top",
-  /** Category panel button: shows only that category (all its courses). */
-  seeAll: "See all courses",
-  /** Category panel button when one category is already showing. */
-  showAll: "All categories",
-  /** How many courses each category shows before "See all courses". */
-  preview: 4,
 };
 
 // Same text as the homepage "Not sure?" box (content/home.ts).
@@ -108,7 +100,6 @@ export const courseActions = {
   enquire: { label: "Enquire", href: "#contact" },
   syllabus: { label: "Syllabus" },
   rowSyllabus: { label: "View syllabus" },
-  card: { syllabus: "View syllabus", enquire: "Enquire" },
 };
 
 // Grouped by the banner's areas of learning (Saishree 2026-12-21).
@@ -118,7 +109,6 @@ export const courseCategories: CourseCategory[] = [
   {
     id: "accounting-and-taxation",
     name: "Accounting & taxation",
-    eyebrow: "For finance roles",
     description: "Tally Prime, GST, income tax and TDS, the way offices use them.",
     icon: "accounting",
     // Business Accounting & Taxation is listed three times on the live site
@@ -188,7 +178,6 @@ export const courseCategories: CourseCategory[] = [
   {
     id: "computer-essentials",
     name: "Computer essentials",
-    eyebrow: "For office roles",
     description: "Windows, MS Office and the internet, from the ground up.",
     icon: "computer",
     diplomas: [
@@ -271,7 +260,6 @@ export const courseCategories: CourseCategory[] = [
   {
     id: "software-development",
     name: "Software development",
-    eyebrow: "For tech roles",
     description: "Write code and build the websites and apps businesses run on.",
     icon: "code",
     diplomas: [],
@@ -284,7 +272,6 @@ export const courseCategories: CourseCategory[] = [
   {
     id: "artificial-intelligence",
     name: "Artificial intelligence",
-    eyebrow: "For every role",
     description: "Put AI tools to work and stay ahead as jobs change.",
     icon: "ai",
     diplomas: [],
@@ -297,7 +284,6 @@ export const courseCategories: CourseCategory[] = [
   {
     id: "digital-marketing",
     name: "Digital marketing",
-    eyebrow: "For marketing roles",
     description: "Grow a brand online with social media, content and ads.",
     icon: "marketing",
     diplomas: [],
@@ -310,7 +296,6 @@ export const courseCategories: CourseCategory[] = [
   {
     id: "stenography",
     name: "Stenography",
-    eyebrow: "For secretarial roles",
     description: "Shorthand and high-speed typing for secretarial roles.",
     icon: "steno",
     diplomas: [],
@@ -323,7 +308,6 @@ export const courseCategories: CourseCategory[] = [
   {
     id: "corporate-training",
     name: "Corporate training",
-    eyebrow: "For teams",
     description: "Any of these skills, taught to your team and planned around your work.",
     icon: "corporate",
     diplomas: [],
