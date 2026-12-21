@@ -293,8 +293,3 @@ export const offerSection = {
   ],
 };
 
-// Short quote band under the trust bar (Saishree 2026-12-21).
-export const quoteBand = {
-  heading: "The best time to learn a new skill was yesterday. The next best time is today.",
-  subtitle: "Your degree opens the door. Your skills get you the job.",
-};
