@@ -1,0 +1,136 @@
+/* "Meet our founder" on the homepage (Saishree 2026-12-23). */
+
+.section {
+  padding: clamp(80px, 12vh, 128px) 0;
+  background: #fff;
+  color: #0e1527;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: clamp(260px, 26vw, 400px) minmax(0, 1fr);
+  gap: clamp(40px, 6vw, 112px);
+  align-items: center;
+}
+
+/* photo sits on a pale aqua block, offset down and left */
+.photoWrap {
+  position: relative;
+  margin: 0 0 28px 28px;
+}
+.photoWrap::before {
+  content: "";
+  position: absolute;
+  inset: 28px 28px -28px -28px;
+  border-radius: 18px;
+  background: linear-gradient(160deg, #e6f6fa, #d5eef5);
+}
+
+.photo {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.14);
+}
+
+.eyebrow {
+  margin: 0 0 14px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: #0891b2;
+}
+
+.name {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(36px, 3.4vw, 52px);
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+}
+
+.role {
+  margin: 8px 0 0;
+  font-size: 17px;
+  color: #5b6478;
+}
+
+.note {
+  max-width: 680px;
+  margin: 26px 0 0;
+  font-family: var(--font-serif);
+  font-size: clamp(20px, 1.5vw, 24px);
+  line-height: 1.55;
+  color: #1f2937;
+}
+
+.credentials {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 760px;
+  margin: 32px 0 0;
+  border-top: 1px solid #e2e8f0;
+}
+
+.credentials div {
+  padding: 18px 20px 0 0;
+}
+.credentials div + div {
+  padding-left: 20px;
+  border-left: 1px solid #e2e8f0;
+}
+
+.credentials dt {
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #0891b2;
+}
+
+.credentials dd {
+  margin: 6px 0 0;
+  font-size: 16.5px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 34px;
+  padding: 13px 22px;
+  border-radius: 8px;
+  background: #0891b2;
+  color: #fff;
+  font-size: 16.5px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.link:hover {
+  background: #0e7490;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .photoWrap {
+    width: min(320px, 78%);
+  }
+}
+
+@media (max-width: 600px) {
+  .credentials {
+    grid-template-columns: 1fr;
+  }
+  .credentials div + div {
+    padding-left: 0;
+    border-left: 0;
+  }
+}
