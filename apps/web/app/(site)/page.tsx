@@ -22,8 +22,8 @@ export default function HomePage() {
       <WhatWeOffer />
       <PopularCourses />
       <WhyChooseUs />
-      <FounderSection />
       <ReviewsBand />
+      <FounderSection />
       <ContactSection />
     </main>
   );
