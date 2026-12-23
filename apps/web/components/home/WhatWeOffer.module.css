@@ -1,5 +1,5 @@
 /* "Our programs", as in Saishree's picture (2026-12-21): light grey
-   background, sans-serif heading, three white outlined cards. */
+   background, sans-serif heading, two white outlined cards. */
 
 .section {
   background: #f7f8fa;
@@ -45,7 +45,7 @@
 
 .cards {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(16px, 1.8vw, 26px);
   margin: clamp(48px, 7vh, 72px) 0 0;
   padding: 0;

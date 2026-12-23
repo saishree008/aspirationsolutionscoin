@@ -31,20 +31,11 @@ const icons: Record<OfferIcon, React.ReactNode> = {
       <path d="M14 34h5v-5h5v-5h5v-5h5" />
     </svg>
   ),
-  team: (
-    <svg {...stroke}>
-      <circle cx="20" cy="7" r="3.2" />
-      <path d="M20 12v6M20 18l-9 6M20 18l9 6" />
-      <circle cx="10" cy="26" r="3.2" />
-      <circle cx="30" cy="26" r="3.2" />
-      <path d="M4 36c0-3.3 2.7-5 6-5s6 1.7 6 5M24 36c0-3.3 2.7-5 6-5s6 1.7 6 5" />
-    </svg>
-  ),
 };
 
 /**
  * "Our programs", as in Saishree's picture (2026-12-21): eyebrow,
- * heading and lead on the left, three white cards, two shared buttons below.
+ * heading and lead on the left, two white cards, two shared buttons below.
  */
 export function WhatWeOffer() {
   return (

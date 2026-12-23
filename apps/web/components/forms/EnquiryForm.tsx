@@ -2,14 +2,19 @@
 
 import { useState, type FormEvent } from "react";
 import { ArrowRightIcon, CheckIcon } from "@/components/ui/icons";
-import { contactSection } from "@/content/home";
+import type { contactSection } from "@/content/home";
 import styles from "./EnquiryForm.module.css";
+
+type Copy = Pick<
+  typeof contactSection,
+  "interests" | "messagePlaceholder" | "submitLabel" | "reassurance"
+>;
 
 /**
  * Enquiry form. For now it only shows the form: sending enquiries to the
  * API (POST /api/v1/enquiries) is added in Step 3.
  */
-export function EnquiryForm() {
+export function EnquiryForm({ copy }: { copy: Copy }) {
   const [interests, setInterests] = useState<string[]>([]);
 
   const toggle = (item: string) =>
@@ -37,7 +42,7 @@ export function EnquiryForm() {
         <div className={styles.label} role="group" aria-label="Interested in">
           Interested in
           <span className={`${styles.field} ${styles.chips}`}>
-            {contactSection.interests.map((item) => (
+            {copy.interests.map((item) => (
               <button
                 key={item}
                 type="button"
@@ -53,15 +58,15 @@ export function EnquiryForm() {
       </div>
       <label className={`${styles.label} ${styles.message}`}>
         Message (Optional)
-        <textarea className={styles.field} name="message" rows={2} placeholder="Tell us about your learning goals..." />
+        <textarea className={styles.field} name="message" rows={2} placeholder={copy.messagePlaceholder} />
       </label>
       <button type="submit" className={styles.submit}>
-        {contactSection.submitLabel} <ArrowRightIcon />
+        {copy.submitLabel} <ArrowRightIcon />
       </button>
       <p className={styles.note}>
         <span className={styles.noteInner}>
           <CheckIcon size={12} strokeWidth={2.8} className={styles.noteTick} />
-          {contactSection.reassurance}
+          {copy.reassurance}
         </span>
       </p>
     </form>

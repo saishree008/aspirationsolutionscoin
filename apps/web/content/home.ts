@@ -215,6 +215,7 @@ export const contactSection = {
   heading: { before: "Talk to ", accent: "our team" },
   intro: "Get expert guidance on diplomas, syllabus and placement support. Book a free 1-on-1 session.",
   interests: ["Diplomas", "Computer Skills", "Accounting", "Corporate"],
+  messagePlaceholder: "Tell us about your learning goals...",
   submitLabel: "Book a free session",
   reassurance: "No obligation · Expert guidance",
   sideHeading: "Contact & Location",
@@ -248,19 +249,20 @@ export const founderSection = {
 // "What we offer", homepage, under the trust bar. Layout from Saishree's
 // picture (2026-12-20): three program rows on the left, a deep blue panel
 // on the right.
-export type OfferIcon = "student" | "professional" | "team";
+export type OfferIcon = "student" | "professional";
 
 // "Our programs", exactly as in Saishree's picture (2026-12-21, she asked
 // for it "as is", wording included).
 export const offerSection = {
   eyebrow: "STAY AHEAD",
   heading: { before: "The market moves fast.", accent: "Don\u2019t get left behind." },
-  text: "Practical, job-ready training for students, working professionals and teams.",
+  text: "Practical, job-ready training for students and working professionals.",
   // Two shared links under the cards (Saishree 2026-12-21).
   actions: {
     primary: { label: "Talk to our team", href: "/#contact" },
     secondary: { label: "Explore our courses", href: "/courses" },
   },
+  // Corporate training moved to Our services (Saishree 2026-12-23).
   items: [
     {
       icon: "student" as OfferIcon,
@@ -273,12 +275,6 @@ export const offerSection = {
       audience: "WORKING PROFESSIONALS",
       title: "Upgrade skills without quitting your job",
       text: "Master Tally, GST, and Advanced Excel during evening or weekend sessions.",
-    },
-    {
-      icon: "team" as OfferIcon,
-      audience: "COMPANIES & TEAMS",
-      title: "Train your staff on real workplace tools",
-      text: "Custom practical training in tax, accounting, and software, at your office or our lab.",
     },
   ],
 };
