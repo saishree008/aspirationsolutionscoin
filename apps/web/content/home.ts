@@ -229,30 +229,20 @@ export const contactSection = {
 // Team section on the homepage, under "Why choose us". DUMMY DATA (Saishree asked for
 // placeholders, 2026-12-20): replace every entry with real names,
 // qualifications and experience before launch.
-export type TeamMember = {
-  name: string;
-  subjects: string;
-  qualification: string;
-  experience: string;
-  /** Square photo, shown in a circle. Leave out to show a placeholder. */
-  photo?: string;
-};
-
-export const teamSection = {
-  // Layout from Saishree's picture (2026-12-20): heading, round photos,
-  // name and role underneath. 7 placeholder people with cartoon
-  // avatars (DiceBear Avataaars, free for commercial use), to be
-  // replaced (Saishree 2026-12-20).
-  heading: "Meet our team",
-  teachers: [
-    { name: "Team member", subjects: "Tally Prime, GST and TDS trainer", qualification: "M.Com", experience: "10 years of experience", photo: "/images/home/team/member-1.jpg" },
-    { name: "Team member", subjects: "MS Office and Advanced Excel trainer", qualification: "BCA", experience: "6 years of experience", photo: "/images/home/team/member-2.jpg" },
-    { name: "Team member", subjects: "Income tax and accounting trainer", qualification: "B.Com, Tally certified", experience: "8 years of experience", photo: "/images/home/team/member-3.jpg" },
-    { name: "Team member", subjects: "Full-stack web developer", qualification: "B.E. (Computer Engineering)", experience: "7 years of experience", photo: "/images/home/team/member-4.jpg" },
-    { name: "Team member", subjects: "Python and data analytics expert", qualification: "MCA", experience: "6 years of experience", photo: "/images/home/team/member-5.jpg" },
-    { name: "Team member", subjects: "AI and machine learning engineer", qualification: "M.Tech (Computer Science)", experience: "5 years of experience", photo: "/images/home/team/member-6.jpg" },
-    { name: "Team member", subjects: "Computer basics and office management trainer", qualification: "B.Sc (Computer Science)", experience: "5 years of experience", photo: "/images/home/team/member-7.jpg" },
-  ] as TeamMember[],
+// "Meet our founder", homepage, in place of the team section
+// (Saishree 2026-12-23). Short note from the About page founder text
+// (her wording, content/about.ts), then a link to the About page.
+export const founderSection = {
+  eyebrow: "MEET OUR FOUNDER",
+  role: "Founder, Aspiration Solutions",
+  note: "Vivek Bhandari started Aspiration Solutions with one goal in mind: making practical, job-ready technology skills accessible to everyone. Every batch and lesson since has sharpened the institute, turning that vision into a trusted training hub.",
+  // From his LinkedIn profile, as on the About page.
+  credentials: [
+    { label: "Consultant", text: "Tally Prime software and TDS" },
+    { label: "Faculty", text: "Part-time, WIRC of ICAI" },
+    { label: "Alumnus", text: "Goa University" },
+  ],
+  link: { label: "Read our story", href: "/about" },
 };
 
 // "What we offer", homepage, under the trust bar. Layout from Saishree's

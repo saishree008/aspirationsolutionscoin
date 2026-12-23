@@ -1,9 +1,9 @@
 import { ContactSection } from "@/components/home/ContactSection";
+import { FounderSection } from "@/components/home/FounderSection";
 import { Hero } from "@/components/home/Hero";
 import heroStyles from "@/components/home/Hero.module.css";
 import { PopularCourses } from "@/components/home/PopularCourses";
 import { ReviewsBand } from "@/components/home/ReviewsBand";
-import { TeamSection } from "@/components/home/TeamSection";
 import { TrustBar } from "@/components/home/TrustBar";
 import { WhatWeOffer } from "@/components/home/WhatWeOffer";
 import { WhyChooseUs } from "@/components/home/WhyChooseUs";
@@ -22,7 +22,7 @@ export default function HomePage() {
       <WhatWeOffer />
       <PopularCourses />
       <WhyChooseUs />
-      <TeamSection />
+      <FounderSection />
       <ReviewsBand />
       <ContactSection />
     </main>
