@@ -7,8 +7,16 @@ import { contactSection } from "@/content/home";
 import { site } from "@/content/site";
 import styles from "./ContactSection.module.css";
 
-/** "Talk to our team": enquiry form, contact cards and map. */
-export function ContactSection() {
+type Copy = Pick<
+  typeof contactSection,
+  "eyebrow" | "intro" | "interests" | "messagePlaceholder" | "submitLabel" | "reassurance"
+>;
+
+/**
+ * "Talk to our team": enquiry form, contact cards and map. A page can pass
+ * its own wording (the Services page speaks to businesses, not students).
+ */
+export function ContactSection({ copy = contactSection }: { copy?: Copy }) {
   const { heading, map } = contactSection;
 
   return (
@@ -19,12 +27,12 @@ export function ContactSection() {
             <SectionHeading
               tone="dark"
               className={styles.heading}
-              eyebrow={contactSection.eyebrow}
+              eyebrow={copy.eyebrow}
               before={heading.before}
               accent={heading.accent}
             />
-            <p className={styles.intro}>{contactSection.intro}</p>
-            <EnquiryForm />
+            <p className={styles.intro}>{copy.intro}</p>
+            <EnquiryForm copy={copy} />
           </div>
 
           <div className={styles.side}>
