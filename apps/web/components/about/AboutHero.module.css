@@ -5,7 +5,7 @@
   position: relative;
   overflow: hidden;
   color: #fff;
-  background: #0f172a;
+  background: #12143f;
 }
 
 .photo {
@@ -27,8 +27,8 @@
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, #0f172a 0%, #0f172a 45%, rgba(15, 23, 42, 0.6) 52%, rgba(15, 23, 42, 0.12) 64%, rgba(15, 23, 42, 0) 75%),
-    linear-gradient(180deg, rgba(8, 13, 26, 0.45) 0%, rgba(8, 13, 26, 0) 24%);
+    linear-gradient(90deg, #12143f 0%, #12143f 45%, rgba(18, 20, 63, 0.6) 52%, rgba(18, 20, 63, 0.12) 64%, rgba(18, 20, 63, 0) 75%),
+    linear-gradient(180deg, rgba(9, 10, 38, 0.45) 0%, rgba(9, 10, 38, 0) 24%);
 }
 
 .body {
@@ -46,7 +46,7 @@
   font-size: 14.5px;
   font-weight: 600;
   letter-spacing: 0.12em;
-  color: #cdeef6;
+  color: #d9dcea;
 }
 
 .heading {
@@ -60,7 +60,7 @@
 
 .accent {
   display: block;
-  color: #67e8f9;
+  color: #ff9a63;
 }
 
 .subline {
@@ -68,7 +68,7 @@
   max-width: 540px;
   font-size: clamp(16.5px, 1.1vw + 1.5px, 18.5px);
   line-height: 1.65;
-  color: #dff4f9;
+  color: #e9ebf3;
 }
 
 .primary {
@@ -80,14 +80,14 @@
   padding: 0 22px;
   border-radius: 7px;
   background: #fff;
-  color: #0e7490;
+  color: #a33109;
   font-size: 16.5px;
   font-weight: 600;
   text-decoration: none;
 }
 
 .primary:hover {
-  background: #effafc;
+  background: #f4f5f9;
 }
 
 @media (max-width: 900px) {
@@ -96,6 +96,6 @@
     opacity: 0.35;
   }
   .fade {
-    background: linear-gradient(180deg, rgba(15, 23, 42, 0.82) 0%, rgba(8, 13, 26, 0.9) 100%);
+    background: linear-gradient(180deg, rgba(18, 20, 63, 0.82) 0%, rgba(9, 10, 38, 0.9) 100%);
   }
 }

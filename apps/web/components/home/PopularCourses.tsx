@@ -65,7 +65,7 @@ export function PopularCourses() {
       <Container className={styles.inner}>
         <div className={styles.head}>
           <SectionHeading
-            tone="light"
+            tone="dark"
             eyebrow={popularCourses.eyebrow}
             before={heading.before}
             accent={heading.accent}

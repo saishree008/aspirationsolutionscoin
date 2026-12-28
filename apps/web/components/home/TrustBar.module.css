@@ -2,10 +2,9 @@
    Values copied from the approved design (including how the phone
    layout actually renders there). */
 
-/* Saishree 2026-12-21: more prominent (light blue band, bigger text). */
+/* Saishree 2026-12-28: navy band (palette 25D). */
 .bar {
-  background: #eef9fb;
-  border-bottom: 1px solid #c4e8f1;
+  background: #12143f;
 }
 
 .inner {
@@ -16,7 +15,7 @@
   gap: 14px 32px;
   padding-top: clamp(22px, 4.2vh, 40px);
   padding-bottom: clamp(22px, 4.2vh, 40px);
-  color: #0e1527;
+  color: #fff;
 }
 
 .marks {
@@ -38,7 +37,7 @@
   height: 40px;
   padding: 0 11px;
   border-radius: 6px;
-  background: #0e7490;
+  background: #c93f0d;
   color: #fff;
   font: 800 16px/1 var(--font-sans);
   letter-spacing: 0.06em;
@@ -47,7 +46,7 @@
 .shield {
   width: 34px;
   height: 34px;
-  color: #0e7490;
+  color: #ff9a63;
 }
 
 .markText {
@@ -63,7 +62,7 @@
 
 .markSub {
   font-size: 14.5px;
-  color: #5b6478;
+  color: #d9dcea;
 }
 
 .rating {
@@ -94,7 +93,7 @@
 }
 
 .reviews {
-  color: #5b6478;
+  color: #d9dcea;
 }
 
 .stars {
@@ -126,7 +125,7 @@
     gap: 8px;
   }
   .mark + .mark {
-    border-left: 1px solid #c4e8f1;
+    border-left: 1px solid rgba(255, 255, 255, 0.18);
   }
   .isoBadge,
   .shield {
@@ -146,7 +145,7 @@
     gap: 4px;
     padding-top: 18px;
     margin-top: 4px;
-    border-top: 1px solid #c4e8f1;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
   }
   .googleIcon {
     width: 22px;
