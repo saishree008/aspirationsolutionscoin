@@ -1,6 +1,5 @@
 import { Container } from "@/components/layout/Container";
 import { SiteHeader } from "@/components/layout/SiteHeader";
-import { ArrowRightIcon } from "@/components/ui/icons";
 import { coursesHero } from "@/content/courses";
 import { CourseIcon } from "./CourseIcon";
 import styles from "./CoursesHero.module.css";
@@ -10,7 +9,7 @@ import styles from "./CoursesHero.module.css";
  * the areas of learning as tiles on the right (Saishree 2026-12-21).
  */
 export function CoursesHero({ courseCount }: { courseCount: number }) {
-  const { heading, facts, areas, corporate } = coursesHero;
+  const { heading, facts, areas } = coursesHero;
   const factItems = [
     { title: `${courseCount} courses`, subtitle: facts.courses.subtitle },
     facts.duration,
@@ -52,19 +51,6 @@ export function CoursesHero({ courseCount }: { courseCount: number }) {
               </a>
             );
           })}
-
-          <a href={corporate.link.href} className={`${styles.tile} ${styles.corporate}`}>
-            <span className={styles.icon}>
-              <CourseIcon icon={corporate.icon} size={20} />
-            </span>
-            <span>
-              <strong className={styles.tileTitle}>{corporate.title}</strong>
-              <span className={styles.tileText}>{corporate.text}</span>
-            </span>
-            <span className={styles.corporateLink}>
-              {corporate.link.label} <ArrowRightIcon size={15} />
-            </span>
-          </a>
         </div>
       </Container>
     </section>
