@@ -2,7 +2,7 @@
    (Saishree 2026-12-21). Colours follow the site's dark-band rule. */
 
 .section {
-  background: linear-gradient(135deg, #12143f 0%, #090a26 100%);
+  background: linear-gradient(135deg, #4a1020 0%, #2e0812 100%);
   color: #fff;
 }
 
@@ -20,7 +20,7 @@
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.14em;
-  color: #d9dcea;
+  color: #e4dada;
 }
 
 .heading {
@@ -35,7 +35,7 @@
 
 .accent {
   display: block;
-  color: #ff9a63;
+  color: #efc56c;
 }
 
 .subline {
@@ -86,7 +86,7 @@
 .num {
   font-family: var(--font-serif);
   font-size: 20px;
-  color: #ff9a63;
+  color: #efc56c;
 }
 
 .title {

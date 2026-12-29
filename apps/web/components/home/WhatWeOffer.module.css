@@ -2,7 +2,7 @@
    background, sans-serif heading, two white outlined cards. */
 
 .section {
-  background: #f5f6fa;
+  background: #faf7f6;
   color: #111827;
 }
 
@@ -16,7 +16,7 @@
   font-size: 12.5px;
   font-weight: 600;
   letter-spacing: 0.12em;
-  color: #a33109;
+  color: #744f0a;
 }
 
 /* Saishree 2026-12-21: heading in the site's serif, second sentence in
@@ -29,12 +29,12 @@
   font-size: clamp(34px, 3.4vw, 52px);
   line-height: 1.1;
   letter-spacing: -0.02em;
-  color: #10123a;
+  color: #420e1c;
 }
 
 .accent {
   display: block;
-  color: #c93f0d;
+  color: #91640f;
 }
 
 .lead {
@@ -121,22 +121,22 @@
 }
 
 .primary {
-  background: #c93f0d;
+  background: #91640f;
   color: #fff;
 }
 
 .primary:hover {
-  background: #a33109;
+  background: #744f0a;
 }
 
 .secondary {
   border: 1px solid #c9d3e3;
   background: #fff;
-  color: #10123a;
+  color: #420e1c;
 }
 
 .secondary:hover {
-  border-color: #c93f0d;
+  border-color: #91640f;
 }
 
 @media (max-width: 900px) {

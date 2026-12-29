@@ -8,7 +8,7 @@
 }
 
 /* Fixed to the top of the window. Transparent at the top of the page;
-   once scrolled it becomes a smaller solid navy bar (Saishree 2026-12-19). */
+   once scrolled it becomes a smaller solid maroon bar (Saishree 2026-12-19). */
 .fixedBar {
   position: fixed;
   z-index: 50;
@@ -56,7 +56,7 @@
 
 /* Smaller version while scrolling. */
 .scrolled {
-  background: #12143f;
+  background: #4a1020;
   box-shadow: 0 6px 24px rgba(0, 0, 0, 0.22);
 }
 .scrolled .bar {
@@ -179,7 +179,7 @@
     right: 12px;
     flex-direction: column;
     padding: 8px 20px 20px;
-    background: #12143f;
+    background: #4a1020;
     border: 1px solid rgba(255, 255, 255, 0.12);
     border-radius: 14px;
     box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);

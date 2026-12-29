@@ -13,8 +13,8 @@ import styles from "./SiteHeader.module.css";
  * On phones (760px and narrower) the navigation moves into a menu panel.
  *
  * At the top of the page it is transparent and sits on the page's
- * hero (photo or navy banner). Once the page is scrolled it stays fixed
- * at the top as a smaller, solid navy bar with a smaller logo.
+ * hero (photo or maroon banner). Once the page is scrolled it stays fixed
+ * at the top as a smaller, solid maroon bar with a smaller logo.
  */
 export function SiteHeader() {
   const [open, setOpen] = useState(false);

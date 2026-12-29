@@ -17,12 +17,12 @@
   letter-spacing: -0.015em;
 }
 
-/* On navy bands */
+/* On maroon bands */
 .dark .eyebrow {
-  color: #d9dcea;
+  color: #e4dada;
 }
 .dark .accent {
-  color: #ff9a63;
+  color: #efc56c;
 }
 .dark .heading {
   color: #fff;
@@ -31,10 +31,10 @@
 /* On light backgrounds */
 .light .eyebrow,
 .light .accent {
-  color: #c93f0d;
+  color: #91640f;
 }
 .light .heading {
-  color: #10123a;
+  color: #420e1c;
 }
 
 /* Keep the accent words on one line (used where the design does). */

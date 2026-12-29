@@ -3,7 +3,7 @@
 .section {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(135deg, #12143f 0%, #090a26 100%);
+  background: linear-gradient(135deg, #4a1020 0%, #2e0812 100%);
   color: #fff;
 }
 
@@ -38,7 +38,7 @@
   font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.12em;
-  color: #d9dcea;
+  color: #e4dada;
 }
 
 .heading {
@@ -56,7 +56,7 @@
   max-width: 640px;
   font-size: clamp(16.5px, 1.1vw + 1.5px, 18.5px);
   line-height: 1.6;
-  color: #d9dcea;
+  color: #e4dada;
 }
 
 .grid {
@@ -77,13 +77,13 @@
   border-radius: 18px;
   background: #fff;
   color: #111827;
-  box-shadow: 0 24px 50px rgba(9, 10, 38, 0.3);
+  box-shadow: 0 24px 50px rgba(46, 8, 18, 0.3);
 }
 
 .map {
   position: relative;
   height: clamp(200px, 22vw, 260px);
-  background: #e1e4ee;
+  background: #ebe4e3;
 }
 
 .map iframe {
@@ -99,8 +99,8 @@
   left: 14px;
   padding: 6px 12px;
   border-radius: 999px;
-  background: #c93f0d;
-  box-shadow: 0 6px 16px rgba(201, 63, 13, 0.35);
+  background: #91640f;
+  box-shadow: 0 6px 16px rgba(145, 100, 15, 0.35);
   font-size: 14px;
   font-weight: 600;
   color: #fff;
@@ -121,11 +121,11 @@
   font-family: var(--font-serif);
   font-size: clamp(25.5px, 2vw + 1.5px, 31.5px);
   font-weight: 500;
-  color: #10123a;
+  color: #420e1c;
 }
 
 .name svg {
-  color: #c93f0d;
+  color: #91640f;
 }
 
 .address {
@@ -159,7 +159,7 @@
 }
 
 .contact a:hover {
-  color: #c93f0d;
+  color: #91640f;
 }
 
 .actions {
@@ -184,22 +184,22 @@
 }
 
 .primary {
-  background: #c93f0d;
+  background: #91640f;
   color: #fff;
 }
 
 .primary:hover {
-  background: #a33109;
+  background: #744f0a;
 }
 
 .secondary {
   border: 1px solid #cfd8e6;
-  color: #10123a;
+  color: #420e1c;
 }
 
 .secondary:hover {
-  border-color: #c93f0d;
-  color: #c93f0d;
+  border-color: #91640f;
+  color: #91640f;
 }
 
 @media (max-width: 800px) {
