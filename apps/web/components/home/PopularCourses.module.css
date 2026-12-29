@@ -1,11 +1,11 @@
-/* "Our diplomas": burgundy band with a row of white diploma cards.
+/* "Our diplomas": white band (Saishree 2026-12-29) with a row of white diploma cards.
    Layout from Saishree's reference picture (2026-12-21), our colours. */
 
 .section {
   position: relative;
-  color: #fff;
+  color: var(--color-navy);
   overflow: hidden;
-  background: linear-gradient(180deg, #37111b 0%, #290810 100%);
+  background: #fff;
 }
 
 .inner {
@@ -36,7 +36,7 @@
 .text {
   max-width: 430px;
   margin: 0;
-  color: #e0dad8;
+  color: #4b5568;
   font-size: 17px;
   line-height: 1.6;
 }
@@ -70,6 +70,7 @@
   scroll-snap-align: start;
   border-radius: 18px;
   overflow: hidden;
+  border: 1px solid var(--color-line);
   background: #fff;
   box-shadow: 0 1px 2px rgba(43, 8, 17, 0.05), 0 10px 30px rgba(49, 10, 20, 0.08);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
