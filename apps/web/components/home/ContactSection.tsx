@@ -25,7 +25,7 @@ export function ContactSection({ copy = contactSection }: { copy?: Copy }) {
         <div className={styles.grid}>
           <div>
             <SectionHeading
-              tone="dark"
+              tone="light"
               className={styles.heading}
               eyebrow={copy.eyebrow}
               before={heading.before}

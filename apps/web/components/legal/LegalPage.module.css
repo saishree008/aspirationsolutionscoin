@@ -1,8 +1,8 @@
-/* Legal pages: deep blue strip behind the header, then very small text. */
+/* Legal pages: pale blue strip behind the header, then very small text. */
 
 .band {
-  background: linear-gradient(135deg, #310a14 0%, #1c050b 100%);
-  color: #fff;
+  background: #e4effa;
+  color: #17335a;
 }
 
 /* Leaves room for the logo, which hangs below the header bar. */
@@ -32,18 +32,18 @@
   font-family: var(--font-serif);
   font-size: 30px;
   font-weight: 500;
-  color: #fff;
+  color: #17335a;
 }
 
 .updated {
   margin: 6px 0 0;
   font-size: 12px;
-  color: #e0dad8;
+  color: #44566e;
 }
 
 .heading {
   margin: 18px 0 4px;
   font-size: 12.5px;
   font-weight: 600;
-  color: #2b0811;
+  color: #17335a;
 }

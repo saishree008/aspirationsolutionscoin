@@ -5,25 +5,25 @@
  * (docs/design/homepage-approved-canvas.html). Do not change these
  * values without design approval: they define the site's look.
  */
-/* Saishree 2026-12-29: two-colour palette "Dark burgundy & soft gold" (35B). Two
-   colours only: burgundy #310a14 / #1c050b for dark areas, gold #856123
-   (hover #6a4c19) for buttons and accents, #e6c98c = the same gold on
-   dark. Everything else is white or warm light grey. */
+/* Saishree 2026-12-29: two-colour palette "Sky & royal blue" (42).
+   All light: sky blue #e4effa (footer #d5e5f5) for the big areas with dark
+   blue text #17335a, royal blue #1f5fa8 (hover #194d89) for buttons and
+   accents, #d6e8ff on photos. Everything else is white or near white. */
 @theme {
   --font-sans: var(--font-dm-sans), system-ui, sans-serif;
   --font-serif: var(--font-newsreader), Georgia, serif;
 
-  /* Brand gold */
-  --color-brand: #856123;        /* buttons, links, heading accents */
-  --color-brand-dark: #6a4c19;   /* hover */
-  --color-brand-light: #e6c98c;  /* accents on dark bands */
-  --color-brand-tint: #f8f7f5;   /* tinted card buttons */
+  /* Royal blue */
+  --color-brand: #1f5fa8;        /* buttons, links, heading accents */
+  --color-brand-dark: #194d89;   /* hover */
+  --color-brand-light: #d6e8ff;  /* accents on photos */
+  --color-brand-tint: #eef5fc;   /* tinted card buttons */
 
-  /* Dark bands (burgundy; the token names are older) */
-  --color-navy: #2b0811;         /* headings on light */
-  --color-navy-card: #3b1620;    /* cards on burgundy */
-  --color-ink-deep: #1c050b;     /* footer */
-  --color-why: #260810;          /* why-us band */
+  /* Headings and big pale areas (the token names are older) */
+  --color-navy: #17335a;         /* headings on light */
+  --color-navy-card: #2c6db7;    /* lighter royal blue */
+  --color-ink-deep: #d5e5f5;     /* footer */
+  --color-why: #e4effa;          /* why-us band */
 
   /* Text */
   --color-ink: #111827;          /* main text on light */
@@ -32,7 +32,7 @@
   --color-subtle: #8a96ab;       /* eyebrows on light grey */
 
   /* Surfaces and lines */
-  --color-surface: #f9f7f6;      /* light grey sections */
+  --color-surface: #f6f9fc;      /* near-white sections */
   --color-surface-2: #eef2f7;
   --color-line: #e6eaf0;
   --color-line-strong: #d5d9e0;

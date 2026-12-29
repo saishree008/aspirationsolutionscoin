@@ -24,7 +24,7 @@ export function Hero() {
       </picture>
       <div aria-hidden="true" className={styles.shade} />
 
-      <SiteHeader />
+      <SiteHeader onPhoto />
 
       <Container className={styles.body}>
         <h1 className={styles.heading}>

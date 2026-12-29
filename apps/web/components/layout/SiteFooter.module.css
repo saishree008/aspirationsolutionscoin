@@ -1,8 +1,8 @@
 /* Site footer. Values copied from the approved design. */
 
 .footer {
-  background: #1c050b;
-  color: #fff;
+  background: #d5e5f5;
+  color: #17335a;
 }
 
 .inner {
@@ -26,7 +26,7 @@
   margin: 16px 0 0;
   font-size: 13.5px;
   line-height: 1.6;
-  color: #e0dad8;
+  color: #44566e;
   max-width: 22em;
 }
 
@@ -34,7 +34,7 @@
   margin: 0 0 14px;
   font-size: 15px;
   font-weight: 600;
-  color: #fff;
+  color: #17335a;
 }
 
 .links {
@@ -45,12 +45,12 @@
 }
 
 .links a {
-  color: #e0dad8;
+  color: #44566e;
   text-decoration: none;
 }
 
 .links a:hover {
-  color: #fff;
+  color: #17335a;
 }
 
 /* Icons only, side by side (Saishree 2026-12-21). */
@@ -92,9 +92,9 @@
   gap: 12px;
   margin-top: 44px;
   padding-top: 18px;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 1px solid rgba(31, 95, 168, 0.2);
   font-size: 13px;
-  color: #e0dad8;
+  color: #44566e;
 }
 
 .legal {
@@ -103,7 +103,7 @@
 }
 
 .legal a {
-  color: #e0dad8;
+  color: #44566e;
   text-decoration: none;
 }
 

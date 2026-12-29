@@ -12,7 +12,7 @@ export function SiteFooter() {
       <Container className={styles.inner}>
         <div className={styles.grid}>
           <div>
-            <Image src="/images/brand/logo-white.png" alt={site.name} width={223} height={168} className={styles.logo} />
+            <Image src="/images/brand/logo-dark.png" alt={site.name} width={223} height={168} className={styles.logo} />
             <p className={styles.tagline}>{site.tagline}</p>
           </div>
           <div>
