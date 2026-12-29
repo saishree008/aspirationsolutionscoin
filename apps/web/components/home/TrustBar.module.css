@@ -2,9 +2,9 @@
    Values copied from the approved design (including how the phone
    layout actually renders there). */
 
-/* Saishree 2026-12-29: maroon band (palette 35). */
+/* Saishree 2026-12-29: wine red band (palette 35A). */
 .bar {
-  background: #4a1020;
+  background: #6e1029;
 }
 
 .inner {
@@ -37,7 +37,7 @@
   height: 40px;
   padding: 0 11px;
   border-radius: 6px;
-  background: #91640f;
+  background: #9c6500;
   color: #fff;
   font: 800 16px/1 var(--font-sans);
   letter-spacing: 0.06em;
@@ -46,7 +46,7 @@
 .shield {
   width: 34px;
   height: 34px;
-  color: #efc56c;
+  color: #ffcf5c;
 }
 
 .markText {
@@ -62,7 +62,7 @@
 
 .markSub {
   font-size: 14.5px;
-  color: #e4dada;
+  color: #eadbdd;
 }
 
 .rating {
@@ -93,7 +93,7 @@
 }
 
 .reviews {
-  color: #e4dada;
+  color: #eadbdd;
 }
 
 .stars {

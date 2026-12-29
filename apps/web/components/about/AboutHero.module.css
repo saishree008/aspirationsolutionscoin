@@ -1,11 +1,11 @@
-/* About banner: dark maroon on the left, photo on the right half fading
+/* About banner: dark wine red on the left, photo on the right half fading
    into it (Saishree's picture, 2026-12-20). The white header sits on top. */
 
 .hero {
   position: relative;
   overflow: hidden;
   color: #fff;
-  background: #4a1020;
+  background: #6e1029;
 }
 
 .photo {
@@ -21,14 +21,14 @@
   object-position: 55% 45%;
 }
 
-/* Soft fade from the maroon into the photo, plus a light shade at the top
+/* Soft fade from the wine red into the photo, plus a light shade at the top
    so the header links stay readable over the photo. */
 .fade {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, #4a1020 0%, #4a1020 45%, rgba(74, 16, 32, 0.6) 52%, rgba(74, 16, 32, 0.12) 64%, rgba(74, 16, 32, 0) 75%),
-    linear-gradient(180deg, rgba(46, 8, 18, 0.45) 0%, rgba(46, 8, 18, 0) 24%);
+    linear-gradient(90deg, #6e1029 0%, #6e1029 45%, rgba(110, 16, 41, 0.6) 52%, rgba(110, 16, 41, 0.12) 64%, rgba(110, 16, 41, 0) 75%),
+    linear-gradient(180deg, rgba(76, 9, 25, 0.45) 0%, rgba(76, 9, 25, 0) 24%);
 }
 
 .body {
@@ -46,7 +46,7 @@
   font-size: 14.5px;
   font-weight: 600;
   letter-spacing: 0.12em;
-  color: #e4dada;
+  color: #eadbdd;
 }
 
 .heading {
@@ -60,7 +60,7 @@
 
 .accent {
   display: block;
-  color: #efc56c;
+  color: #ffcf5c;
 }
 
 .subline {
@@ -68,7 +68,7 @@
   max-width: 540px;
   font-size: clamp(16.5px, 1.1vw + 1.5px, 18.5px);
   line-height: 1.65;
-  color: #f0eae9;
+  color: #f4ebeb;
 }
 
 .primary {
@@ -80,14 +80,14 @@
   padding: 0 22px;
   border-radius: 7px;
   background: #fff;
-  color: #744f0a;
+  color: #7d5100;
   font-size: 16.5px;
   font-weight: 600;
   text-decoration: none;
 }
 
 .primary:hover {
-  background: #f9f7f5;
+  background: #fbf7f7;
 }
 
 @media (max-width: 900px) {
@@ -96,6 +96,6 @@
     opacity: 0.35;
   }
   .fade {
-    background: linear-gradient(180deg, rgba(74, 16, 32, 0.82) 0%, rgba(46, 8, 18, 0.9) 100%);
+    background: linear-gradient(180deg, rgba(110, 16, 41, 0.82) 0%, rgba(76, 9, 25, 0.9) 100%);
   }
 }

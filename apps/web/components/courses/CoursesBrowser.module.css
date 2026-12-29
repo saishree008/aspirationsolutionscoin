@@ -2,7 +2,7 @@
    the fixed header, then the category sections (design B). */
 
 .band {
-  background: #faf7f6;
+  background: #fbf8f7;
   color: #111827;
 }
 
@@ -42,7 +42,7 @@
   position: relative;
   display: flex;
   align-items: center;
-  color: #91640f;
+  color: #9c6500;
 }
 
 .select select {
@@ -56,11 +56,11 @@
   font: inherit;
   font-size: 16.5px;
   font-weight: 500;
-  color: #420e1c;
+  color: #640e24;
   cursor: pointer;
 }
 .select select:focus-visible {
-  outline: 2px solid #91640f;
+  outline: 2px solid #9c6500;
   outline-offset: 1px;
 }
 
@@ -77,7 +77,7 @@
   color: #5b6478;
 }
 .count strong {
-  color: #420e1c;
+  color: #640e24;
 }
 
 .clear {
@@ -87,7 +87,7 @@
   font: inherit;
   font-size: 15.5px;
   font-weight: 600;
-  color: #91640f;
+  color: #9c6500;
   cursor: pointer;
 }
 
@@ -109,7 +109,7 @@
   font-family: var(--font-serif);
   font-weight: 500;
   font-size: 31.5px;
-  color: #420e1c;
+  color: #640e24;
 }
 
 .soonText {
@@ -139,24 +139,24 @@
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: #f9f7f5;
-  color: #91640f;
+  background: #fbf7f7;
+  color: #9c6500;
 }
 
 .soonPill {
   align-self: flex-start;
   padding: 4px 9px;
   border-radius: 99px;
-  background: #f9f7f5;
+  background: #fbf7f7;
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.1em;
-  color: #91640f;
+  color: #9c6500;
 }
 
 .soonTitle {
   font-size: 18.5px;
-  color: #420e1c;
+  color: #640e24;
 }
 
 .soonDesc {
@@ -172,7 +172,7 @@
   margin-top: auto;
   font-size: 15.5px;
   font-weight: 600;
-  color: #91640f;
+  color: #9c6500;
   text-decoration: none;
 }
 
@@ -185,7 +185,7 @@
   margin-top: 14px;
   padding: 24px 28px;
   border-radius: 14px;
-  background: linear-gradient(135deg, #4a1020, #2e0812);
+  background: linear-gradient(135deg, #6e1029, #4c0919);
   color: #fff;
   scroll-margin-top: calc(var(--header-compact) + 96px);
 }
@@ -198,7 +198,7 @@
   height: 48px;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.14);
-  color: #efc56c;
+  color: #ffcf5c;
 }
 
 .corporateBody {
@@ -220,7 +220,7 @@
   padding: 12px 18px;
   border-radius: 7px;
   background: #fff;
-  color: #4a1020;
+  color: #6e1029;
   font-size: 15.5px;
   font-weight: 600;
   text-decoration: none;
@@ -247,8 +247,8 @@
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: #f9f7f5;
-  color: #91640f;
+  background: #fbf7f7;
+  color: #9c6500;
 }
 
 .helpBody {
@@ -259,7 +259,7 @@
   display: block;
   font-size: 18.5px;
   font-weight: 600;
-  color: #420e1c;
+  color: #640e24;
 }
 
 .helpText {
@@ -275,7 +275,7 @@
   gap: 8px;
   padding: 12px 20px;
   border-radius: 7px;
-  background: #91640f;
+  background: #9c6500;
   color: #fff;
   font-size: 16px;
   font-weight: 600;
@@ -283,7 +283,7 @@
   white-space: nowrap;
 }
 .helpButton:hover {
-  background: #744f0a;
+  background: #7d5100;
 }
 
 @media (max-width: 900px) {

@@ -2,7 +2,7 @@
    Saishree's reference picture. */
 
 .section {
-  background: linear-gradient(180deg, #f5f1ef 0%, #ebe4e3 100%);
+  background: linear-gradient(180deg, #f8f2f1 0%, #f0e4e5 100%);
   color: #111827;
 }
 
@@ -23,7 +23,7 @@
   font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.12em;
-  color: #91640f;
+  color: #9c6500;
 }
 
 .heading {
@@ -33,7 +33,7 @@
   font-size: clamp(31.5px, 3vw + 1.5px, 45.5px);
   line-height: 1.1;
   letter-spacing: -0.015em;
-  color: #420e1c;
+  color: #640e24;
 }
 
 .all {
@@ -43,12 +43,12 @@
   gap: 6px;
   font-size: 16px;
   font-weight: 600;
-  color: #420e1c;
+  color: #640e24;
   text-decoration: none;
 }
 
 .all:hover {
-  color: #91640f;
+  color: #9c6500;
 }
 
 .ticks {
@@ -69,7 +69,7 @@
 }
 
 .ticks svg {
-  color: #91640f;
+  color: #9c6500;
 }
 
 .cards {
@@ -99,8 +99,8 @@
   width: 52px;
   height: 52px;
   border-radius: 50%;
-  background: #f9f7f5;
-  color: #91640f;
+  background: #fbf7f7;
+  color: #9c6500;
 }
 
 .cardTitle {
@@ -108,7 +108,7 @@
   font-size: 18px;
   font-weight: 600;
   line-height: 1.3;
-  color: #420e1c;
+  color: #640e24;
 }
 
 .cardText {
@@ -126,7 +126,7 @@
   margin-top: 14px;
   font-size: 15px;
   font-weight: 600;
-  color: #91640f;
+  color: #9c6500;
   text-decoration: none;
 }
 

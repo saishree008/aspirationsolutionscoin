@@ -1,4 +1,4 @@
-/* Services page (Saishree 2026-12-23), in the site's maroon and
+/* Services page (Saishree 2026-12-23), in the site's wine red and
    gold colours. */
 
 /* ---- Banner ---- */
@@ -7,7 +7,7 @@
   color: #fff;
   background:
     radial-gradient(900px 520px at 100% 0%, rgba(255, 255, 255, 0.08), transparent 70%),
-    linear-gradient(135deg, #4a1020 0%, #2e0812 100%);
+    linear-gradient(135deg, #6e1029 0%, #4c0919 100%);
 }
 
 .heroBody {
@@ -28,11 +28,11 @@
 }
 
 .eyebrow {
-  color: #e4dada;
+  color: #eadbdd;
 }
 
 .eyebrowLight {
-  color: #744f0a;
+  color: #7d5100;
 }
 
 .heading {
@@ -46,7 +46,7 @@
 
 .accent {
   display: block;
-  color: #efc56c;
+  color: #ffcf5c;
 }
 
 .subline {
@@ -65,7 +65,7 @@
   margin-top: 34px;
   padding: 0 26px;
   border-radius: 8px;
-  background: #91640f;
+  background: #9c6500;
   color: #fff;
   font-size: 16.5px;
   font-weight: 600;
@@ -74,7 +74,7 @@
 }
 
 .button:hover {
-  background: #744f0a;
+  background: #7d5100;
 }
 
 .jump {
@@ -99,7 +99,7 @@
 
 .jump svg {
   flex: none;
-  color: #efc56c;
+  color: #ffcf5c;
 }
 
 .jump .jumpArrow {
@@ -109,7 +109,7 @@
 
 .jump a:hover,
 .jump a:hover .jumpArrow {
-  color: #efc56c;
+  color: #ffcf5c;
 }
 
 /* ---- Four Tally services ---- */
@@ -143,8 +143,8 @@
   width: 60px;
   height: 60px;
   border-radius: 14px;
-  background: #f5f1ef;
-  color: #744f0a;
+  background: #f8f2f1;
+  color: #7d5100;
 }
 
 .title {
@@ -154,7 +154,7 @@
   font-size: clamp(28px, 2.4vw, 38px);
   line-height: 1.15;
   letter-spacing: -0.01em;
-  color: #420e1c;
+  color: #640e24;
 }
 
 .text {
@@ -173,7 +173,7 @@
   list-style: none;
   font-size: 17px;
   line-height: 1.4;
-  color: #602d3b;
+  color: #7f2d43;
 }
 
 .points li {
@@ -185,7 +185,7 @@
 .points svg {
   flex: none;
   margin-top: 4px;
-  color: #91640f;
+  color: #9c6500;
 }
 
 /* ---- Shared by the sections below ---- */
@@ -196,11 +196,11 @@
   font-size: clamp(34px, 3.4vw, 52px);
   line-height: 1.1;
   letter-spacing: -0.02em;
-  color: #420e1c;
+  color: #640e24;
 }
 
 .sectionHeading span {
-  color: #91640f;
+  color: #9c6500;
 }
 
 .lead {
@@ -212,7 +212,7 @@
 
 /* ---- Tally on cloud ---- */
 .cloud {
-  background: linear-gradient(160deg, #f5f1ef, #ebe4e3);
+  background: linear-gradient(160deg, #f8f2f1, #f0e4e5);
   padding-block: clamp(80px, 12vh, 136px);
 }
 
@@ -230,7 +230,7 @@
 /* darker gold, so it stays easy to read on the grey band */
 .cloud .sectionHeading span,
 .cloud .points svg {
-  color: #744f0a;
+  color: #7d5100;
 }
 
 .twoCol {
@@ -265,7 +265,7 @@
   font-size: 19px;
   font-weight: 600;
   line-height: 1.35;
-  color: #420e1c;
+  color: #640e24;
 }
 
 .features {
@@ -278,7 +278,7 @@
 .features dt {
   font-size: 18px;
   font-weight: 600;
-  color: #420e1c;
+  color: #640e24;
 }
 
 .features dd {
@@ -290,7 +290,7 @@
 
 /* ---- Corporate training ---- */
 .training {
-  background: #faf7f6;
+  background: #fbf8f7;
   padding-block: clamp(80px, 12vh, 136px);
 }
 
