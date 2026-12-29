@@ -15,8 +15,8 @@
 }
 
 .alt {
-  background: #faf7f6;
-  box-shadow: 0 0 0 100vmax #faf7f6;
+  background: #fbf8f7;
+  box-shadow: 0 0 0 100vmax #fbf8f7;
 }
 
 .panel {
@@ -25,11 +25,11 @@
   align-items: flex-start;
   padding: clamp(32px, 3vw, 44px) clamp(26px, 2.4vw, 36px);
   border-radius: 18px;
-  background: linear-gradient(160deg, #4a1020, #2e0812);
+  background: linear-gradient(160deg, #6e1029, #4c0919);
   color: #fff;
 }
 .alt .panel {
-  background: linear-gradient(160deg, #6b1a30, #54132a);
+  background: linear-gradient(160deg, #8a1c39, #741530);
 }
 
 .icon {
@@ -40,10 +40,10 @@
   margin-bottom: 18px;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.12);
-  color: #efc56c;
+  color: #ffcf5c;
 }
 .alt .icon {
-  color: #efc56c;
+  color: #ffcf5c;
 }
 
 .title {
@@ -91,15 +91,15 @@
   margin-top: 28px;
   padding: 12px 22px;
   border-radius: 999px;
-  background: #efc56c;
-  color: #420e1c;
+  background: #ffcf5c;
+  color: #640e24;
   font-size: 16px;
   font-weight: 700;
   text-decoration: none;
   transition: background 0.2s;
 }
 .pill:hover {
-  background: #f4d698;
+  background: #ffdd8d;
 }
 .label {
   margin: 28px 0 14px;
@@ -145,7 +145,7 @@
   gap: 8px;
   padding: 11px 18px;
   border-radius: 7px;
-  background: #91640f;
+  background: #9c6500;
   color: #fff;
   font-size: 16px;
   font-weight: 600;
@@ -153,7 +153,7 @@
   white-space: nowrap;
 }
 .emptyButton:hover {
-  background: #744f0a;
+  background: #7d5100;
 }
 
 @media (max-width: 900px) {

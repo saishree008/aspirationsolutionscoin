@@ -1,11 +1,11 @@
-/* "Our diplomas": maroon band with a row of white diploma cards.
+/* "Our diplomas": wine red band with a row of white diploma cards.
    Layout from Saishree's reference picture (2026-12-21), our colours. */
 
 .section {
   position: relative;
   color: #fff;
   overflow: hidden;
-  background: linear-gradient(180deg, #4f1727 0%, #3f0d1a 100%);
+  background: linear-gradient(180deg, #72172f 0%, #600d23 100%);
 }
 
 .inner {
@@ -36,7 +36,7 @@
 .text {
   max-width: 430px;
   margin: 0;
-  color: #e4dada;
+  color: #eadbdd;
   font-size: 17px;
   line-height: 1.6;
 }
@@ -71,12 +71,12 @@
   border-radius: 18px;
   overflow: hidden;
   background: #fff;
-  box-shadow: 0 1px 2px rgba(66, 14, 28, 0.05), 0 10px 30px rgba(74, 16, 32, 0.08);
+  box-shadow: 0 1px 2px rgba(100, 14, 36, 0.05), 0 10px 30px rgba(110, 16, 41, 0.08);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 .card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 2px 4px rgba(66, 14, 28, 0.06), 0 18px 40px rgba(74, 16, 32, 0.14);
+  box-shadow: 0 2px 4px rgba(100, 14, 36, 0.06), 0 18px 40px rgba(110, 16, 41, 0.14);
 }
 
 .photo {
@@ -104,8 +104,8 @@
   height: 76px;
   border-radius: 50%;
   background: #fff;
-  color: #4a1020;
-  box-shadow: 0 6px 16px rgba(74, 16, 32, 0.14);
+  color: #6e1029;
+  box-shadow: 0 6px 16px rgba(110, 16, 41, 0.14);
 }
 
 .body {
@@ -124,7 +124,7 @@
 
 .title {
   margin: 0 0 16px;
-  color: #420e1c;
+  color: #640e24;
   font-size: 19px;
   font-weight: 600;
   line-height: 1.4;
@@ -136,8 +136,8 @@
   margin-bottom: 20px;
   padding: 6px 14px;
   border-radius: 999px;
-  background: #f5f1ef;
-  color: #4a1020;
+  background: #f8f2f1;
+  color: #6e1029;
   font-size: 13.5px;
   font-weight: 500;
   line-height: 1.4;
@@ -149,7 +149,7 @@
   margin: auto 0 22px;
   padding: 0;
   list-style: none;
-  color: #602d3b;
+  color: #7f2d43;
   font-size: 15.5px;
 }
 .meta li {
@@ -186,21 +186,21 @@
 
 .view {
   border: 1px solid #c3cee3;
-  color: #420e1c;
+  color: #640e24;
 }
 .view:hover {
-  border-color: #4a1020;
-  color: #4a1020;
+  border-color: #6e1029;
+  color: #6e1029;
 }
 
 .syllabus {
-  border: 1px solid #91640f;
-  background: #91640f;
+  border: 1px solid #9c6500;
+  background: #9c6500;
   color: #fff;
 }
 .syllabus:hover {
-  border-color: #744f0a;
-  background: #744f0a;
+  border-color: #7d5100;
+  background: #7d5100;
 }
 
 .arrow {
@@ -213,8 +213,8 @@
   border: 0;
   border-radius: 50%;
   background: #fff;
-  color: #4a1020;
-  box-shadow: 0 6px 18px rgba(74, 16, 32, 0.18);
+  color: #6e1029;
+  box-shadow: 0 6px 18px rgba(110, 16, 41, 0.18);
   cursor: pointer;
 }
 .next {

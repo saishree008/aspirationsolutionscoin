@@ -17,7 +17,7 @@
   font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.12em;
-  color: #91640f;
+  color: #9c6500;
 }
 
 .heading {
@@ -27,7 +27,7 @@
   font-size: clamp(31.5px, 3vw + 1.5px, 45.5px);
   line-height: 1.1;
   letter-spacing: -0.015em;
-  color: #420e1c;
+  color: #640e24;
 }
 
 .subline {
@@ -72,7 +72,7 @@
   font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #91640f;
+  color: #9c6500;
 }
 
 .title {
@@ -80,7 +80,7 @@
   font-size: clamp(18.5px, 1.3vw + 1.5px, 20.5px);
   font-weight: 600;
   line-height: 1.35;
-  color: #420e1c;
+  color: #640e24;
 }
 
 .text {
@@ -106,10 +106,10 @@
 .more {
   min-height: 46px;
   padding: 0 24px;
-  border: 1px solid #4a1020;
+  border: 1px solid #6e1029;
   border-radius: 7px;
   background: #fff;
-  color: #4a1020;
+  color: #6e1029;
   font: inherit;
   font-size: 16px;
   font-weight: 600;
@@ -117,7 +117,7 @@
 }
 
 .more:hover {
-  background: #4a1020;
+  background: #6e1029;
   color: #fff;
 }
 

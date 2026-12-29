@@ -6,9 +6,9 @@ import { aboutHero } from "@/content/about";
 import styles from "./AboutHero.module.css";
 
 /**
- * About banner, from Saishree's picture (2026-12-20): dark maroon on the
+ * About banner, from Saishree's picture (2026-12-20): dark wine red on the
  * left with eyebrow, heading, text and one button; the photo fills the
- * right half and fades into the maroon.
+ * right half and fades into the wine red.
  */
 export function AboutHero() {
   const { eyebrow, headingLines, image } = aboutHero;
