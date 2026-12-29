@@ -3,7 +3,7 @@ import { ArrowRightIcon, ChatIcon } from "@/components/ui/icons";
 import { aboutCta } from "@/content/about";
 import styles from "./AboutCta.module.css";
 
-/** Closing wine red band with an Enquire Now button. */
+/** Closing burgundy band with an Enquire Now button. */
 export function AboutCta() {
   return (
     <section className={styles.section}>

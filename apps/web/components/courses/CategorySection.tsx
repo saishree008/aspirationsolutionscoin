@@ -6,7 +6,7 @@ import styles from "./CategorySection.module.css";
 
 /**
  * One category row, styled after Saishree's Canva picture (2026-12-21):
- * a tall coloured panel on the left (wine red, lighter wine red on alternate rows) and
+ * a tall coloured panel on the left (burgundy, lighter burgundy on alternate rows) and
  * white course cards in 2 columns on the right. Text is unchanged from
  * design B: name, description, counts, Back to top; diplomas first, then
  * 1-month courses. Areas with no courses show an enquiry box.
