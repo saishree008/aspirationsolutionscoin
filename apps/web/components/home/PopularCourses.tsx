@@ -84,11 +84,11 @@ export function PopularCourses() {
                     alt=""
                     width={course.image.width}
                     height={course.image.height}
-                    sizes="(max-width: 640px) 82vw, (max-width: 1100px) 44vw, 360px"
+                    sizes="(max-width: 640px) 64vw, (max-width: 1100px) 36vw, 300px"
                     quality={85}
                   />
                   <span className={styles.badge} aria-hidden="true">
-                    <CourseIcon icon={course.icon} size={26} />
+                    <CourseIcon icon={course.icon} size={21} />
                   </span>
                 </div>
                 <div className={styles.body}>
@@ -97,10 +97,10 @@ export function PopularCourses() {
                   <span className={styles.pill}>{course.focus}</span>
                   <ul className={styles.meta}>
                     <li>
-                      <CertificateIcon size={20} /> {popularCourses.typeLabel}
+                      <CertificateIcon size={18} /> {popularCourses.typeLabel}
                     </li>
                     <li>
-                      <CalendarIcon size={20} /> {course.duration}
+                      <CalendarIcon size={18} /> {course.duration}
                     </li>
                   </ul>
                   <div className={styles.actions}>
