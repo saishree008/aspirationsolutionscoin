@@ -13,10 +13,11 @@ import styles from "./SiteHeader.module.css";
  * On phones (760px and narrower) the navigation moves into a menu panel.
  *
  * At the top of the page it is transparent and sits on the page's
- * hero (photo or burgundy banner). Once the page is scrolled it stays fixed
- * at the top as a smaller, solid burgundy bar with a smaller logo.
+ * hero: dark blue text on the pale banners, white text on a photo
+ * (`onPhoto`, homepage). Once the page is scrolled it stays fixed at the
+ * top as a smaller, solid white bar with a smaller, dark blue logo.
  */
-export function SiteHeader() {
+export function SiteHeader({ onPhoto = false }: { onPhoto?: boolean }) {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const close = () => setOpen(false);
@@ -33,17 +34,27 @@ export function SiteHeader() {
       {/* The outer header keeps the bar's space in the page, so nothing
           moves when the bar itself is fixed to the top of the window. */}
       <header className={styles.header}>
-        <div className={`${styles.fixedBar} ${scrolled ? styles.scrolled : ""}`}>
+        <div className={`${styles.fixedBar} ${scrolled ? styles.scrolled : onPhoto ? styles.onPhoto : ""}`}>
           <Container className={styles.bar}>
             <Link href="/" aria-label={`${site.name} home`} className={styles.logoLink}>
               <Image
-                src="/images/brand/logo-white.png"
+                src="/images/brand/logo-dark.png"
                 alt={site.logoAlt}
                 width={223}
                 height={168}
-                priority
-                className={styles.logo}
+                priority={!onPhoto}
+                className={`${styles.logo} ${styles.logoDark}`}
               />
+              {onPhoto && (
+                <Image
+                  src="/images/brand/logo-white.png"
+                  alt={site.logoAlt}
+                  width={223}
+                  height={168}
+                  priority
+                  className={`${styles.logo} ${styles.logoWhite}`}
+                />
+              )}
             </Link>
 
             <nav aria-label="Main" className={styles.nav}>

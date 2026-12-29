@@ -17,12 +17,12 @@
   letter-spacing: -0.015em;
 }
 
-/* On burgundy bands */
+/* On dark areas or photos */
 .dark .eyebrow {
-  color: #e0dad8;
+  color: #c9dcf2;
 }
 .dark .accent {
-  color: #e6c98c;
+  color: #d6e8ff;
 }
 .dark .heading {
   color: #fff;
@@ -31,10 +31,10 @@
 /* On light backgrounds */
 .light .eyebrow,
 .light .accent {
-  color: #856123;
+  color: #1f5fa8;
 }
 .light .heading {
-  color: #2b0811;
+  color: #17335a;
 }
 
 /* Keep the accent words on one line (used where the design does). */

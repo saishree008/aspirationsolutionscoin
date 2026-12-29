@@ -2,7 +2,7 @@
    Saishree's reference picture. */
 
 .section {
-  background: linear-gradient(180deg, #f4f1ee 0%, #e8e3e1 100%);
+  background: linear-gradient(180deg, #eef5fc 0%, #e0ebf6 100%);
   color: #111827;
 }
 
@@ -23,7 +23,7 @@
   font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.12em;
-  color: #856123;
+  color: #1f5fa8;
 }
 
 .heading {
@@ -33,7 +33,7 @@
   font-size: clamp(31.5px, 3vw + 1.5px, 45.5px);
   line-height: 1.1;
   letter-spacing: -0.015em;
-  color: #2b0811;
+  color: #17335a;
 }
 
 .all {
@@ -43,12 +43,12 @@
   gap: 6px;
   font-size: 16px;
   font-weight: 600;
-  color: #2b0811;
+  color: #17335a;
   text-decoration: none;
 }
 
 .all:hover {
-  color: #856123;
+  color: #1f5fa8;
 }
 
 .ticks {
@@ -69,7 +69,7 @@
 }
 
 .ticks svg {
-  color: #856123;
+  color: #1f5fa8;
 }
 
 .cards {
@@ -99,8 +99,8 @@
   width: 52px;
   height: 52px;
   border-radius: 50%;
-  background: #f8f7f5;
-  color: #856123;
+  background: #eef5fc;
+  color: #1f5fa8;
 }
 
 .cardTitle {
@@ -108,7 +108,7 @@
   font-size: 18px;
   font-weight: 600;
   line-height: 1.3;
-  color: #2b0811;
+  color: #17335a;
 }
 
 .cardText {
@@ -126,7 +126,7 @@
   margin-top: 14px;
   font-size: 15px;
   font-weight: 600;
-  color: #856123;
+  color: #1f5fa8;
   text-decoration: none;
 }
 

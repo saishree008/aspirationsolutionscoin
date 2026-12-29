@@ -5,7 +5,7 @@ import { CourseIcon } from "./CourseIcon";
 import styles from "./CoursesHero.module.css";
 
 /**
- * Deep blue page banner: site header, then heading + facts on the left and
+ * Pale blue page banner: site header, then heading + facts on the left and
  * the areas of learning as tiles on the right (Saishree 2026-12-21).
  */
 export function CoursesHero({ courseCount }: { courseCount: number }) {

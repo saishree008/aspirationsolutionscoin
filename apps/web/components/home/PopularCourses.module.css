@@ -72,12 +72,12 @@
   overflow: hidden;
   border: 1px solid var(--color-line);
   background: #fff;
-  box-shadow: 0 1px 2px rgba(43, 8, 17, 0.05), 0 10px 30px rgba(49, 10, 20, 0.08);
+  box-shadow: 0 1px 2px rgba(23, 51, 90, 0.05), 0 10px 30px rgba(23, 51, 90, 0.08);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 .card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 2px 4px rgba(43, 8, 17, 0.06), 0 18px 40px rgba(49, 10, 20, 0.14);
+  box-shadow: 0 2px 4px rgba(23, 51, 90, 0.06), 0 18px 40px rgba(23, 51, 90, 0.14);
 }
 
 .photo {
@@ -105,8 +105,8 @@
   height: 76px;
   border-radius: 50%;
   background: #fff;
-  color: #310a14;
-  box-shadow: 0 6px 16px rgba(49, 10, 20, 0.14);
+  color: #1f5fa8;
+  box-shadow: 0 6px 16px rgba(23, 51, 90, 0.14);
 }
 
 .body {
@@ -125,7 +125,7 @@
 
 .title {
   margin: 0 0 16px;
-  color: #2b0811;
+  color: #17335a;
   font-size: 19px;
   font-weight: 600;
   line-height: 1.4;
@@ -137,8 +137,8 @@
   margin-bottom: 20px;
   padding: 6px 14px;
   border-radius: 999px;
-  background: #f4f1ee;
-  color: #310a14;
+  background: #eef5fc;
+  color: #1f5fa8;
   font-size: 13.5px;
   font-weight: 500;
   line-height: 1.4;
@@ -150,7 +150,7 @@
   margin: auto 0 22px;
   padding: 0;
   list-style: none;
-  color: #4a2730;
+  color: #2f4a6e;
   font-size: 15.5px;
 }
 .meta li {
@@ -187,21 +187,21 @@
 
 .view {
   border: 1px solid #c3cee3;
-  color: #2b0811;
+  color: #17335a;
 }
 .view:hover {
-  border-color: #310a14;
-  color: #310a14;
+  border-color: #1f5fa8;
+  color: #1f5fa8;
 }
 
 .syllabus {
-  border: 1px solid #856123;
-  background: #856123;
+  border: 1px solid #1f5fa8;
+  background: #1f5fa8;
   color: #fff;
 }
 .syllabus:hover {
-  border-color: #6a4c19;
-  background: #6a4c19;
+  border-color: #194d89;
+  background: #194d89;
 }
 
 .arrow {
@@ -214,8 +214,8 @@
   border: 0;
   border-radius: 50%;
   background: #fff;
-  color: #310a14;
-  box-shadow: 0 6px 18px rgba(49, 10, 20, 0.18);
+  color: #1f5fa8;
+  box-shadow: 0 6px 18px rgba(23, 51, 90, 0.18);
   cursor: pointer;
 }
 .next {

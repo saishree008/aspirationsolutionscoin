@@ -12,8 +12,8 @@
   gap: clamp(16px, 2.4vw, 32px);
   padding: clamp(24px, 3vw, 40px) clamp(24px, 3.4vw, 48px);
   border-radius: 14px;
-  background: linear-gradient(90deg, #310a14 0%, #1c050b 100%);
-  color: #fff;
+  background: #e4effa;
+  color: #17335a;
 }
 
 .icon {
@@ -24,8 +24,8 @@
   width: 60px;
   height: 60px;
   border-radius: 12px;
-  background: rgba(255, 255, 255, 0.1);
-  color: #e6c98c;
+  background: #fff;
+  color: #1f5fa8;
 }
 
 .copy {
@@ -43,7 +43,7 @@
 .text {
   margin: 6px 0 0;
   font-size: clamp(16px, 1.1vw + 1.5px, 17.5px);
-  color: #eeeae7;
+  color: #44566e;
 }
 
 .button {
@@ -54,15 +54,15 @@
   min-height: 48px;
   padding: 0 22px;
   border-radius: 7px;
-  background: #e6c98c;
-  color: #2b0811;
+  background: #1f5fa8;
+  color: #fff;
   font-size: 16.5px;
   font-weight: 600;
   text-decoration: none;
 }
 
 .button:hover {
-  background: #eed9ae;
+  background: #194d89;
 }
 
 @media (max-width: 760px) {

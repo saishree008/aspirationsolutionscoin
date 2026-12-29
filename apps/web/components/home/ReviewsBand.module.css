@@ -2,8 +2,8 @@
    Values copied from the approved design. */
 
 .section {
-  /* Light grey, between the burgundy sections (palette 35B). */
-  background: linear-gradient(180deg, #f8f7f5 0%, #f4f1ee 100%);
+  /* Very light blue (palette 42). */
+  background: linear-gradient(180deg, #fff 0%, #f6f9fc 100%);
   color: #111827;
   overflow: hidden;
 }
@@ -33,7 +33,7 @@
   background: #fff;
   border: 1px solid #e6eaf0;
   box-shadow: 0 4px 12px rgba(16, 24, 40, 0.06);
-  color: #2b0811;
+  color: #17335a;
   text-decoration: none;
 }
 

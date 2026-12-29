@@ -1,9 +1,9 @@
-/* "Why choose Aspiration Solutions": minimal, on the deep blue band
-   (Saishree 2026-12-21). Colours follow the site's dark-band rule. */
+/* "Why choose Aspiration Solutions": minimal, on a pale blue band
+   (Saishree 2026-12-21). */
 
 .section {
-  background: linear-gradient(135deg, #310a14 0%, #1c050b 100%);
-  color: #fff;
+  background: #e4effa;
+  color: #17335a;
 }
 
 .inner {
@@ -20,7 +20,7 @@
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.14em;
-  color: #e0dad8;
+  color: #1f5fa8;
 }
 
 .heading {
@@ -30,25 +30,25 @@
   font-size: clamp(38px, 4.2vw, 62px);
   line-height: 1.08;
   letter-spacing: -0.02em;
-  color: #fff;
+  color: #17335a;
 }
 
 .accent {
   display: block;
-  color: #e6c98c;
+  color: #1f5fa8;
 }
 
 .subline {
   margin: 20px 0 0;
   font-size: clamp(16px, 1.2vw, 18px);
   line-height: 1.55;
-  color: rgba(255, 255, 255, 0.78);
+  color: #44566e;
 }
 
 .facts {
   margin: 28px 0 0;
   font-size: 14.5px;
-  color: rgba(255, 255, 255, 0.66);
+  color: #44566e;
   white-space: pre-wrap;
 }
 
@@ -59,14 +59,14 @@
   margin-top: 28px;
   font-size: 16px;
   font-weight: 600;
-  color: #fff;
+  color: #17335a;
   text-decoration: none;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+  border-bottom: 1px solid rgba(31, 95, 168, 0.2);
   padding-bottom: 3px;
 }
 
 .link:hover {
-  border-bottom-color: #fff;
+  border-bottom-color: #1f5fa8;
 }
 
 .points {
@@ -80,13 +80,13 @@
 
 .point {
   padding: 28px 0 36px;
-  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  border-top: 1px solid rgba(31, 95, 168, 0.2);
 }
 
 .num {
   font-family: var(--font-serif);
   font-size: 20px;
-  color: #e6c98c;
+  color: #1f5fa8;
 }
 
 .title {
@@ -94,14 +94,14 @@
   font-size: clamp(18px, 1.4vw, 21px);
   font-weight: 600;
   line-height: 1.3;
-  color: #fff;
+  color: #17335a;
 }
 
 .text {
   margin: 10px 0 0;
   font-size: clamp(15px, 1.1vw, 16.5px);
   line-height: 1.6;
-  color: rgba(255, 255, 255, 0.72);
+  color: #44566e;
 }
 
 @media (max-width: 1000px) {
