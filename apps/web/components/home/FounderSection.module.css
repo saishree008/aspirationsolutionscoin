@@ -3,7 +3,7 @@
 .section {
   padding: clamp(80px, 12vh, 128px) 0;
   background: #fff;
-  color: #0e1527;
+  color: #420e1c;
 }
 
 .grid {
@@ -13,7 +13,7 @@
   align-items: center;
 }
 
-/* photo sits on a pale aqua block, offset down and left */
+/* photo sits on a light grey block, offset down and left */
 .photoWrap {
   position: relative;
   margin: 0 0 28px 28px;
@@ -23,7 +23,7 @@
   position: absolute;
   inset: 28px 28px -28px -28px;
   border-radius: 18px;
-  background: linear-gradient(160deg, #e6f6fa, #d5eef5);
+  background: linear-gradient(160deg, #f5f1ef, #ebe4e3);
 }
 
 .photo {
@@ -32,7 +32,7 @@
   width: 100%;
   height: auto;
   border-radius: 18px;
-  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.14);
+  box-shadow: 0 18px 40px rgba(74, 16, 32, 0.14);
 }
 
 .eyebrow {
@@ -40,7 +40,7 @@
   font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.14em;
-  color: #0891b2;
+  color: #91640f;
 }
 
 .name {
@@ -88,7 +88,7 @@
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #0891b2;
+  color: #91640f;
 }
 
 .credentials dd {
@@ -105,7 +105,7 @@
   margin-top: 34px;
   padding: 13px 22px;
   border-radius: 8px;
-  background: #0891b2;
+  background: #91640f;
   color: #fff;
   font-size: 16.5px;
   font-weight: 600;
@@ -113,7 +113,7 @@
   transition: background 0.2s;
 }
 .link:hover {
-  background: #0e7490;
+  background: #744f0a;
 }
 
 @media (max-width: 900px) {

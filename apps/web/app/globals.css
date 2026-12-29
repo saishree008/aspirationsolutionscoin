@@ -5,24 +5,25 @@
  * (docs/design/homepage-approved-canvas.html). Do not change these
  * values without design approval: they define the site's look.
  */
-/* Saishree 2026-12-21: site palette "Midnight & cyan" (theme 11):
-   dark #0f172a / #080d1a, buttons #0891b2 (hover #0e7490), light bands
-   #e6f6fa / #d5eef5, highlight words on dark #67e8f9. */
+/* Saishree 2026-12-29: two-colour palette "Maroon & gold" (35). Two
+   colours only: maroon #4a1020 / #2e0812 for dark areas, gold #91640f
+   (hover #744f0a) for buttons and accents, #efc56c = the same gold on
+   dark. Everything else is white or warm light grey. */
 @theme {
   --font-sans: var(--font-dm-sans), system-ui, sans-serif;
   --font-serif: var(--font-newsreader), Georgia, serif;
 
-  /* Brand blues */
-  --color-brand: #0891b2;        /* buttons, links, heading accents */
-  --color-brand-dark: #0e7490;   /* hover */
-  --color-brand-light: #22d3ee;  /* accents on dark bands */
-  --color-brand-tint: #eef9fb;   /* tinted card buttons */
+  /* Brand gold */
+  --color-brand: #91640f;        /* buttons, links, heading accents */
+  --color-brand-dark: #744f0a;   /* hover */
+  --color-brand-light: #efc56c;  /* accents on dark bands */
+  --color-brand-tint: #f9f7f5;   /* tinted card buttons */
 
-  /* Navy / dark bands */
-  --color-navy: #0e1527;         /* headings on light (bands are now blue) */
-  --color-navy-card: #151e33;    /* cards on navy */
-  --color-ink-deep: #0a1020;     /* footer */
-  --color-why: #0b1222;          /* why-us band */
+  /* Dark bands (maroon; the token names are older) */
+  --color-navy: #420e1c;         /* headings on light */
+  --color-navy-card: #531c2b;    /* cards on maroon */
+  --color-ink-deep: #2e0812;     /* footer */
+  --color-why: #3c0c19;          /* why-us band */
 
   /* Text */
   --color-ink: #111827;          /* main text on light */
@@ -31,7 +32,7 @@
   --color-subtle: #8a96ab;       /* eyebrows on light grey */
 
   /* Surfaces and lines */
-  --color-surface: #f6f8fb;      /* light grey sections */
+  --color-surface: #faf7f6;      /* light grey sections */
   --color-surface-2: #eef2f7;
   --color-line: #e6eaf0;
   --color-line-strong: #d5d9e0;

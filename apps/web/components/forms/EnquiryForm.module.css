@@ -66,8 +66,8 @@ textarea.field {
 
 .chip:hover,
 .chip[aria-pressed="true"] {
-  background: #dcf2f7;
-  color: #0e7490;
+  background: #ebe4e3;
+  color: #744f0a;
 }
 
 .message {
@@ -84,7 +84,7 @@ textarea.field {
   min-height: 44px;
   border: 0;
   border-radius: 7px;
-  background: #0891b2;
+  background: #91640f;
   color: #fff;
   font: 600 17px var(--font-sans);
   cursor: pointer;

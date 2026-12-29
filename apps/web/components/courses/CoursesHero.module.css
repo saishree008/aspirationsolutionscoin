@@ -8,7 +8,7 @@
   background:
     radial-gradient(900px 520px at 100% 0%, rgba(255, 255, 255, 0.12), transparent 70%),
     radial-gradient(800px 500px at 0% 100%, rgba(255, 255, 255, 0.06), transparent 70%),
-    linear-gradient(135deg, #0f172a 0%, #080d1a 100%);
+    linear-gradient(135deg, #4a1020 0%, #2e0812 100%);
 }
 
 .body {
@@ -26,7 +26,7 @@
   font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.15em;
-  color: #cdeef6;
+  color: #e4dada;
 }
 
 .heading {
@@ -39,7 +39,7 @@
 }
 
 .accent {
-  color: #67e8f9;
+  color: #efc56c;
 }
 
 .subline {
@@ -99,7 +99,7 @@
   height: 44px;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.12);
-  color: #67e8f9;
+  color: #efc56c;
 }
 
 .tileTitle {

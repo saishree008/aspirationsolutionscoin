@@ -1,13 +1,11 @@
-/* "Our diplomas": light blue band with a row of white diploma cards.
+/* "Our diplomas": maroon band with a row of white diploma cards.
    Layout from Saishree's reference picture (2026-12-21), our colours. */
 
 .section {
   position: relative;
-  color: #0e1527;
+  color: #fff;
   overflow: hidden;
-  background:
-    radial-gradient(700px 400px at 90% 10%, rgba(255, 255, 255, 0.7), transparent 70%),
-    linear-gradient(180deg, #e6f6fa 0%, #d5eef5 100%);
+  background: linear-gradient(180deg, #4f1727 0%, #3f0d1a 100%);
 }
 
 .inner {
@@ -38,7 +36,7 @@
 .text {
   max-width: 430px;
   margin: 0;
-  color: #4b5568;
+  color: #e4dada;
   font-size: 17px;
   line-height: 1.6;
 }
@@ -73,12 +71,12 @@
   border-radius: 18px;
   overflow: hidden;
   background: #fff;
-  box-shadow: 0 1px 2px rgba(14, 21, 39, 0.05), 0 10px 30px rgba(15, 23, 42, 0.08);
+  box-shadow: 0 1px 2px rgba(66, 14, 28, 0.05), 0 10px 30px rgba(74, 16, 32, 0.08);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 .card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 2px 4px rgba(14, 21, 39, 0.06), 0 18px 40px rgba(15, 23, 42, 0.14);
+  box-shadow: 0 2px 4px rgba(66, 14, 28, 0.06), 0 18px 40px rgba(74, 16, 32, 0.14);
 }
 
 .photo {
@@ -106,8 +104,8 @@
   height: 76px;
   border-radius: 50%;
   background: #fff;
-  color: #0f172a;
-  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.14);
+  color: #4a1020;
+  box-shadow: 0 6px 16px rgba(74, 16, 32, 0.14);
 }
 
 .body {
@@ -126,7 +124,7 @@
 
 .title {
   margin: 0 0 16px;
-  color: #0e1527;
+  color: #420e1c;
   font-size: 19px;
   font-weight: 600;
   line-height: 1.4;
@@ -138,8 +136,8 @@
   margin-bottom: 20px;
   padding: 6px 14px;
   border-radius: 999px;
-  background: #e6f6fa;
-  color: #0f172a;
+  background: #f5f1ef;
+  color: #4a1020;
   font-size: 13.5px;
   font-weight: 500;
   line-height: 1.4;
@@ -151,7 +149,7 @@
   margin: auto 0 22px;
   padding: 0;
   list-style: none;
-  color: #263049;
+  color: #602d3b;
   font-size: 15.5px;
 }
 .meta li {
@@ -188,21 +186,21 @@
 
 .view {
   border: 1px solid #c3cee3;
-  color: #0e1527;
+  color: #420e1c;
 }
 .view:hover {
-  border-color: #0f172a;
-  color: #0f172a;
+  border-color: #4a1020;
+  color: #4a1020;
 }
 
 .syllabus {
-  border: 1px solid #0891b2;
-  background: #0891b2;
+  border: 1px solid #91640f;
+  background: #91640f;
   color: #fff;
 }
 .syllabus:hover {
-  border-color: #0e7490;
-  background: #0e7490;
+  border-color: #744f0a;
+  background: #744f0a;
 }
 
 .arrow {
@@ -215,8 +213,8 @@
   border: 0;
   border-radius: 50%;
   background: #fff;
-  color: #0f172a;
-  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.18);
+  color: #4a1020;
+  box-shadow: 0 6px 18px rgba(74, 16, 32, 0.18);
   cursor: pointer;
 }
 .next {

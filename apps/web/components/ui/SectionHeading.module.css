@@ -17,13 +17,12 @@
   letter-spacing: -0.015em;
 }
 
-/* On dark bands */
-/* On blue bands (Saishree 2026-12-20: dark navy replaced by blue). */
+/* On maroon bands */
 .dark .eyebrow {
-  color: #cdeef6;
+  color: #e4dada;
 }
 .dark .accent {
-  color: #67e8f9;
+  color: #efc56c;
 }
 .dark .heading {
   color: #fff;
@@ -32,10 +31,10 @@
 /* On light backgrounds */
 .light .eyebrow,
 .light .accent {
-  color: #0891b2;
+  color: #91640f;
 }
 .light .heading {
-  color: #0e1527;
+  color: #420e1c;
 }
 
 /* Keep the accent words on one line (used where the design does). */
