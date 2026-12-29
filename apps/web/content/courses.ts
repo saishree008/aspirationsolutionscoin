@@ -38,7 +38,9 @@ export type AreaIcon = "code" | "ai" | "marketing" | "steno" | "accounting" | "c
 
 // Banner (Saishree 2026-12-21): heading + facts on the left, areas of
 // learning on the right (moved here from the homepage). Each tile jumps to
-// its category below.
+// its category below. Software development, AI, digital marketing and
+// corporate training were taken out of the banner (Saishree 2026-12-28);
+// they are still in the course list.
 export const coursesHero = {
   eyebrow: "EXPLORE PROGRAMS",
   heading: { before: "Courses built for ", accent: "real jobs", after: "." },
@@ -51,19 +53,10 @@ export const coursesHero = {
     placement: { title: "Placement support", subtitle: "Job assistance after your course" },
   },
   areas: [
-    { icon: "code", title: "Software development", text: "Write code and build the websites and apps businesses run on.", href: "#software-development" },
-    { icon: "ai", title: "Artificial intelligence", text: "Put AI tools to work and stay ahead as jobs change.", href: "#artificial-intelligence" },
-    { icon: "marketing", title: "Digital marketing", text: "Grow a brand online with social media, content and ads.", href: "#digital-marketing" },
     { icon: "steno", title: "Stenography", text: "Shorthand and high-speed typing for secretarial roles.", href: "#stenography" },
     { icon: "accounting", title: "Accounting & taxation", text: "Tally Prime, GST, income tax and TDS, the way offices use them.", href: "#accounting-and-taxation" },
     { icon: "computer", title: "Computer essentials", text: "Windows, MS Office and the internet, from the ground up.", href: "#computer-essentials" },
   ] as { icon: AreaIcon; title: string; text: string; href: string }[],
-  corporate: {
-    icon: "corporate" as AreaIcon,
-    title: "Corporate training",
-    text: "Any of these skills, taught to your team and planned around your work.",
-    link: { label: "Enquire for teams", href: "#corporate-training" },
-  },
 };
 
 export type DurationFilter = "all" | "long" | "short";

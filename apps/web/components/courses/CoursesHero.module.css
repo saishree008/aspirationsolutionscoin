@@ -65,10 +65,9 @@
   font-weight: 600;
 }
 
-/* Areas of learning */
+/* Areas of learning: one tile per row */
 .areas {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
   scroll-margin-top: calc(var(--header-compact) + 24px);
 }
@@ -117,52 +116,9 @@
   color: rgba(255, 255, 255, 0.7);
 }
 
-/* Corporate training: white bar across both columns */
-.corporate {
-  grid-column: span 2;
-  background: #fff;
-  color: #0e1527;
-}
-.corporate:hover,
-.corporate:focus-visible {
-  background: #fff;
-  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.2);
-}
-.corporate .icon {
-  background: #eef9fb;
-  color: #0891b2;
-}
-.corporate .tileText {
-  color: #5b6478;
-}
-
-.corporateLink {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin-left: auto;
-  font-size: 15.5px;
-  font-weight: 600;
-  color: #0891b2;
-  white-space: nowrap;
-}
-
 @media (max-width: 960px) {
   .body {
     grid-template-columns: 1fr;
-  }
-}
-
-@media (max-width: 600px) {
-  .areas {
-    grid-template-columns: 1fr;
-  }
-  .corporate {
-    grid-column: auto;
-    flex-wrap: wrap;
-  }
-  .corporateLink {
-    margin-left: 58px;
   }
 }
 
