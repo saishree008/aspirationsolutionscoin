@@ -28,13 +28,15 @@ export const footerNav = {
     { label: "About", href: "/about" },
     { label: "Corporate Training", href: "/services#corporate-training" },
     { label: "Services", href: "/services" },
-    { label: "Contact", href: "#contact" },
+    { label: "Contact", href: "/#contact" },
   ],
   legal: [
     { label: "Privacy Policy", href: "/privacy-policy" },
     { label: "Terms & Conditions", href: "/terms-and-conditions" },
   ],
-  copyright: "© 2017 Aspiration Solutions · ISO 9001:2015 Certified",
+  copyright: "© 2017 Aspiration Solutions",
+  certification: { name: "ISO 9001:2015", status: "Certified" },
+  enquire: { label: "Enquire Now", href: "/#contact" },
 };
 
 export type NavItem = { label: string; href: string };
