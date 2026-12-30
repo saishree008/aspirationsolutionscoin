@@ -1,0 +1,57 @@
+/* Footer drawing: blues from the site palette plus skin and hair tones. */
+
+.scene {
+  --c-frame: #17335a;
+  --c-screen: #ffffff;
+  --c-strong: #1f5fa8;
+  --c-mid: #5b95d3;
+  --c-soft: #a9cbee;
+  --c-white: #ffffff;
+  --c-trousers: #17335a;
+  --c-hair: #2b1d1a;
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+:global([data-tone="dark"]) .scene {
+  --c-frame: #0c2140;
+  --c-screen: #e4effa;
+  --c-strong: #3f83cc;
+  --c-mid: #75abe2;
+  --c-soft: #b4d3f2;
+  --c-trousers: #9dbfe4;
+  --c-hair: #0a1526;
+}
+
+.frame { fill: var(--c-frame); }
+.screen { fill: var(--c-screen); }
+.strong { fill: var(--c-strong); }
+.mid { fill: var(--c-mid); }
+.soft { fill: var(--c-soft); }
+.white, .page { fill: var(--c-white); }
+.blue { fill: var(--c-strong); }
+.hair { fill: var(--c-hair); }
+.skinA { fill: #c98d63; }
+.skinB { fill: #a96d47; }
+.skinC { fill: #d39a70; }
+
+.softLine, .trousers, .legSoft, .shoe, .sleeveWhite, .sleeveBlue, .sleeveMid,
+.handA, .handB, .handC, .laptop, .strap {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.softLine { stroke: var(--c-soft); stroke-width: 6; }
+.trousers { stroke: var(--c-trousers); stroke-width: 16; }
+.legSoft { stroke: var(--c-trousers); stroke-width: 14; }
+.shoe { stroke: var(--c-strong); stroke-width: 8; }
+.sleeveWhite { stroke: var(--c-soft); stroke-width: 11; }
+.sleeveBlue { stroke: var(--c-mid); stroke-width: 11; }
+.sleeveMid { stroke: var(--c-soft); stroke-width: 11; }
+.handA { stroke: #c98d63; stroke-width: 8; }
+.handB { stroke: #a96d47; stroke-width: 8; }
+.handC { stroke: #d39a70; stroke-width: 8; }
+.laptop { stroke: var(--c-strong); stroke-width: 5; }
+.strap { stroke: var(--c-frame); stroke-width: 4; }
